@@ -4,9 +4,9 @@
 
 ---
 
-> **რა ცხოვრობს სად: ყოველი თვალყურის დევნება უმაღლესი დონის დირექტორია და root ფაილი, ერთი ხაზის დანიშნულებით.** ბოლო განახლება: 2026-11-13 (OmniRoute v3.8.54)
+> **რა ცხოვრობს სად: ყოველი თვალყურის დევნება უმაღლესი დონის დირექტორია და root ფაილი, ერთი ხაზის დანიშნულებით.**
 >
-> გამოიყენეთ ეს რუკა, რათა იპოვოთ თქვენი გზა კოდების ბაზაზე, შემდეგ მიჰყევით სპეციალურ დოკუმენტებს. ფაილების რაოდენობა გაიზომა `git ls-files` ით ზემოთ მოცემულ თარიღში. ისინი იცვლებიან თითქმის ყოველი გამოშვებით, ამიტომ მოექეცით მათ, როგორც მასშტაბების ბრძანებებს.
+> გამოიყენეთ ეს რუკა, რათა იპოვოთ თქვენი გზა კოდების ბაზაზე, შემდეგ მიჰყევით სპეციალურ დოკუმენტებს. ფაილების რაოდენობა მოდის `git ls-files` დან და იცვლება თითქმის ყოველი გამოშვებით. მოექეცით მათ, როგორც სიდიდის ბრძანებებს.
 
 ## ზედა დონის ხე
 
@@ -36,7 +36,7 @@ OmniRoute/
 └── (root files — see below)
 ```
 
-ლოკალური, გენერირებული ან პირადი ბილიკები (ყველა იგნორირებულია, არასოდეს ჩადენილი, შემდგომში არ არის აღწერილი):
+ლოკალური, გენერირებული ან კერძო ბილიკები (ყველა იგნორირებულია, არასოდეს ჩადენილი, შემდგომში არ არის აღწერილი):
 
 ```
 node_modules/            # npm dependencies
@@ -177,7 +177,7 @@ _*/                      # private local-only folders (anchored /_* ignore); nev
 
 ## `src/` — Next.js აპლიკაცია
 
-დაახლოებით 4,550 თვალთვალის ფაილი. ბილიკი მეტსახელად `@/*` → `src/*`.
+დაახლოებით 4,550 მაყურებელი ფაილი. ბილიკი მეტსახელად `@/*` → `src/*`.
 
 ```
 src/
@@ -216,20 +216,22 @@ src/
 | `app/api/v1beta/`                                                   | ტყუპების სტილის ბოლო წერტილები                                                                                                                                                                                         |
 | `app/api/` (სხვა საქაღალდეები)                                      | მართვის და ადმინისტრატორის მარშრუტები: პროვაიდერები, კომბინაციები, პარამეტრები, კლავიშები, გამოყენება, ჟურნალები, mcp, a2a, acp, მეხსიერება, უნარები, ევალები, ვებჰუკები, გვირაბები, დანამატები, რადარი, ხელსაწყოები,… |
 | `app/api/tools/agent-bridge/`                                       | AgentBridge REST API — იხ [AGENTBRIDGE.md](../frameworks/AGENTBRIDGE.md)                                                                                                                                               |
-| `app/api/tools/traffic-inspector/`                                  | საგზაო ინსპექტორი REST API — იხილეთ [TRAFFIC_INSPECTOR.md](../frameworks/TRAFFIC_INSPECTOR.md)                                                                                                                         |
+| `app/api/tools/traffic-inspector/`                                  | საგზაო ინსპექტორი REST API — იხ [TRAFFIC_INSPECTOR.md](../frameworks/TRAFFIC_INSPECTOR.md)                                                                                                                             |
 | `app/(dashboard)/dashboard/`                                        | ერთი საქაღალდე თითო დაფის განყოფილებაში (პროვაიდერები, კომბინაციები, ჟურნალები, გამოყენება, ხარჯები, ქეში, შეკუმშვა, მეხსიერება, სათამაშო მოედანი, საძიებო ხელსაწყოები, პარამეტრები, ხელსაწყოები,…)                    |
 | `app/(dashboard)/home/`                                             | საწყისი ეკრანი და მისი ვიჯეტები                                                                                                                                                                                        |
 | `app/docs/`                                                         | Docs მაყურებელი, რომელიც ასახავს `source.config.ts` ში ჩამოთვლილ Fumadocs სექციებს                                                                                                                                     |
 | `app/layout.tsx`, `page.tsx`, `manifest.ts`, `globals.css`          | Root განლაგება, root შესვლა (გადამისამართებები), PWA manifest, გლობალური CSS                                                                                                                                           |
-| `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | შეცდომის საზღვრები და გამოსწორებები                                                                                                                                                                                    |
+| `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | შეცდომის საზღვრები და გამოტოვებები                                                                                                                                                                                     |
 
 API მარშრუტები მიჰყვება `Route → CORS → Zod validation → optional auth → policy → handler`; იხილეთ [ARCHITECTURE.md](ARCHITECTURE.md) და [API_REFERENCE.მდ](../reference/API_REFERENCE.md).
+
+რადარის ეკრანები ნაგულისხმევად ჩანს. არხის სინქრონიზაცია იწყება რადარის ან უფასო დონის ეკრანიდან თანხმობის შემდეგ. იხილეთ [რადარის გააქტიურება](../frameworks/RADAR.md#flag-radar_enabled-default-off).
 
 ### `src/lib/` — სერვერის ბიბლიოთეკები
 
 დაახლოებით 90 ქვესაქაღალდე პლუს დაახლოებით 90 უმაღლესი დონის მოდული. ძირითადი ჯგუფები:
 
-| ფართობი                      | საქაღალდეები / ფაილები                                                                                              | ღრმა ჩაყვინთვის                                                                                                                                |
+| ფართობი                      | საქაღალდეები / ფაილები                                                                                              | ღრმა ჩაყვინთვა                                                                                                                                 |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | მონაცემთა ბაზა               | `db/` — დომენის მოდულები, `migrations/`, `adapters/`, `repositories/`, `migrationRunner/`                           | [`src/lib/db/AGENTS.md`](../../src/lib/db/AGENTS.md), [DATABASE_GUIDE.მდ](../ops/DATABASE_GUIDE.md)                                            |
 | გამოყენება, კვოტი და ხარჯვა  | `usage/`, `quota/`, `spend/`                                                                                        | [QUOTA_SHARE.md](../routing/QUOTA_SHARE.md), [COST_TRACKING.md](../guides/COST_TRACKING.md)                                                    |
@@ -266,7 +268,7 @@ API მარშრუტები მიჰყვება `Route → CORS → 
 | `db/migrations/`      | დანომრილი, idempotent `.sql` მიგრაცია (236 ფაილი წერის დროს; `check-migration-numbering.mjs` მცველების ნუმერაცია)                   |
 | `db/migrationRunner/` | მიგრაციის მორბენალი                                                                                                                 |
 | `db/adapters/`        | SQLite დრაივერის გადამყვანები (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                                     |
-| `db/repositories/`    | SQLite საცავის იმპლემენტაციები (კომბოები, სათამაშო მოედნის წინასწარ პარამეტრები, მარშრუტიზაციის კონფიგურაცია)                       |
+| `db/repositories/`    | SQLite საცავის დანერგვა (კომბოები, სათამაშო მოედნის წინასწარ დაყენება, მარშრუტიზაციის კონფიგურაცია)                                 |
 | `db/<domain>.ts`      | დაახლოებით 175 დომენის მოდული (პროვაიდერები, კომბინაციები, apiKeys, პარამეტრები, გამოყენება,…) — ყოველთვის პირდაპირ იმპორტირებს მათ |
 
 ### `src/domain/`, `src/server/`, `src/shared/`
@@ -281,7 +283,7 @@ API მარშრუტები მიჰყვება `Route → CORS → 
 | `server/origin/`, `server/cors/`                               | Public/MCP/WS წარმოშობის გარჩევადობა და CORS — იხილეთ [CORS.md](../security/CORS.md)                                                                             |
 | `server/ws/`                                                   | ცოცხალი დაფის WebSocket სერვერი                                                                                                                                  |
 | `shared/components/`                                           | დაფის კომპონენტები და გადამყვანები `packages/ui-kit` — ზე იხილეთ [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)                                                            |
-| `shared/constants/`                                            | პროვაიდერის კატალოგი (`providers.ts`), მარშრუტიზაციის სტრატეგიები, CLI ინსტრუმენტები, ხატების რუკა, ზედა დინების სათაურის უარმყოფელი,…                           |
+| `shared/constants/`                                            | პროვაიდერის კატალოგი (`providers.ts`), მარშრუტიზაციის სტრატეგიები, CLI ინსტრუმენტები, ხატის რუკა, ზედა დინების სათაურის უარმყოფელი,…                             |
 | `shared/validation/`                                           | Zod სქემები და ვალიდაციის დამხმარეები                                                                                                                            |
 | `shared/utils/`                                                | ამომრთველი, API კლავიშის ავტორიზაცია, ამოღების ვადები, ფუნქციების დროშები,…                                                                                      |
 | `shared/middleware/`, `network/`, `services/`, `hooks/`        | ჩეთის დაშვების შუალედური პროგრამა, ქსელის დამხმარეები, კლიენტის სერვისები, React კაკვები                                                                         |
@@ -454,12 +456,13 @@ scripts/
 | სკრიპტი                                                             | მიზანი                                                                                                   |
 | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` მორბენალი                                                                    |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js დამოუკიდებელი აშენება)                                                          |
+| `build/build-next-isolated.mjs`                                     | აშენებს Next.js მშობლიური დამოკიდებულების შემოწმების შემდეგ `npm run build` და `npm run build:fast` ში   |
+| `build/colocate-standalone.mjs`                                     | აგროვებს დამოუკიდებელ მუშაკებს მას შემდეგ, რაც Next.js წარმატებას მიაღწევს `npm run build` ში            |
 | `build/prepublish.ts`                                               | `npm run build:cli`: აწყობს npm `dist/`                                                                  |
 | `build/postinstall.mjs`                                             | npm `postinstall` hook                                                                                   |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                             |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (აღადგენს PROVIDER_REFERENCE.md)                                        |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (აწარმოებს `src/app/docs/lib/openapi.generated.ts`)                                      |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (აწარმოებს `src/app/docs/lib/openapi.generated.ts`)                                 |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (დოკუმენტების სარკეები)                                                               |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                                |
 | `release/aggregate-changelog.mjs`                                   | აკეცავს `changelog.d/` ფრაგმენტებს `CHANGELOG.md` ში                                                     |

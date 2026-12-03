@@ -41,14 +41,14 @@ je obvykle nutné před sloučením přesměrovat.
 
 Při odsouhlasení vydání se otevře problém se značkou označený `release-freeze`. Že** vývoj nezastaví** :
 
-- Zmrazená `release/vX.Y.Z` patří vypouštěcímu kapitánovi pro tuto loď.
+- Zmrzlá `release/vX.Y.Z` patří vypouštěcímu kapitánovi pro tuto loď.
 - `release/vX+1` dalšího cyklu je odříznuta od zamrzlé špičky, takže přispěvatelé pokračují v práci na přistání.
 - Otevřená PRs, která stále cílí na zmrazenou větev, by měla být** přesměrováno** do aktivní (nejvyšší) větve `release/v*`.
 
 Před předpokladem, že požadovaná větev je slučitelná, zkontrolujte, zda nedošlo k otevřenému zmrazení:
 
 ```bash
-gh issue list --repo diegosouzapw/OmniRoute --label release-freeze --state open
+gh issue list --repo cheaper-inference/OmniRoute --label release-freeze --state open
 ```
 
 Mechanika sloučení (vlastník `queue` label → Mergify) je dokumentována v [MERGE_TRAIN.md](./MERGE_TRAIN.md).

@@ -4,9 +4,9 @@
 
 ---
 
-> **Kas kur dzīvo: katrs izsekotais augstākā līmeņa direktorijs un saknes fails ar vienas rindiņas mērķi.** Pēdējo reizi atjaunināts: 2026-11-13 (OmniRoute v3.8.54)
+> **Kas kur dzīvo: katrs izsekotais augstākā līmeņa direktorijs un saknes fails ar vienas rindiņas mērķi.**
 >
-> Izmantojiet šo karti, lai orientētos kodu bāzē, pēc tam sekojiet saitēm uz īpašiem dokumentiem. Failu skaits tika mērīts ar `git ls-files` iepriekš minētajā datumā. Tie mainās gandrīz katrā izlaidumā, tāpēc uzskatiet tos par lielumiem.
+> Izmantojiet šo karti, lai orientētos kodu bāzē, pēc tam sekojiet saitēm uz īpašiem dokumentiem. Failu skaits nāk no `git ls-files` un mainās gandrīz katrā izlaidumā. Uztveriet tos kā lieluma kārtas.
 
 ## Augstākā līmeņa koks
 
@@ -36,7 +36,7 @@ OmniRoute/
 └── (root files — see below)
 ```
 
-Lokālie, ģenerētie vai privātie ceļi (visi tiek ignorēti, nekad nav noteikti, nav sīkāk aprakstīti):
+Lokālie, ģenerētie vai privātie ceļi (visi ignorēti, nekad nav noteikti, nav sīkāk aprakstīti):
 
 ```
 node_modules/            # npm dependencies
@@ -225,6 +225,8 @@ src/
 
 API maršruti seko `Route → CORS → Zod validation → optional auth → policy → handler`; skatiet [ARCHITECTURE.md](ARCHITECTURE.md) un [API_REFERENCE.md](../reference/API_REFERENCE.md).
 
+Radara ekrāni ir redzami pēc noklusējuma. Plūsmas sinhronizācija sākas pēc piekrišanas no radara vai bezmaksas līmeņu ekrāna. Skatiet [sadaļu Radara aktivizēšana](../frameworks/RADAR.md#flag-radar_enabled-default-off).
+
 ### `src/lib/` — serveru bibliotēkas
 
 Aptuveni 90 apakšmapes un aptuveni 90 augstākā līmeņa moduļi. Galvenās grupas:
@@ -240,7 +242,7 @@ Aptuveni 90 apakšmapes un aptuveni 90 augstākā līmeņa moduļi. Galvenās gr
 | Spraudņi un pakalpojumi             | `plugins/`, `services/` (iegulto pakalpojumu uzstādītāji un uzraugs)                                                | [PLUGINS.md](../frameworks/PLUGINS.md), [EMBEDDED-SERVICES.md](../frameworks/EMBEDDED-SERVICES.md)                                             |
 | Maršrutēšana un noturība            | `combos/`, `routing/`, `resilience/`, `reasoningRouting/`, `promptCache/`                                           | [RESILIENCE_GUIDE.md](RESILIENCE_GUIDE.md)                                                                                                     |
 | Starpniekserveri un tīklu veidošana | `proxyHealth/`, `proxySubscription/`, `proxyRelay/`, `proxyEvents/`, tuneļa moduļi                                  | [PROXY_GUIDE.md](../ops/PROXY_GUIDE.md), [TUNNELS_GUIDE.md](../ops/TUNNELS_GUIDE.md)                                                           |
-| Darbavietas un grafiki              | `jobs/`, `jobRegistry/`, `warmupScheduler/`                                                                         |                                                                                                                                                |
+| Darbavietas un laika plānošana      | `jobs/`, `jobRegistry/`, `warmupScheduler/`                                                                         |                                                                                                                                                |
 | Novērojamība un eksports            | `monitoring/`, `logExport/`, `webhooks/`, `audit/`, `events/`                                                       | [LOG-EXPORT.md](../frameworks/LOG-EXPORT.md), [WEBHOOKS.md](../frameworks/WEBHOOKS.md)                                                         |
 | CLI un IDE integrācija              | `cliTools/`, `cli-helper/`, `vscode/`, `inspector/`, `versionManager/`                                              | [CLI-TOOLS.md](../reference/CLI-TOOLS.md), [VSCODE-COPILOT.md](../guides/VSCODE-COPILOT.md)                                                    |
 | Konteksta avoti                     | `localCorpus/`, `notion/`, `obsidian/`                                                                              | [LOCAL_CORPUS_CONTEXT.md](../frameworks/LOCAL_CORPUS_CONTEXT.md)                                                                               |
@@ -260,14 +262,14 @@ Augstākā līmeņa moduļi, par kuriem ir vērts zināt:
 
 ### `src/lib/db/` — datu bāze
 
-| Ceļš                  | Mērķis                                                                                                                             |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| `db/core.ts`          | `getDbInstance()` singleton (WAL journaling)                                                                                       |
-| `db/migrations/`      | Numurētas, idempotentas `.sql` migrācijas (236 faili rakstīšanas laikā; `check-migration-numbering.mjs` aizsargu numerācija)       |
-| `db/migrationRunner/` | Migrācijas skrējējs                                                                                                                |
-| `db/adapters/`        | SQLite draiveru adapteri (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                                         |
-| `db/repositories/`    | SQLite repozitorija implementācijas (kombinācijas, rotaļu laukuma sākotnējie iestatījumi, maršrutēšanas konfigurācija)             |
-| `db/<domain>.ts`      | Aptuveni 175 domēna moduļi (pakalpojumu sniedzēji, kombinācijas, apiKeys, iestatījumi, lietojums utt.) — vienmēr importē tos tieši |
+| Ceļš                  | Mērķis                                                                                                                            |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `db/core.ts`          | `getDbInstance()` singleton (WAL journaling)                                                                                      |
+| `db/migrations/`      | Numurētas, idempotentas `.sql` migrācijas (236 faili rakstīšanas laikā; `check-migration-numbering.mjs` aizsargu numerācija)      |
+| `db/migrationRunner/` | Migrācijas skrējējs                                                                                                               |
+| `db/adapters/`        | SQLite draiveru adapteri (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                                        |
+| `db/repositories/`    | SQLite repozitorija implementācijas (kombinācijas, rotaļu laukuma sākotnējie iestatījumi, maršrutēšanas konfigurācija)            |
+| `db/<domain>.ts`      | Apmēram 175 domēna moduļi (pakalpojumu sniedzēji, kombinācijas, apiKeys, iestatījumi, lietojums utt.) — vienmēr importē tos tieši |
 
 ### `src/domain/`, `src/server/`, `src/shared/`
 
@@ -283,8 +285,8 @@ Augstākā līmeņa moduļi, par kuriem ir vērts zināt:
 | `shared/components/`                                           | Informācijas paneļa komponenti un adapteri, izmantojot `packages/ui-kit` — skatiet [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)                                             |
 | `shared/constants/`                                            | Pakalpojumu sniedzēju katalogs (`providers.ts`), maršrutēšanas stratēģijas, CLI rīki, ikonu karte, augšpuses galvenes aizliegumu saraksts,…                         |
 | `shared/validation/`                                           | Zod shēmas un validācijas palīgi                                                                                                                                    |
-| `shared/utils/`                                                | Strāvas slēdzis, API atslēgas autentifikācija, ieneses taimauta, funkciju karodziņi,…                                                                               |
-| `shared/middleware/`, `network/`, `services/`, `hooks/`        | Tērzēšanas uzņemšanas starpprogrammatūra, tīkla palīgi, klientu pakalpojumi, React āķi                                                                              |
+| `shared/utils/`                                                | Strāvas slēdzis, API atslēgas autentifikācija, ielādes taimauta, funkciju karodziņi,…                                                                               |
+| `shared/middleware/`, `network/`, `services/`, `hooks/`        | Tērzēšanas piekļuves starpprogrammatūra, tīkla palīgi, klientu pakalpojumi, React āķi                                                                               |
 
 ---
 
@@ -413,7 +415,7 @@ Skatiet [CLI-TOOLS.md](../reference/CLI-TOOLS.md) un [CLI-COMPANION.md](../guide
 
 ## `scripts/` — konstrukcija, vārti un instrumenti
 
-Apmēram 435 izsekotie faili. Jauni skripti nonāk vienā no `AGENTS.md` atļautajām apakšmapēm; vienreizējs kods tiek ievadīts `scripts/ad-hoc/`.
+Apmēram 435 izsekoti faili. Jauni skripti nonāk vienā no `AGENTS.md` atļautajām apakšmapēm; vienreizējs kods tiek ievadīts `scripts/ad-hoc/`.
 
 ```
 scripts/
@@ -454,12 +456,13 @@ Bieži izmantotie ieejas punkti:
 | Skripts                                                             | Mērķis                                                                                             |
 | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` skrējējs                                                               |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js atsevišķa būve)                                                           |
+| `build/build-next-isolated.mjs`                                     | Veido Next.js pēc sākotnējās atkarības pārbaudes `npm run build` un `npm run build:fast`           |
+| `build/colocate-standalone.mjs`                                     | Sagrupē atsevišķus darbiniekus pēc tam, kad Next.js gūst panākumus `npm run build`                 |
 | `build/prepublish.ts`                                               | `npm run build:cli`: saliek npm `dist/`                                                            |
 | `build/postinstall.mjs`                                             | npm `postinstall` āķis                                                                             |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                       |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (reģenerē PROVIDER_REFERENCE.md)                                  |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (ģenerē `src/app/docs/lib/openapi.generated.ts`)                                   |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (ģenerē `src/app/docs/lib/openapi.generated.ts`)                              |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (dokumentu spoguļi)                                                             |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                          |
 | `release/aggregate-changelog.mjs`                                   | Saloka `changelog.d/` fragmentus `CHANGELOG.md`                                                    |

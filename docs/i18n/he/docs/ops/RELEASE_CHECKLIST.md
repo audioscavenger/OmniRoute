@@ -4,12 +4,9 @@
 
 ---
 
-> **עודכן לאחרונה:** 2026-08-28 — v3.8.51
-> תהליך הפצה יעיל הממנף את היכולות של Claude Code לצורך אוטומציה.
+> זרימת שחרור יעילה הממנפת את כישורי Claude Code לאוטומציה.
 >
-> **שמרו על התור/הענף ירוקים בין הפצות:** ראו [RELEASE_GREEN.md](./RELEASE_GREEN.md)
-> (משפחת `/green-prs` +‏ `npm run check:release-green` +‏ `/babysit` + הרצה לילית). הרצה
-> תקופתית של התהליך הזה — ובמיוחד **לפני** רשימת הבדיקה הזו — מבטיחה שה-PR של ההפצה יתחיל במצב ירוק.
+> **השאר את ה- queue/branch ירוק בין מהדורות:** ראה [RELEASE_GREEN.md](./RELEASE_GREEN.md) (משפחת `/green-prs` + `npm run check:release-green` + `/babysit` + לילי). מפעיל את זה מעת לעת — ובמיוחד** לִפנֵי** רשימת הבדיקה הזו — הופכת את השחרור PR להתחיל ירוק.
 
 ## בקצרה
 
@@ -41,6 +38,8 @@ npm run test:e2e           # אופציונלי אך מומלץ
 
 **הגדרה חד פעמית (בעלים):** חבילת npmjs.com → `omniroute` → הגדרות → _Trusted Publisher_ → GitHub: בעל `diegosouzapw`, repo `OmniRoute`, זרימת עבודה `npm-publish.yml` (סביבה: אין). עד שזה קיים, השלב האוטומטי נכשל עם `ENEEDAUTH`: שליחה מחדש עם `publish_mode=staged` (למטה) או `direct`.
 
+שלח `npm-publish.yml` על השופט המועמד עם `dry_run=true` כדי לאמת את ה-tarball שלו ולהתקין מטריצה מבלי לפרסם. סיכום הריצה מתעד את ה- SHA-256.
+
 ### פרסום מבוים (על פי בקשה — `publish_mode=staged`)
 
 זרימת העבודה של npm-publish כבר לא מפרסמת ישירות: היא מאתחלת את ה-tarball (`check:pack-boot`) ואז מריץ `npm stage publish` — שהבתים המדויקים חונים ברישום,** לא ניתן להתקנה** עד שהבעלים יאשר. שער ה-2FA האנושי עבר ל- AFTER את ההוכחה, לא לפניה.
@@ -60,7 +59,9 @@ npm run test:e2e           # אופציונלי אך מומלץ
 
 **Docker Hub `latest` (נדרש בכל פרסום SemVer יציב):** זרימת העבודה `docker-publish` חייבת לתייג** שְׁנֵיהֶם** `X.Y.Z` וכאשר `should-promote-latest.sh` מסכים זהו SemVer היציב הגבוה ביותר, `:latest` עם ה** אותו עיכול** . לאחר העבודה: Hub `latest` digest שווה ל- SemVer digest החדש ו- `last_updated` עבר. אל תשאיר `:latest` במבנה ישן יותר בזמן שהערות שחרור מדברות על תיקונים שקיימים רק ב-git. חיבור התחלה מהירה השתמש `:latest`; GitOps צריך להמשיך להצמיד `X.Y.Z`. ראה [ערוצי שחרור Docker](../guides/DOCKER_GUIDE.md#release-channels) ו- #10317.
 
-**מאגר ארגוני Docker Hub (`cheaperinference/omniroute`):** Docker Hub לא יכול להעביר מאגר בין מרחבי שמות, אז `diegosouzapw/omniroute` שומר על היסטוריית המשיכה שלו וכל מהדורה, ועבודת `mirror-org-dockerhub` של `docker-publish` מעתיקה כל גרסה שפורסמה (ו- `:latest` כאשר היא מקודמת) מ- `ghcr.io/cheaper-inference/omniroute` למאגר הארגון. זה צריך את סודות `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; בלעדיהם העבודה נשארת ירוקה עם אזהרת "Docker Hub org mirror dispeded" והרישום האחרים מתפרסמים כרגיל. כדי לפרסם שם גרסה שפורסמה מאוחר יותר, הפעל** פעולות → שיקוף תמונת Docker ל- Docker Hub org → הפעל את זרימת העבודה** עם `version=X.Y.Z` (ו- `promote_latest` לגרסה היציבה הגבוהה ביותר): הוא מעתיק את התמונות הקיימות, ללא בנייה מחדש.
+**מאגר ארגוני Docker Hub (`cheaperinference/omniroute`):** Docker Hub לא יכול להעביר מאגר בין מרחבי שמות, אז `diegosouzapw/omniroute` שומר על היסטוריית המשיכה שלו וכל מהדורה, ועבודת `mirror-org-dockerhub` של `docker-publish` מעתיקה כל גרסה שפורסמה (ו- `:latest` כאשר היא מקודמת) מ- `ghcr.io/cheaper-inference/omniroute` למאגר הארגון. זה צריך את סודות `DOCKERHUB_ORG_USERNAME` / `DOCKERHUB_ORG_TOKEN` ; בלעדיהם העבודה נשארת ירוקה עם אזהרת "Docker Hub org mirror dispeded" והרישום האחרים מתפרסמים כרגיל. כדי לפרסם שם גרסה שפורסמה מאוחר יותר, הפעל** פעולות → שיקוף תמונת Docker ל- Docker Hub org → הפעל את זרימת העבודה** עם `version=X.Y.Z` (ו- `promote_latest` לגרסה היציבה הגבוהה ביותר): הוא מעתיק את התמונות הקיימות, ללא בנייה מחדש. הסקירה הכללית של Docker Hub של המאגר הזה מוגדרת באופן ידני: ה- API שעורכים אותו דוחים את אסימוני הגישה של הארגון.
+
+אותו זרימת עבודה גם מעתיקה כל מהדורה לחבילת GHCR הוותיקה `ghcr.io/diegosouzapw/omniroute` עד 2027-06-30, כך שהתקנות שעדיין מוצמדות אליה ממשיכות להתעדכן; האינדקס שלו נושא תיאור "הועבר ל- `ghcr.io/cheaper-inference/omniroute`". הוא צריך את סוד `GHCR_LEGACY_TOKEN` (אסימון גישה אישי קלאסי של `diegosouzapw` עם `write:packages`); בלעדיו, העבודה מדלגת עם אזהרת "Legacy GHCR mirror disped".
 
 ## מסלול מהיר לתיקון חם (התווית `hotfix`)
 
@@ -100,8 +101,8 @@ quality-gate, quality-extended) ומשאיר את שערי הבדיקה המהי
   - בליטות `package.json`, `electron/package.json`
   - מחדש `CHANGELOG.md` מ-git commits מאז התג האחרון
   - מעדכן את תגי README.md
-- [ ] בדוק באופן ידני CHANGELOG.md ונקה הודעות commit במידת הצורך
-- [ ] ודא שהסעיף האחרון ב- `CHANGELOG.md` שווה ל- `package.json`
+- [ ] סקור באופן ידני CHANGELOG.md ונקה הודעות commit במידת הצורך
+- [ ] ודא שקטע הסמר האחרון ב- `CHANGELOG.md` שווה לגרסת `package.json`
 - [ ] שמור `## [Unreleased]` כקטע יומן השינויים הראשון לעבודה הקרובה
 - [ ] עדכון `docs/openapi.yaml` → `info.version` חייב להיות שווה לגרסת `package.json`
 
@@ -133,8 +134,8 @@ quality-gate, quality-extended) ומשאיר את שערי הבדיקה המהי
 האסקי הוקס חיים ב- `.husky/` ופועלים אוטומטית בפעולות Git.
 
 - **התחייבות מראש:** `npx lint-staged + node scripts/check/check-docs-sync.mjs + npm run check:any-budget:t11`
-- **דחיפה מראש:** שערים דטרמיניסטיים מהירים — `npm run check:any-budget:t11 && npm run check:tracked-artifacts` (הופעל 2026-06-13). מוציא בכוונה `test:unit` (איטי; מכוסה על ידי עבודת CI `test-unit` ).
-  - הפעל `npm run test:unit` באופן ידני לפני דחיפת ענפי שחרור.
+- **דחיפה מראש:** שערים דטרמיניסטיים מהירים — `npm run check:any-budget:t11 && npm run check:tracked-artifacts` (הופעל 2026-06-13). מוציא בכוונה `test:unit` (איטי; מכוסה בעבודת CI `test-unit` ).
+  - הפעל `npm run test:unit` ידנית לפני דחיפת ענפי שחרור.
 
 אם הוק נכשל: תקן את הבעיה הבסיסית, אל תעקוף עם `--no-verify`.
 
@@ -151,7 +152,7 @@ quality-gate, quality-extended) ומשאיר את שערי הבדיקה המהי
 ### תיעוד
 
 - [ ] אישורי `npm run check:docs-sync` (הפעלה אוטומטית על ידי התחייבות מראש)
-- [ ] `npm run check:docs-all` passers (מטריה: docs-sync + docs-counts + env-doc-sync + הוצא משימוש-גרסאות + doc-links)
+- [ ] `npm run check:docs-all` עובר. `check:deprecated-versions` המייעצת שלו מסמן גרסאות המיוחסות במפורש ל- OmniRoute (3.6.x ומעלה) ומתעלם מתאריכים.
 - [ ] `npm run check:env-doc-sync` exits 0 — code ↔ `.env.example` ↔ `docs/reference/ENVIRONMENT.md` env חוזה שלם
 - [ ] `npm run check:doc-links` יוצא מ-0 — ללא הפניות פנימיות שבורות לאחר ארגון מחדש
 - [ ] `docs/architecture/ARCHITECTURE.md` נבדק עבור storage/runtime drift
@@ -165,7 +166,7 @@ quality-gate, quality-extended) ומשאיר את שערי הבדיקה המהי
 ### i18n
 
 - [ ] `npm run i18n:check` יוצא ממצב תרגום — 0 (`.i18n-state.json`) בסנכרון עם מסמכי מקור (ללא מקורות נסחפים במצב קפדני; ייעוץ במצב אזהרה מקובל עבור טאצ'-אפים של מסמכים ברגע האחרון, אך צריך להיות 0 לפני התיוג)
-- [ ] `npm run i18n:check-ui-coverage` יוצא מ-0 — בכל אזור UI בקומה של 80% או מעל הכיסוי
+- [ ] `npm run i18n:check-ui-coverage` יוצא מ-0 — בכל אזור UI ברצפת הכיסוי של 80% או מעליה
 - [ ] `npm run i18n:sync-ui:dry` מדווח על 0 מפתחות חסרים בכל 66 אזורי היעד (כל אזור מלבד מקור `en` )
 - [ ] אם מסמכי המקור באנגלית השתנו, הפעל `npm run i18n:run` (דורש `OMNIROUTE_TRANSLATION_API_KEY` ב- `.env`) לפני התיוג
 - [ ] ניתן לדחות את תרומות התרגום למהדורה הבאה אם היא משנית (רצועה ב- CHANGELOG)
@@ -276,7 +277,7 @@ npm run build:release
 הודעת הרדאר בוצעה בכוונה עם `active: false`. ההפעלה היא שינוי נפרד לאחר שהוכחה כל פריט למטה:
 
 - [ ] כל ה-Radar PRs המוערמים מתמזגים וה- CI עם קצה השחרור ירוק
-- [ ] פרוס ועשן את מסלולי OSS Radar כאשר `RADAR_ENABLED` עדיין כבוי כברירת מחדל
+- [ ] פרוס ואשר שמסכי רדאר גלויים כברירת מחדל וסנכרון העדכונים נשאר פעיל עד להצטרפות
 - [ ] עשן `GET /planos`, `/termos`, `/privacidade` ו- `/reembolso` על מארח הרדאר הנקרא
 - [ ] מפעיל תקליטים identity/contact/address וביקורת משפטית באישור הבעלים בשירות הפרטי
 - [ ] תרגיל Stripe Checkout וה-webhook החתום במצב בדיקה בלבד
@@ -398,11 +399,11 @@ node scripts/release/dry-run-lts-cut.mjs --execute --rollback --remote rehearsal
 gh workflow run preview-artifact.yml -f pr_number=<N>   # or add the `preview-artifact` label
 gh run download <run-id> --name preview-artifact-pr<N>-<sha7> --dir preview
 cd preview && sha256sum -c SHA256SUMS
-gh attestation verify omniroute-*.tgz --repo diegosouzapw/OmniRoute
+gh attestation verify omniroute-*.tgz --repo cheaper-inference/OmniRoute
 npm install -g ./omniroute-*.tgz                          # preview install
 ```
 
-הריצה עושה `npm ci`, `npm run build:release`, `npm run check:pack-artifact`, אורזת את ה-tarball, מפעילה `npm run check:pack-boot` (סודות מזויפים, ארעיית נתונים dir), אורזת מחדש ונכשלת אלא אם הדיג'סט זהה, ואז מתעדת `artifact-identity.json` (head SHA, base SHA, lockfile hash, platform, arch, node ABI ו-bundi attler the — מדיניות `scripts/release/artifact-identity.mjs` עבודה נפרדת. קידום תצוגה מקדימה פירושו התקנת הטרבול הזה: לעולם אל תבנה מחדש מהמקור.
+הריצה עושה `npm ci`, `npm run build:release`, `npm run check:pack-artifact`, אורזת את ה-tarball, מפעילה `npm run check:pack-boot` (סודות מזויפים, ארעיית נתונים dir), אורזת מחדש ונכשלת אלא אם הדיג'סט זהה, ואז מתעדת `artifact-identity.json` (head SHA, base SHA, lockfile hash, platform, arch, node ABI ו-bundi attler the — מדיניות `scripts/release/artifact-identity.mjs` עבודה נפרדת. קידום תצוגה מקדימה פירושו התקנת הטרבול הזה: לעולם אל תבנה מחדש ממקור.
 
 ### החתך (3.9.0, אחרי GO)
 

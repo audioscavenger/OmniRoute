@@ -4,9 +4,9 @@
 
 ---
 
-> **Ano ang naninirahan kung saan: bawat sinusubaybayang nangungunang antas na direktoryo at root file, na may layuning isang linya.** Huling na-update: 2026-11-13 (OmniRoute v3.8.54)
+> **Ano ang naninirahan kung saan: bawat sinusubaybayang nangungunang antas na direktoryo at root file, na may layuning isang linya.**
 >
-> Gamitin ang mapang ito upang mahanap ang iyong paraan sa paligid ng codebase, pagkatapos ay sundin ang mga link sa mga nakalaang doc. Sinukat ang mga bilang ng file gamit ang `git ls-files` sa petsa sa itaas. Nagbabago sila sa halos bawat paglabas, kaya ituring sila bilang mga order ng magnitude.
+> Gamitin ang mapang ito upang hanapin ang iyong paraan sa paligid ng codebase, pagkatapos ay sundin ang mga link sa mga nakalaang doc. Ang mga bilang ng file ay nagmumula sa `git ls-files` at nagbabago sa halos bawat paglabas. Tratuhin ang mga ito bilang mga order ng magnitude.
 
 ## Puno ng pinakamataas na antas
 
@@ -225,6 +225,8 @@ src/
 
 ang mga ruta API ay sumusunod sa `Route → CORS → Zod validation → optional auth → policy → handler`; tingnan [ARCHITECTURE.md](ARCHITECTURE.md) at [API_REFERENCE.md](../reference/API_REFERENCE.md).
 
+Ang mga screen ng Radar ay makikita bilang default. Magsisimula ang pag-sync ng feed pagkatapos ng pahintulot mula sa screen ng Radar o Libreng Tier. Tingnan ang [Radar activation](../frameworks/RADAR.md#flag-radar_enabled-default-off).
+
 ### `src/lib/` — server library
 
 Humigit-kumulang 90 subfolder at humigit-kumulang 90 top-level na mga module. Pangunahing pangkat:
@@ -234,7 +236,7 @@ Humigit-kumulang 90 subfolder at humigit-kumulang 90 top-level na mga module. Pa
 | Database                      | `db/` — domain modules, `migrations/`, `adapters/`, `repositories/`, `migrationRunner/`                             | [`src/lib/db/AGENTS.md`](../../src/lib/db/AGENTS.md), [DATABASE_GUIDE.md](../ops/DATABASE_GUIDE.md)                                            |
 | Paggamit, quota at paggastos  | `usage/`, `quota/`, `spend/`                                                                                        | [QUOTA_SHARE.md](../routing/QUOTA_SHARE.md), [COST_TRACKING.md](../guides/COST_TRACKING.md)                                                    |
 | Mga provider at modelo        | `providers/`, `providerModels/`, `modelValidation/`, `catalog/`, `radar/`, `freeProxyProviders/`                    | [RADAR.md](../frameworks/RADAR.md), [MODEL-VALIDATION.md](../guides/MODEL-VALIDATION.md)                                                       |
-| OAuth at mga kredensyal       | `oauth/` (mga provider/, serbisyo/, utils/), `zed-oauth/`, `copilot/`, `cursor/`, `credentialHealth/`               | `resolvePublicCred()` (doc ng operator, hindi inihain sa publiko)                                                                              |
+| OAuth at mga kredensyal       | `oauth/` (mga provider/, serbisyo/, utils/), `zed-oauth/`, `copilot/`, `cursor/`, `credentialHealth/`               | `resolvePublicCred()` (doc ng operator, hindi inihatid sa publiko)                                                                             |
 | Kaligtasan at pamamahala      | `guardrails/`, `compliance/`, `pii/`, `security/`                                                                   | [GUARDRAILS.md](../security/GUARDRAILS.md), [COMPLIANCE.md](../security/COMPLIANCE.md)                                                         |
 | Mga tampok ng ahente          | `a2a/`, `acp/`, `cloudAgent/`, `memory/`, `skills/`, `agentSkills/`                                                 | [AGENT_PROTOCOLS_GUIDE.md](../frameworks/AGENT_PROTOCOLS_GUIDE.md), [MEMORY.md](../frameworks/MEMORY.md), [SKILLS.md](../frameworks/SKILLS.md) |
 | Mga plugin at serbisyo        | `plugins/`, `services/` (mga installer at superbisor ng naka-embed na serbisyo)                                     | [PLUGINS.md](../frameworks/PLUGINS.md), [EMBEDDED-SERVICES.md](../frameworks/EMBEDDED-SERVICES.md)                                             |
@@ -451,25 +453,26 @@ scripts/
 
 Madalas na ginagamit na mga entry point:
 
-| Script                                                              | Layunin                                                                                                                 |
-| ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` runner                                                                                      |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js standalone na build)                                                                           |
-| `build/prepublish.ts`                                               | `npm run build:cli`: tinitipon ang npm `dist/`                                                                          |
-| `build/postinstall.mjs`                                             | npm `postinstall` hook                                                                                                  |
-| `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                                            |
-| `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (muling bumubuo PROVIDER_REFERENCE.md)                                                 |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (bumubuo ng `src/app/docs/lib/openapi.generated.ts`)                                                    |
-| `i18n/run-translation.mjs`                                          | `npm run i18n:run` (mga salamin ng doc)                                                                                 |
-| `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                                               |
-| `release/aggregate-changelog.mjs`                                   | Tinupi ang mga `changelog.d/` fragment sa `CHANGELOG.md`                                                                |
-| `check/check-fabricated-docs.mjs`                                   | `npm run check:fabricated-docs` (gate ng katumpakan ng doc)                                                             |
-| `check/check-tracked-artifacts.mjs`                                 | `npm run check:tracked-artifacts` (bina-block ang mga sinusubaybayang root `_*` path)                                   |
-| `quality/check-quality-ratchet.mjs`                                 | `npm run quality:ratchet` (metric ratchet laban sa `config/quality/`)                                                   |
-| `dev/run-playwright-tests.mjs`                                      | `npm run test:e2e`                                                                                                      |
-| `dev/run-protocol-clients-tests.mjs`, `dev/run-ecosystem-tests.mjs` | `npm run test:protocols:e2e`, `npm run test:ecosystem`                                                                  |
-| `dev/new-worktree.sh`                                               | Lumilikha ng isang nakahiwalay na worktree ng pag-unlad — tingnan [WORKTREE_ISOLATION.md](../ops/WORKTREE_ISOLATION.md) |
-| `dev/sync-ui-kit.sh`                                                | Sini-sync `packages/ui-kit/src` sa isang naka-pin na upstream commit                                                    |
+| Script                                                              | Layunin                                                                                                         |
+| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` runner                                                                              |
+| `build/build-next-isolated.mjs`                                     | Bumubuo ng Next.js pagkatapos ng native dependency check sa `npm run build` at `npm run build:fast`             |
+| `build/colocate-standalone.mjs`                                     | Bini-bundle ang mga standalone na manggagawa pagkatapos magtagumpay ang Next.js sa `npm run build`              |
+| `build/prepublish.ts`                                               | `npm run build:cli`: tinitipon ang npm `dist/`                                                                  |
+| `build/postinstall.mjs`                                             | npm `postinstall` hook                                                                                          |
+| `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                                    |
+| `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (muling bumubuo PROVIDER_REFERENCE.md)                                         |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (bumubuo ng `src/app/docs/lib/openapi.generated.ts`)                                       |
+| `i18n/run-translation.mjs`                                          | `npm run i18n:run` (mga salamin ng doc)                                                                         |
+| `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                                       |
+| `release/aggregate-changelog.mjs`                                   | Tinupi ang mga `changelog.d/` fragment sa `CHANGELOG.md`                                                        |
+| `check/check-fabricated-docs.mjs`                                   | `npm run check:fabricated-docs` (gate ng katumpakan ng doc)                                                     |
+| `check/check-tracked-artifacts.mjs`                                 | `npm run check:tracked-artifacts` (bina-block ang mga sinusubaybayang root `_*` path)                           |
+| `quality/check-quality-ratchet.mjs`                                 | `npm run quality:ratchet` (metric ratchet laban sa `config/quality/`)                                           |
+| `dev/run-playwright-tests.mjs`                                      | `npm run test:e2e`                                                                                              |
+| `dev/run-protocol-clients-tests.mjs`, `dev/run-ecosystem-tests.mjs` | `npm run test:protocols:e2e`, `npm run test:ecosystem`                                                          |
+| `dev/new-worktree.sh`                                               | Gumagawa ng nakahiwalay na development worktree — tingnan [WORKTREE_ISOLATION.md](../ops/WORKTREE_ISOLATION.md) |
+| `dev/sync-ui-kit.sh`                                                | Sini-sync `packages/ui-kit/src` sa isang naka-pin na upstream commit                                            |
 
 Imbentaryo ng gate at mga patakaran: [QUALITY_GATES.md](QUALITY_GATES.md).
 

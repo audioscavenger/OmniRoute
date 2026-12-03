@@ -4,9 +4,9 @@
 
 ---
 
-> **O que reside onde: cada diretório de nível superior rastreado e arquivo raiz, com uma finalidade de uma linha.** Última atualização: 13/11/2026 (OmniRoute v3.8.54)
+> **O que reside onde: cada diretório de nível superior rastreado e arquivo raiz, com uma finalidade de uma linha.**
 >
-> Use este mapa para se orientar na base de código e siga os links para os documentos dedicados. As contagens de arquivos foram medidas com `git ls-files` na data acima. Eles mudam a cada lançamento, portanto, trate-os como ordens de magnitude.
+> Use este mapa para se orientar na base de código e siga os links para os documentos dedicados. As contagens de arquivos vêm do `git ls-files` e mudam com quase todas as versões. Trate-os como ordens de magnitude.
 
 ## Árvore de nível superior
 
@@ -224,6 +224,8 @@ src/
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | Limites de erro e substitutos                                                                                                                                                                        |
 
 as rotas API seguem `Route → CORS → Zod validation → optional auth → policy → handler`; veja [ARCHITECTURE.md](ARCHITECTURE.md) e [API_REFERENCE](../reference/API_REFERENCE.md)
+
+As telas do radar ficam visíveis por padrão. A sincronização de feeds começa após o consentimento na tela Radar ou níveis gratuitos. Consulte [Ativação do radar](../frameworks/RADAR.md#flag-radar_enabled-default-off).
 
 ### bibliotecas do servidor `src/lib/` —
 
@@ -454,12 +456,13 @@ Pontos de entrada usados com frequência:
 | Roteiro                                                             | Propósito                                                                                                               |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | corredor `npm run dev` / `npm start`                                                                                    |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (construção autônoma Next.js )                                                                          |
+| `build/build-next-isolated.mjs`                                     | Constrói Next.js após a verificação de dependência nativa em `npm run build` e `npm run build:fast`                     |
+| `build/colocate-standalone.mjs`                                     | Agrupa trabalhadores autônomos após Next.js ter sucesso no `npm run build`                                              |
 | `build/prepublish.ts`                                               | `npm run build:cli`: monta o npm `dist/`                                                                                |
 | `build/postinstall.mjs`                                             | gancho npm `postinstall`                                                                                                |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                                            |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (regenera PROVIDER_REFERENCE.md)                                                       |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (gera `src/app/docs/lib/openapi.generated.ts`)                                                          |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (gera `src/app/docs/lib/openapi.generated.ts`)                                                     |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (espelhos de documentos)                                                                             |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                                               |
 | `release/aggregate-changelog.mjs`                                   | Dobra fragmentos `changelog.d/` em `CHANGELOG.md`                                                                       |

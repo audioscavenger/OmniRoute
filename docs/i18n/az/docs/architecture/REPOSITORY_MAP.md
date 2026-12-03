@@ -4,9 +4,9 @@
 
 ---
 
-> **Harada yaşayır: hər bir izlənilən üst səviyyəli kataloq və kök fayl, bir sətirli məqsədlə.** Son yeniləmə: 2026-11-13 (OmniRoute v3.8.54)
+> **Harada yaşayır: hər bir izlənilən üst səviyyəli kataloq və kök fayl, bir sətirli məqsədlə.**
 >
-> Kod bazası ətrafında yolunuzu tapmaq üçün bu xəritədən istifadə edin, sonra xüsusi sənədlərə keçidləri izləyin. Faylların sayı yuxarıdakı tarixdə `git ls-files` ilə ölçüldü. Demək olar ki, hər buraxılışla dəyişirlər, ona görə də onlara böyük ölçülər kimi yanaşın.
+> Kod bazası ətrafında yolunuzu tapmaq üçün bu xəritədən istifadə edin, sonra xüsusi sənədlərə keçidləri izləyin. Faylların sayı `git ls-files` dan gəlir və demək olar ki, hər buraxılışla dəyişir. Onları böyüklük əmrləri kimi qəbul edin.
 
 ## Ən yüksək səviyyəli ağac
 
@@ -36,7 +36,7 @@ OmniRoute/
 └── (root files — see below)
 ```
 
-Yerli, yaradılan və ya şəxsi yollar (hamısı yoxlanılır, heç vaxt törədilmir, daha ətraflı təsvir edilmir):
+Yerli, yaradılan və ya şəxsi yollar (hamısı yoxlanılıb, heç vaxt törədilməyib, daha ətraflı təsvir edilməyib):
 
 ```
 node_modules/            # npm dependencies
@@ -224,6 +224,8 @@ src/
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | Səhv sərhədləri və geri dönmələr                                                                                                                                                                                    |
 
 API marşrutları `Route → CORS → Zod validation → optional auth → policy → handler` izləyir; [ARCHITECTURE.md](ARCHITECTURE.md) və [API_REFERENCE bax .md](../reference/API_REFERENCE.md).
+
+Radar ekranları standart olaraq görünür. Lent sinxronizasiyası Radar və ya Pulsuz Səviyyələr ekranından razılıq alındıqdan sonra başlayır. [Radarın aktivləşdirilməsinə](../frameworks/RADAR.md#flag-radar_enabled-default-off) baxın.
 
 ### `src/lib/` — server kitabxanaları
 
@@ -454,12 +456,13 @@ Tez-tez istifadə olunan giriş nöqtələri:
 | Skript                                                              | Məqsəd                                                                                              |
 | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` qaçışçısı                                                               |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js müstəqil quruluş)                                                          |
+| `build/build-next-isolated.mjs`                                     | `npm run build` və `npm run build:fast` yerli asılılıq yoxlanışından sonra Next.js qurur            |
+| `build/colocate-standalone.mjs`                                     | Next.js `npm run build` də uğur qazandıqdan sonra müstəqil işçiləri paketlər                        |
 | `build/prepublish.ts`                                               | `npm run build:cli`: npm `dist/` ni yığır                                                           |
 | `build/postinstall.mjs`                                             | npm `postinstall` çəngəl                                                                            |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                        |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` ( PROVIDER_REFERENCE.md-ni bərpa edir)                             |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` ( `src/app/docs/lib/openapi.generated.ts` yaradır)                                  |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` ( `src/app/docs/lib/openapi.generated.ts` yaradır)                             |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (sənəd güzgüləri)                                                                |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                           |
 | `release/aggregate-changelog.mjs`                                   | `changelog.d/` fraqmentlərini `CHANGELOG.md` yə qatlayır                                            |

@@ -4,9 +4,9 @@
 
 ---
 
-> **Mis kus elab: iga jälgitav tippkataloog ja juurfail üherealise eesmärgiga.** Viimati värskendatud: 2026-11-13 (OmniRoute v3.8.54)
+> **Mis kus elab: iga jälgitav tippkataloog ja juurfail üherealise eesmärgiga.**
 >
-> Kasutage seda kaarti koodibaasis orienteerumiseks, seejärel järgige spetsiaalsete dokumentide linke. Failide arvu mõõdeti ülaltoodud kuupäeval `git ls-files`. Need muutuvad peaaegu iga väljalaskega, seega käsitlege neid suurusjärkudena.
+> Kasutage seda kaarti koodibaasis orienteerumiseks, seejärel järgige spetsiaalsete dokumentide linke. Failide arv pärineb `git ls-files` ja muutub peaaegu iga väljalasega. Käsitle neid suurusjärkudena.
 
 ## Tipptasemel puu
 
@@ -219,11 +219,13 @@ src/
 | `app/api/tools/traffic-inspector/`                                  | Liiklusinspektor REST API — vt [TRAFFIC_INSPECTOR.md](../frameworks/TRAFFIC_INSPECTOR.md)                                                                                                                |
 | `app/(dashboard)/dashboard/`                                        | Üks kaust armatuurlaua jaotise kohta (pakkujad, kombinatsioonid, logid, kasutus, kulud, vahemälu, tihendamine, mälu, mänguväljak, otsingutööriistad, sätted, tööriistad jne)                             |
 | `app/(dashboard)/home/`                                             | Avakuva ja selle vidinad                                                                                                                                                                                 |
-| `app/docs/`                                                         | Dokumendivaatur, mis renderdab `source.config.ts` loetletud Fumadocsi jaotisi                                                                                                                            |
+| `app/docs/`                                                         | Dokumendivaatur, mis renderdab `source.config.ts` loetletud Fumadocsi jaotised                                                                                                                           |
 | `app/layout.tsx`, `page.tsx`, `manifest.ts`, `globals.css`          | Juurpaigutus, juurkirje (ümbersuunamised), PWA manifest, globaalne CSS                                                                                                                                   |
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | Veapiirid ja tagasilöögid                                                                                                                                                                                |
 
 API marsruudid järgivad `Route → CORS → Zod validation → optional auth → policy → handler`; vt [ARCHITECTURE.md](ARCHITECTURE.md) ja [API_REFERENCE.md](../reference/API_REFERENCE.md).
+
+Radari ekraanid on vaikimisi nähtavad. Voo sünkroonimine algab pärast nõusoleku saamist ekraanilt Radar või Free Tiers. Vt [Radari aktiveerimine](../frameworks/RADAR.md#flag-radar_enabled-default-off).
 
 ### `src/lib/` — serveri raamatukogud
 
@@ -253,7 +255,7 @@ Tipptasemel moodulid, mida tasub teada:
 | `cacheLayer.ts`, `idempotencyLayer.ts`, `semanticCache.ts`     | Vastuste vahemällu salvestamine ja idempotentsus                     |
 | `webhookDispatcher.ts`                                         | HMAC-allkirjaga veebihaagi kohaletoimetamine                         |
 | `cloudflaredTunnel.ts`, `ngrokTunnel.ts`, `tailscaleTunnel.ts` | Tunneli haldajad                                                     |
-| `tokenHealthCheck*.ts`, `tokenRefreshCircuit.ts`               | Taustmandaatide tervisekontroll ja värskendusring                    |
+| `tokenHealthCheck*.ts`, `tokenRefreshCircuit.ts`               | Taustmandaatide tervisekontroll ja värskendusahel                    |
 | `streamingPiiTransform.ts`, `streamingCredentialTransform.ts`  | Voogesitusreaktsioonide puhastusvahendid                             |
 | `gracefulShutdown.ts`, `serverLifecycle.ts`                    | Protsessi elutsükkel                                                 |
 | `*.stub.ts`                                                    | Ehitise profiili tünnid on `next.config.mjs` asendatud varjunimedega |
@@ -267,7 +269,7 @@ Tipptasemel moodulid, mida tasub teada:
 | `db/migrationRunner/` | Rändejooksja                                                                                                                     |
 | `db/adapters/`        | SQLite draiveri adapterid (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                                      |
 | `db/repositories/`    | SQLite hoidla rakendused (kombod, mänguväljaku eelseaded, marsruutimise konfiguratsioon)                                         |
-| `db/<domain>.ts`      | Umbes 175 domeenimoodulit (pakkujad, kombinatsioonid, apiKeys, sätted, kasutus jne) impordib — need alati otse                   |
+| `db/<domain>.ts`      | Umbes 175 domeenimoodulit (pakkujad, kombinatsioonid, apiKeys, seaded, kasutus jne) impordib — need alati otse                   |
 
 ### `src/domain/`, `src/server/`, `src/shared/`
 
@@ -454,12 +456,13 @@ Sageli kasutatavad sisenemispunktid:
 | Skript                                                              | Eesmärk                                                                                   |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` jooksja                                                       |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js eraldiseisev konstruktsioon)                                     |
+| `build/build-next-isolated.mjs`                                     | Ehitab Next.js pärast algse sõltuvuse kontrolli `npm run build` ja `npm run build:fast`   |
+| `build/colocate-standalone.mjs`                                     | Pakub eraldiseisvad töötajad pärast seda, kui Next.js õnnestub `npm run build`            |
 | `build/prepublish.ts`                                               | `npm run build:cli`: paneb kokku npm `dist/`                                              |
 | `build/postinstall.mjs`                                             | npm `postinstall` konks                                                                   |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                              |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (regenereerib PROVIDER_REFERENCE.md)                     |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (genereerib `src/app/docs/lib/openapi.generated.ts`)                      |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (genereerib `src/app/docs/lib/openapi.generated.ts`)                 |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (dokumendi peeglid)                                                    |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                 |
 | `release/aggregate-changelog.mjs`                                   | Voldib `changelog.d/` killud `CHANGELOG.md`                                               |

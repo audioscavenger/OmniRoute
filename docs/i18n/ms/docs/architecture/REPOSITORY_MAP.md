@@ -4,9 +4,9 @@
 
 ---
 
-> **Perkara yang tinggal di mana: setiap direktori peringkat teratas dan fail akar yang dijejaki, dengan tujuan satu baris.** Kemas kini terakhir: 2026-11-13 (OmniRoute v3.8.54)
+> **Perkara yang tinggal di mana: setiap direktori peringkat teratas dan fail akar yang dijejaki, dengan tujuan satu baris.**
 >
-> Gunakan peta ini untuk mencari jalan anda mengelilingi pangkalan kod, kemudian ikuti pautan ke dokumen khusus. Kiraan fail diukur dengan `git ls-files` pada tarikh di atas. Mereka berubah dengan hampir setiap keluaran, jadi anggap mereka sebagai susunan magnitud.
+> Gunakan peta ini untuk mencari jalan anda mengelilingi pangkalan kod, kemudian ikuti pautan ke dokumen khusus. Kiraan fail datang daripada `git ls-files` dan berubah dengan hampir setiap keluaran. Anggap mereka sebagai perintah magnitud.
 
 ## Pokok tingkat atas
 
@@ -36,7 +36,7 @@ OmniRoute/
 └── (root files — see below)
 ```
 
-Laluan setempat, terjana atau persendirian (semuanya dikenali, tidak pernah dilakukan, tidak diterangkan lebih lanjut):
+Laluan setempat, terjana atau peribadi (semuanya didedahkan, tidak pernah dilakukan, tidak diterangkan lebih lanjut):
 
 ```
 node_modules/            # npm dependencies
@@ -220,10 +220,12 @@ src/
 | `app/(dashboard)/dashboard/`                                        | Satu folder bagi setiap bahagian papan pemuka (penyedia, kombo, log, penggunaan, kos, cache, pemampatan, memori, taman permainan, alat carian, tetapan, alatan, …)        |
 | `app/(dashboard)/home/`                                             | Skrin utama dan widgetnya                                                                                                                                                 |
 | `app/docs/`                                                         | Pemapar dokumen memaparkan bahagian Fumadocs yang disenaraikan dalam `source.config.ts`                                                                                   |
-| `app/layout.tsx`, `page.tsx`, `manifest.ts`, `globals.css`          | Reka letak akar, kemasukan akar (ubah hala), manifes PWA, CSS global                                                                                                      |
+| `app/layout.tsx`, `page.tsx`, `manifest.ts`, `globals.css`          | Reka letak akar, kemasukan akar (ubah hala), PWA manifes, CSS global                                                                                                      |
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | Sempadan ralat dan sandaran                                                                                                                                               |
 
 laluan API ikut `Route → CORS → Zod validation → optional auth → policy → handler`; lihat [ARCHITECTURE.md](ARCHITECTURE.md) dan [API_REFERENCE.md](../reference/API_REFERENCE.md).
+
+Skrin Radar boleh dilihat secara lalai. Penyegerakan suapan bermula selepas persetujuan daripada skrin Radar atau Tahap Percuma. Lihat [pengaktifan Radar](../frameworks/RADAR.md#flag-radar_enabled-default-off).
 
 ### perpustakaan pelayan `src/lib/` —
 
@@ -262,7 +264,7 @@ Modul peringkat atas yang patut diketahui:
 
 | Laluan                | Tujuan                                                                                                                        |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `db/core.ts`          | `getDbInstance()` singleton (WAL journaling)                                                                                  |
+| `db/core.ts`          | `getDbInstance()` singleton ( jurnal WAL )                                                                                    |
 | `db/migrations/`      | Penghijrahan `.sql` bernombor, idempoten (236 fail pada masa penulisan; penomboran pengawal `check-migration-numbering.mjs` ) |
 | `db/migrationRunner/` | Pelari migrasi                                                                                                                |
 | `db/adapters/`        | penyesuai pemacu SQLite (better-sqlite3, nod:sqlite, bun:sqlite, sql.js)                                                      |
@@ -454,12 +456,13 @@ Pintu masuk yang kerap digunakan:
 | Skrip                                                               | Tujuan                                                                                                |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | pelari `npm run dev` / `npm start`                                                                    |
-| `build/build-next-isolated.mjs`                                     | `npm run build` ( binaan kendiri Next.js )                                                            |
+| `build/build-next-isolated.mjs`                                     | Membina Next.js selepas semakan pergantungan asli dalam `npm run build` dan `npm run build:fast`      |
+| `build/colocate-standalone.mjs`                                     | Menggabungkan pekerja kendiri selepas Next.js berjaya dalam `npm run build`                           |
 | `build/prepublish.ts`                                               | `npm run build:cli`: memasang npm `dist/`                                                             |
 | `build/postinstall.mjs`                                             | npm `postinstall` cangkuk                                                                             |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                          |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (menjana semula PROVIDER_REFERENCE.md)                               |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (menghasilkan `src/app/docs/lib/openapi.generated.ts`)                                |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (menghasilkan `src/app/docs/lib/openapi.generated.ts`)                           |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (cermin dokumen)                                                                   |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                             |
 | `release/aggregate-changelog.mjs`                                   | Melipat serpihan `changelog.d/` menjadi `CHANGELOG.md`                                                |

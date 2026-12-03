@@ -4,9 +4,9 @@
 
 ---
 
-> **क्या रहता है कहाँ: प्रत्येक ट्रैक की गई शीर्ष-स्तरीय निर्देशिका और रूट फ़ाइल, एक-पंक्ति उद्देश्य के साथ।** अंतिम अद्यतन: 2026-11-13 (OmniRoute v3.8.54)
+> **क्या रहता है कहाँ: प्रत्येक ट्रैक की गई शीर्ष-स्तरीय निर्देशिका और रूट फ़ाइल, एक-पंक्ति उद्देश्य के साथ।**
 >
-> कोडबेस के आसपास अपना रास्ता खोजने के लिए इस मानचित्र का उपयोग करें, फिर समर्पित दस्तावेज़ों के लिंक का अनुसरण करें। फ़ाइल संख्या को उपरोक्त तिथि पर `git ls-files` के साथ मापा गया था। वे लगभग हर रिलीज़ के साथ बदलते हैं, इसलिए उन्हें परिमाण के क्रम के रूप में मानें।
+> कोडबेस के आसपास अपना रास्ता खोजने के लिए इस मानचित्र का उपयोग करें, फिर समर्पित दस्तावेज़ों के लिंक का अनुसरण करें। फ़ाइल संख्या `git ls-files` से आती है और लगभग हर रिलीज़ के साथ बदलती रहती है। उन्हें परिमाण के क्रम के रूप में मानें।
 
 ## शीर्ष स्तर का पेड़
 
@@ -224,6 +224,8 @@ src/
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | त्रुटि सीमाएँ और फ़ॉलबैक                                                                                                                                           |
 
 API मार्ग `Route → CORS → Zod validation → optional auth → policy → handler` का अनुसरण करते हैं; [ARCHITECTURE.md](ARCHITECTURE.md) और [API_REFERENCE.md](../reference/API_REFERENCE.md) देखें।
+
+रडार स्क्रीन डिफ़ॉल्ट रूप से दृश्यमान होती हैं। राडार या फ्री टियर स्क्रीन से सहमति के बाद फ़ीड सिंक शुरू होता है। [रडार सक्रियण](../frameworks/RADAR.md#flag-radar_enabled-default-off) देखें.
 
 ### `src/lib/` — सर्वर लाइब्रेरीज़
 
@@ -454,12 +456,13 @@ scripts/
 | लिखी हुई कहानी                                                      | उद्देश्य                                                                                      |
 | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` धावक                                                              |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js स्टैंडअलोन बिल्ड)                                                    |
+| `build/build-next-isolated.mjs`                                     | `npm run build` और `npm run build:fast` में मूल निर्भरता जाँच के बाद Next.js बनाता है         |
+| `build/colocate-standalone.mjs`                                     | Next.js `npm run build` में सफल होने के बाद स्टैंडअलोन श्रमिकों को बंडल करता है               |
 | `build/prepublish.ts`                                               | `npm run build:cli`: npm `dist/` असेंबल करता है                                               |
 | `build/postinstall.mjs`                                             | एनपीएम `postinstall` हुक                                                                      |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                  |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` ( PROVIDER_REFERENCE.md को पुनर्जीवित करता है)               |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` ( `src/app/docs/lib/openapi.generated.ts` उत्पन्न करता है)                    |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` ( `src/app/docs/lib/openapi.generated.ts` उत्पन्न करता है)               |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (दस्तावेज़ दर्पण)                                                          |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                     |
 | `release/aggregate-changelog.mjs`                                   | `changelog.d/` टुकड़ों को `CHANGELOG.md` में मोड़ देता है                                     |

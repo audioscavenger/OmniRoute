@@ -4,9 +4,9 @@
 
 ---
 
-> **Hvad bor hvor: hver sporet mappe på øverste niveau og rodfil med et enkelt-linje formål.** Sidst opdateret: 2026-11-13 (OmniRoute v3.8.54)
+> **Hvad bor hvor: hver sporet mappe på øverste niveau og rodfil, med et enkelt-linje formål.**
 >
-> Brug dette kort til at finde rundt i kodebasen, og følg derefter linkene til de dedikerede dokumenter. Filantal blev målt med `git ls-files` på ovenstående dato. De ændrer sig med næsten hver udgivelse, så behandl dem som størrelsesordener.
+> Brug dette kort til at finde rundt i kodebasen, og følg derefter linkene til de dedikerede dokumenter. Filantal kommer fra `git ls-files` og ændres med næsten hver udgivelse. Behandl dem som størrelsesordener.
 
 ## Træ på øverste niveau
 
@@ -220,10 +220,12 @@ src/
 | `app/(dashboard)/dashboard/`                                        | Én mappe pr. dashboardsektion (udbydere, kombinationer, logfiler, brug, omkostninger, cache, komprimering, hukommelse, legeplads, søgeværktøjer, indstillinger, værktøjer, …)                             |
 | `app/(dashboard)/home/`                                             | Startskærmen og dens widgets                                                                                                                                                                              |
 | `app/docs/`                                                         | Dokumentfremviser, der gengiver Fumadocs-sektionerne opført i `source.config.ts`                                                                                                                          |
-| `app/layout.tsx`, `page.tsx`, `manifest.ts`, `globals.css`          | Rodlayout, root-indtastning (omdirigeringer), PWA -manifest, global CSS                                                                                                                                   |
+| `app/layout.tsx`, `page.tsx`, `manifest.ts`, `globals.css`          | Rodlayout, rodindtastning (omdirigeringer), PWA manifest, global CSS                                                                                                                                      |
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | Fejlgrænser og tilbagefald                                                                                                                                                                                |
 
 API -ruter følger `Route → CORS → Zod validation → optional auth → policy → handler`; se [ARCHITECTURE.md](ARCHITECTURE.md) og [API_REFERENCE.md](../reference/API_REFERENCE.md).
+
+Radarskærmene er som standard synlige. Synkronisering af feed starter efter samtykke fra skærmen Radar eller Free Tiers. Se [Radaraktivering](../frameworks/RADAR.md#flag-radar_enabled-default-off).
 
 ### `src/lib/` — serverbiblioteker
 
@@ -266,7 +268,7 @@ Top-niveau moduler værd at vide:
 | `db/migrations/`      | Nummererede, idempotente `.sql` -migreringer (236 filer i skrivende stund; `check-migration-numbering.mjs` -vagtnummerering) |
 | `db/migrationRunner/` | Migrationsløber                                                                                                              |
 | `db/adapters/`        | SQLite driver adaptere (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                                     |
-| `db/repositories/`    | SQLite -depotimplementeringer (kombinationer, legepladsforudindstillinger, routingkonfiguration)                             |
+| `db/repositories/`    | SQLite -depotimplementeringer (kombinationer, legepladsforudindstillinger, routing-konfiguration)                            |
 | `db/<domain>.ts`      | Omkring 175 domænemoduler (udbydere, kombinationer, apiKeys, indstillinger, brug, …) — importerer altid disse direkte        |
 
 ### `src/domain/`, `src/server/`, `src/shared/`
@@ -281,10 +283,10 @@ Top-niveau moduler værd at vide:
 | `server/origin/`, `server/cors/`                               | Public/MCP/WS oprindelse opløsning og CORS — se [CORS.md](../security/CORS.md)                                                                      |
 | `server/ws/`                                                   | Live dashboard WebSocket server                                                                                                                     |
 | `shared/components/`                                           | Dashboard komponenter og adaptere over `packages/ui-kit` — se [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)                                                  |
-| `shared/constants/`                                            | Udbyderkatalog (`providers.ts`), routingstrategier, CLI værktøjer, ikonkort, upstream-header-afvisningsliste, …                                     |
+| `shared/constants/`                                            | Udbyderkatalog (`providers.ts`), routingstrategier, CLI -værktøjer, ikonkort, upstream header-afvisningsliste, …                                    |
 | `shared/validation/`                                           | Zod -skemaer og valideringshjælpere                                                                                                                 |
 | `shared/utils/`                                                | Circuit breaker, API-nøglegodkendelse, hente timeouts, feature flag, …                                                                              |
-| `shared/middleware/`, `network/`, `services/`, `hooks/`        | Chatadgangsmiddleware, netværkshjælpere, klienttjenester, React hooks                                                                               |
+| `shared/middleware/`, `network/`, `services/`, `hooks/`        | Chatadgangs-middleware, netværkshjælpere, klienttjenester, React hooks                                                                              |
 
 ---
 
@@ -454,12 +456,13 @@ Ofte brugte indgangspunkter:
 | Manuskript                                                          | Formål                                                                                               |
 | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` løber                                                                    |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js selvstændig build)                                                          |
+| `build/build-next-isolated.mjs`                                     | Bygger Next.js efter den oprindelige afhængighedskontrol i `npm run build` og `npm run build:fast`   |
+| `build/colocate-standalone.mjs`                                     | Samler selvstændige arbejdere, efter at Next.js har succes med `npm run build`                       |
 | `build/prepublish.ts`                                               | `npm run build:cli`: samler npm `dist/`                                                              |
 | `build/postinstall.mjs`                                             | npm `postinstall` krog                                                                               |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                         |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (genskaber PROVIDER_REFERENCE.md)                                   |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (genererer `src/app/docs/lib/openapi.generated.ts`)                                  |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (genererer `src/app/docs/lib/openapi.generated.ts`)                             |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (dokumenter spejle)                                                               |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                            |
 | `release/aggregate-changelog.mjs`                                   | Folder `changelog.d/` -fragmenter til `CHANGELOG.md`                                                 |

@@ -67,7 +67,11 @@ Tyto trasy vytvářejí podřízené procesy nebo spouštějí runtime kód. Jej
 
 K podmnožině cest LOCAL_ONLY MAY lze také přistupovat z bez zpětné smyčky tehdy a pouze tehdy, pokud požadavek nese `Authorization: Bearer <api-key>`, jehož metadata zahrnují rozsah `manage` (nebo `admin`). Vyčlenění je explicitně bráno pro každou cestu prostřednictvím `LOCAL_ONLY_MANAGE_SCOPE_BYPASS_PREFIXES`, takže výchozí hodnota pro každou novou cestu LOCAL_ONLY zůstává striktní zpětná smyčka. Neověřené požadavky a požadavky s nespravovacími klíči jsou stále odmítány pomocí `403 LOCAL_ONLY`.
 
-Dnes je jedinou obejítelnou předponou `/api/mcp/`. `/api/cli-tools/runtime/` a `/api/services/` jsou záměrně vyloučeny, protože mohou vytvářet libovolné podprocesy (`npm install`, `node`), což je přesná třída CVE které vrstva LOCAL_ONLY brání.
+Výchozí předpony, které lze obejít, jsou `/api/mcp/` a `/api/resilience/connections`. Druhý je JSON pouze pro čtení, který nevytváří nic; je na seznamu, takže připojení Resilience > Connections se načte na vzdálený řídicí panel (spravovaná instance, tunel, reverzní proxy) pro ověřenou relaci řídicího panelu nebo klíč `manage`, zatímco anonymní vzdálený volající stále získá `403 LOCAL_ONLY` — také při `requireLogin=false`. Instalace, která uložila svůj vlastní seznam, tento seznam uchovává. `/api/cli-tools/runtime/` a `/api/services/` jsou záměrně vyloučeny, protože mohou vytvářet libovolné podprocesy (`npm install`, `node`), což je přesná třída CVE, které vrstva LOCAL_ONLY brání.
+
+#### Výjimky z metody čtení
+
+Několik cest LOCAL_ONLY je vyjmuto pouze pro `GET`/`HEAD`/`OPTIONS`, a to přesnou cestou (`LOCAL_ONLY_API_GET_EXEMPTIONS`): čtení neprovádí žádné spawnování, metody zápisu ano. `GET /api/skills/executions` je jedním z nich — vypisuje uložené řádky provedení (dvě čtení SQLite ), takže Skills > Executions se načítají na vzdálený řídicí panel, zatímco `POST /api/skills/executions`, který spouští dovednost a dosahuje spawn kontejneru karantény, zůstává pouze se zpětnou smyčkou. Vyjmuté čtení spadá do úrovně MANAGEMENT.
 
 **#7895 — `mcp:connect` úzký rozsah:** `/api/mcp/` carve-out ALSO přijímá nosný klíč držící úzký rozsah `mcp:connect` (`src/shared/constants/managementScopes.ts::MCP_CONNECT_SCOPE`), kontrolovaný přes `hasMcpConnectOrManageScope()` v `src/server/authz/policies/management.ts`. Toto je omezeno na `/api/mcp/` ONLY — `mcp:connect` neuděluje nic na žádné jiné cestě správy (včetně každé další předpony LOCAL_ONLY bypassu, pokud by byla někdy přidána), a je záměrně vyloučena ze `MANAGEMENT_API_KEY_SCOPES`. Klíč držící `manage`/`admin` stále prochází vyřezáváním přesně jako předtím; `mcp:connect` je alternativa s nižším oprávněním pro vzdálené volající pouze MCP, kteří by neměli potřebovat široký přístup pro správu.
 
@@ -86,7 +90,7 @@ Dnes je jedinou obejítelnou předponou `/api/mcp/`. `/api/cli-tools/runtime/` a
 Pokud spustíte OmniRoute za reverzním proxy serverem nebo tunelem (nginx, Caddy, Cloudflare Tunnel, Tailscale, Ngrok), kontrola zpětné smyčky stále chrání trasy schopné spawnování nad — požadavek, jehož adresa klienta není bez zpětné smyčky, je odmítnut pomocí `403 LOCAL_ONLY`** před spuštěním auth** , takže uniklý JWT nemůže dosáhnout spawn. Zůstávají dvě povinnosti operátora:
 
 - **„Neopravujte“ 403 tím, že vytvoříte IP klienta jako zpětnou smyčku.** Nastavení `X-Forwarded-For: 127.0.0.1` nebo proxy, která přepíše zdrojovou adresu na zpětnou smyčku, znovu otevře přesně tu třídu RCE kterou tato vrstva uzavírá. Vystavujte dashboard/API prostřednictvím proxy — nikdy nevytvářejte cesty schopné rozmnožování.
-- **Udržujte vynechání rozsahu správy na minimální úrovni.** Pouze `/api/mcp/` lze obejít a pouze pomocí klíče `manage` -scoped API. `SPAWN_CAPABLE_PREFIXES` nelze nikdy přidat do seznamu přemostění — schéma zod je zamítne a `isLocalOnlyBypassableByManageScope` je zakáže za běhu (defence-in-depth), což je to, co řídicí panel znamená „nelze je obejít“. Stejný deny-list obsahuje také několik LOCAL_ONLY tras, které se nevytvářejí, ale nikdy nesmí být vzdáleně dosažitelné buď — `/api/oauth/kiro/auto-import` (čte soubory pověření hostitele Kiro ), `/api/discovery/` a `/api/issue-agent/`. Runtime snapshot loader také ruší takové položky z uloženého řádku nastavení a starší import JSON (`/api/settings/import-json`) nikdy nezapisuje obtokové klíče. Každý záznam `LOCAL_ONLY_API_PREFIXES` musí být buď v seznamu odmítnutí, nebo musí být zkontrolován jako vhodný pro vynechání (`tests/unit/authz/local-only-bypass-spawn-denylist.test.ts`). Trasy schopné rozmnožování dynamického segmentu a statické cesty pod `/api/providers/` (např. `/login`, `/refresh-cursor`) jsou pokryty společníkem `SPAWN_CAPABLE_PATTERNS` / `SPAWN_CAPABLE_PATTERN_ANCESTORS` založeným na regulárních výrazech v `src/shared/constants/spawnCapablePrefixes.ts`, nikoli plochým polem `SPAWN_CAPABLE_PREFIXES` — ploché pole by muselo pokrýt celou předponu `/api/providers/`, aby je zachytilo, přílišné rozšíření stromu tras legitimní poskytovatelé CRUD používají vzdálený řídicí panel.
+- **Udržujte vynechání rozsahu správy na minimální úrovni.** Ve výchozím nastavení lze obejít pouze `/api/mcp/` a `/api/resilience/connections` pouze pro čtení, a to pouze pomocí klíče `manage` -scoped API nebo ověřené relace řídicího panelu. `SPAWN_CAPABLE_PREFIXES` nelze nikdy přidat do seznamu přemostění — schéma zod je zamítne a `isLocalOnlyBypassableByManageScope` zakáže za běhu (defence-in-depth), což je to, co řídicí panel znamená „nelze je obejít“. Stejný deny-list obsahuje také několik LOCAL_ONLY tras, které se nevytvářejí, ale nikdy nesmí být vzdáleně dosažitelné buď — `/api/oauth/kiro/auto-import` (čte soubory pověření hostitele Kiro ), `/api/discovery/` a `/api/issue-agent/`. Runtime snapshot loader také ruší takové položky z uloženého řádku nastavení a starší import JSON (`/api/settings/import-json`) nikdy nezapisuje obtokové klíče. Každá položka `LOCAL_ONLY_API_PREFIXES` musí být buď v seznamu odmítnutí, nebo musí být zkontrolována jako vhodná pro obejití (`tests/unit/authz/local-only-bypass-spawn-denylist.test.ts`). Trasy schopné vytvářet dynamický segment a statickou cestu pod `/api/providers/` (např. `/login`, `/refresh-cursor`) jsou pokryty společníkem `SPAWN_CAPABLE_PATTERNS` / `SPAWN_CAPABLE_PATTERN_ANCESTORS` založeným na regulárních výrazech v `src/shared/constants/spawnCapablePrefixes.ts`, nikoli plochým polem `SPAWN_CAPABLE_PREFIXES` — ploché pole by muselo pokrýt celou předponu `/api/providers/`, aby je zachytilo, přílišné rozšíření stromu tras legitimní použití poskytovatele CRUD pro vzdálený dashboard.
 
 **Auditování přístupu** — pro ověření, že nic mimo hostitele nedosahuje tyto trasy:
 
@@ -113,37 +117,37 @@ Nová trasa čtení, která testuje hostitele, se řídí stejným vzorem nebo j
 
 Tyto cesty jsou destruktivní nebo nevratné. Jejich povolení v instalaci bez hesla by znamenalo, že kdokoli na stejném LAN by mohl vymazat databázi nebo zabít proces serveru.
 
-| Cesta                                     | Důvod                                                        |
-| ----------------------------------------- | ------------------------------------------------------------ |
-| `/api/shutdown`                           | Ukončí proces serveru                                        |
-| `/api/settings/database`                  | Export, import a vymazání databáze                           |
-| `/api/db-backups`                         | Plný přístup k zálohám databáze                              |
-| `/api/settings/export-json`               | Exportuje úplný blob nastavení (včetně tajných klíčů)        |
-| `/api/settings/import-json`               | Nahrazuje úplný blob nastavení                               |
-| `/api/providers/health-autopilot/actions` | Provádí nápravné akce autopilota                             |
-| `/api/settings/obsidian`                  | Mint znovu použitelné WebDAV cred pro jakýkoli kořen trezoru |
-| `/api/relay/tokens`                       | Mintuje, vypisuje, upravuje a ruší předávací tokeny          |
-| `/api/agent-skills/generate`              | Zapisuje a ořezává složky dovedností na hostiteli            |
-| `/api/skills/marketplace/install`         | Nainstaluje globální dovednost pro každý klíč                |
-| `/api/skills/skillssh/install`            | Nainstaluje globální dovednost pro každý klíč                |
-| `/api/cli-tools/apply`                    | Přepíše konfiguraci hostitele CLI operátora                  |
-| `/api/cli-tools/guide-settings`           | Zapisuje konfigurační soubory CLI řízené průvodcem           |
-| `/api/cli-tools/hermes-agent-settings`    | Zapíše konfiguraci agenta Hermes                             |
-| `/api/cli-tools/backups`                  | Obnovuje a odstraňuje zálohy konfigurace CLI                 |
-| `/api/log-export`                         | Odešle protokoly hovorů do nakonfigurovaného cíle            |
-| `/api/restart`                            | Restartuje proces serveru                                    |
+| Cesta                                     | Důvod                                                         |
+| ----------------------------------------- | ------------------------------------------------------------- |
+| `/api/shutdown`                           | Ukončí proces serveru                                         |
+| `/api/settings/database`                  | Export, import a vymazání databáze                            |
+| `/api/db-backups`                         | Plný přístup k zálohám databáze                               |
+| `/api/settings/export-json`               | Exportuje úplný blob nastavení (včetně tajných klíčů)         |
+| `/api/settings/import-json`               | Nahrazuje úplný blob nastavení                                |
+| `/api/providers/health-autopilot/actions` | Provádí nápravné akce autopilota                              |
+| `/api/settings/obsidian`                  | Mint znovu použitelné WebDAV credy pro jakýkoli kořen trezoru |
+| `/api/relay/tokens`                       | Mintuje, vypisuje, upravuje a ruší předávací tokeny           |
+| `/api/agent-skills/generate`              | Zapisuje a ořezává složky dovedností na hostiteli             |
+| `/api/skills/marketplace/install`         | Nainstaluje globální dovednost pro každý klíč                 |
+| `/api/skills/skillssh/install`            | Nainstaluje globální dovednost pro každý klíč                 |
+| `/api/cli-tools/apply`                    | Přepíše konfiguraci hostitele CLI operátora                   |
+| `/api/cli-tools/guide-settings`           | Zapisuje konfigurační soubory CLI řízené průvodcem            |
+| `/api/cli-tools/hermes-agent-settings`    | Zapíše konfiguraci agenta Hermes                              |
+| `/api/cli-tools/backups`                  | Obnovuje a odstraňuje zálohy konfigurace CLI                  |
+| `/api/log-export`                         | Odešle protokoly hovorů do nakonfigurovaného cíle             |
+| `/api/restart`                            | Restartuje proces serveru                                     |
 
 **Reakce na porušení:** `401 Authentication required`
 
-`/api/settings/obsidian` pokrývá svého potomka `/webdav` : `POST` ukazuje na souborovou službu WebDAV — obsluhovanou vlastní vrstvou uzlu před Next.js, mimo tento kanál — na kořenový adresář zvolený volajícím a odráží čerstvě vyražené základní přihlašovací údaje, `DELETE` je otáčí a nadřazený `POST` ukládá token Obsidian REST API. GHSA-62vw pouze zamaskoval odhalení hesla `GET` ; emise byla stále na úrovni otevřeného selhání (GHSA-7pq4-8pvv-rx7r). `enableObsidianVaultSync()` navíc odmítne vault, který je, je umístěn uvnitř nebo obsahuje datový adresář.
+`/api/settings/obsidian` pokrývá svého potomka `/webdav` : `POST` ukazuje na souborovou službu WebDAV — obsluhovanou vlastní vrstvou uzlu před Next.js, mimo tento kanál — na kořenový adresář zvolený volajícím a odráží čerstvě vyražené základní přihlašovací údaje, `DELETE` je otáčí a nadřazený `POST` ukládá token Obsidian REST API. GHSA-62vw pouze maskoval odhalení hesla `GET` ; emise byla stále na úrovni otevřeného selhání (GHSA-7pq4-8pvv-rx7r). `enableObsidianVaultSync()` navíc odmítá úschovnu, která je, je umístěna uvnitř nebo obsahuje datový adresář.
 
-#### Exporty a obnovení pověření jsou pouze pro operátora
+#### Exporty a obnovy pověření jsou pouze pro operátora
 
 Výše uvedená úroveň rozhoduje pouze o tom, zda je vyžadováno _nějaké_ pověření. Trasy, které stahují uložená pověření, přidávají do obslužné rutiny druhou kontrolu: `GET /api/settings/export-json` (dešifrovaná připojení poskytovatelů a nezpracované klíče API ), `GET /api/db-backups/export` (soubor SQLite ) a `GET /api/db-backups/exportAll` (úplný archiv) volají `requireOperatorCredential()` (`src/lib/api/operatorCredential.ts`). Přijímá relaci řídicího panelu, místní předmět CLI nebo instanci se zakázaným přihlášením a odpovídá `403` na klíče API libovolného rozsahu (včetně `manage` a `admin`) a na přístupové tokeny `oma_`. Destruktivní protějšky drží stejnou hranici: `POST /api/db-backups/import` (nahrané `.sqlite`, včetně `dryRun=true` ), `POST /api/db-backups` (obnovení uložené zálohy podle id) a `POST /api/settings/import-json` (obnova staršího JSON ) nahrazují živou databázi nebo celou sadu settings/connections/API-key, takže je nemůže spustit ani pověření počítače. Zničení bodů obnovení má stejnou hranici: `DELETE /api/db-backups` (vyčištění — zachová nejnovější N/pokles starší než D dní) a `PATCH /api/db-backups` (nastavení uchování), protože trvalé uchování je přesně to, co `cleanupDbBackups()` platí po každé automatické záloze (`src/lib/db/backup.ts`), takže přihlašovací údaje k počítači, které by mohly uložit `keepLatest: 1`, by vše na dalším snímku ořízly. Výpis a vytváření záloh (`GET`/`PUT /api/db-backups`) zachovává běžné oprávnění pro správu. Vydání synchronizačního tokenu (`POST /api/sync/tokens`) používá stejného pomocníka a navíc důvěryhodný token interní služby zpětné smyčky.
 
-### Fresh-install bootstrap je pouze — zpětné smyčky skutečným partnerem, nikoli `Host`
+### Fresh-install bootstrap je pouze — zpětné smyčky skutečným peerem, nikoli `Host`
 
-Bez nakonfigurovaného hesla pro správu (a bez `INITIAL_PASSWORD`), `isAuthRequired()` v `src/shared/utils/apiAuth.ts` udržuje anonymní bootstrap otevřený** pouze pro uživatele se zpětnou vazbou** . Loopback se rozhoduje z důvěryhodných peer signálů v tomto pořadí: tokenem označený skutečný TCP peer (`PEER_IP_HEADER` + `VIA_PROXY_HEADER`, co vidí politika), vlastní verdikt `AUTHZ_HEADER_PEER_LOCALITY` kanálu (co vidí obslužné nástroje trasy, důvěryhodné pouze při nastavení `OMNIROUTE_PEER_STAMP_TOKEN` ) nebo skutečný soketový peer pro přímé volající. `Host` / `nextUrl.hostname` nejsou nikdy konzultovány a zápis prvního hesla (`POST /api/settings/require-login`) je pod stejným omezením, spíše než aby byl otevřen pro každého síťového partnera (GHSA-7pq4-8pvv-rx7r). `managementPolicy` předává svůj vlastní verdikt `peerContext` explicitně, takže hlavičky požadavku ORIGINAL (pre-strip) o tom nikdy nerozhodují.
+Bez nakonfigurovaného hesla pro správu (a bez `INITIAL_PASSWORD`), `isAuthRequired()` v `src/shared/utils/apiAuth.ts` udržuje anonymní bootstrap otevřený** pouze pro uživatele se zpětnou vazbou** . Loopback je určován na základě důvěryhodných peer signálů v tomto pořadí: skutečný peer TCP označený tokenem (`PEER_IP_HEADER` + `VIA_PROXY_HEADER`, co vidí politika), vlastní verdikt `AUTHZ_HEADER_PEER_LOCALITY` kanálu (co vidí obslužné nástroje trasy, důvěryhodné pouze při nastavení `OMNIROUTE_PEER_STAMP_TOKEN` ) nebo skutečný soketový peer pro přímé volající. `Host` / `nextUrl.hostname` nejsou nikdy konzultovány a zápis prvního hesla (`POST /api/settings/require-login`) je pod stejným omezením, spíše než aby byl otevřen pro každého síťového partnera (GHSA-7pq4-8pvv-rx7r). `managementPolicy` předává svůj vlastní verdikt `peerContext` explicitně, takže hlavičky požadavku ORIGINAL (pre-strip) o tom nikdy nerozhodují.
 
 ### Úroveň 3 — MANAGEMENT (výchozí)
 

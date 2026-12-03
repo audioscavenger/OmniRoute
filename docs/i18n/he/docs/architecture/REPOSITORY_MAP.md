@@ -4,9 +4,9 @@
 
 ---
 
-> **מה גר איפה: כל ספרייה ברמה העליונה וקובץ שורש במעקב, עם מטרה בשורה אחת.** עדכון אחרון: 2026-11-13 (OmniRoute v3.8.54)
+> **מה גר איפה: כל ספרייה ברמה העליונה וקובץ שורש במעקב, עם מטרה בשורה אחת.**
 >
-> השתמש במפה זו כדי להתמצא בבסיס הקוד, ולאחר מכן עקוב אחר הקישורים למסמכים הייעודיים. ספירת הקבצים נמדדה עם `git ls-files` בתאריך לעיל. הם משתנים כמעט בכל שחרור, אז התייחסו אליהם כסדרי גודל.
+> השתמש במפה זו כדי להתמצא בבסיס הקוד, ולאחר מכן עקוב אחר הקישורים למסמכים הייעודיים. ספירת הקבצים מגיעה מ- `git ls-files` ומשתנות כמעט בכל מהדורה. התייחס אליהם כסדרי גודל.
 
 ## עץ ברמה העליונה
 
@@ -225,6 +225,8 @@ src/
 
 מסלולי API עוקבים אחר `Route → CORS → Zod validation → optional auth → policy → handler`; ראה [ARCHITECTURE.md](ARCHITECTURE.md) ו- [API_REFERENCE.md](../reference/API_REFERENCE.md).
 
+מסכי הרדאר גלויים כברירת מחדל. סנכרון העדכון מתחיל לאחר הסכמה ממסך הרדאר או השכבות החינמיות. ראה [הפעלת מכ"ם](../frameworks/RADAR.md#flag-radar_enabled-default-off).
+
 ### ספריות שרת `src/lib/` —
 
 בערך 90 תיקיות משנה ועוד כ-90 מודולים ברמה העליונה. קבוצות עיקריות:
@@ -260,14 +262,14 @@ src/
 
 ### מסד נתונים `src/lib/db/` —
 
-| נָתִיב                | מַטָרָה                                                                                                            |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| `db/core.ts`          | `getDbInstance()` singleton (WAL journaling)                                                                       |
-| `db/migrations/`      | העברות `.sql` ממוספרות ואידימונטיות (236 קבצים בזמן כתיבת שורות אלה; מספור שומרי `check-migration-numbering.mjs` ) |
-| `db/migrationRunner/` | רץ הגירה                                                                                                           |
-| `db/adapters/`        | מתאמי מנהל התקן SQLite (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                           |
-| `db/repositories/`    | יישומי מאגר SQLite (שילובים, הגדרות קבועות מראש של מגרש משחקים, תצורת ניתוב)                                       |
-| `db/<domain>.ts`      | כ-175 מודולי דומיינים (ספקים, שילובים, apiKeys, הגדרות, שימוש, ...) — תמיד מייבאים אותם ישירות                     |
+| נָתִיב                | מַטָרָה                                                                                                             |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `db/core.ts`          | `getDbInstance()` singleton (WAL journaling)                                                                        |
+| `db/migrations/`      | העברות `.sql` ממוספרות ואידימונטיות (236 קבצים בזמן כתיבת שורות אלו; מספור שומרים `check-migration-numbering.mjs` ) |
+| `db/migrationRunner/` | רץ הגירה                                                                                                            |
+| `db/adapters/`        | מתאמי מנהל התקן SQLite (better-sqlite3, node:sqlite, bun:sqlite, sql.js)                                            |
+| `db/repositories/`    | יישומי מאגר SQLite (שילובים, הגדרות קבועות מראש של מגרש משחקים, תצורת ניתוב)                                        |
+| `db/<domain>.ts`      | כ-175 מודולי דומיין (ספקים, שילובים, apiKeys, הגדרות, שימוש, ...) — תמיד מייבאים אותם ישירות                        |
 
 ### `src/domain/`, `src/server/`, `src/shared/`
 
@@ -451,25 +453,26 @@ scripts/
 
 נקודות כניסה בשימוש תכוף:
 
-| תַסרִיט                                                             | מַטָרָה                                                                                |
-| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| `dev/run-next.mjs`                                                  | `npm run dev` / `npm start`                                                            |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (בנייה עצמאית Next.js )                                                |
-| `build/prepublish.ts`                                               | `npm run build:cli`: מרכיב את ה-npm `dist/`                                            |
-| `build/postinstall.mjs`                                             | npm `postinstall` וו                                                                   |
-| `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                           |
-| `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (מחדש את PROVIDER_REFERENCE.md)                       |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (יוצר `src/app/docs/lib/openapi.generated.ts`)                         |
-| `i18n/run-translation.mjs`                                          | `npm run i18n:run` (מראות מסמכים)                                                      |
-| `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                              |
-| `release/aggregate-changelog.mjs`                                   | מקפל שברי `changelog.d/` לתוך `CHANGELOG.md`                                           |
-| `check/check-fabricated-docs.mjs`                                   | `npm run check:fabricated-docs` (שער דיוק דוק)                                         |
-| `check/check-tracked-artifacts.mjs`                                 | `npm run check:tracked-artifacts` (חוסם נתיבי שורש `_*` במעקב)                         |
-| `quality/check-quality-ratchet.mjs`                                 | `npm run quality:ratchet` (מחגר מטרי נגד `config/quality/`)                            |
-| `dev/run-playwright-tests.mjs`                                      | `npm run test:e2e`                                                                     |
-| `dev/run-protocol-clients-tests.mjs`, `dev/run-ecosystem-tests.mjs` | `npm run test:protocols:e2e`, `npm run test:ecosystem`                                 |
-| `dev/new-worktree.sh`                                               | יוצר עץ עבודה מבודד לפיתוח — see [WORKTREE_ISOLATION.md](../ops/WORKTREE_ISOLATION.md) |
-| `dev/sync-ui-kit.sh`                                                | מסנכרן `packages/ui-kit/src` ל-commit מוצמד במעלה הזרם                                 |
+| תַסרִיט                                                             | מַטָרָה                                                                               |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `dev/run-next.mjs`                                                  | `npm run dev` / `npm start`                                                           |
+| `build/build-next-isolated.mjs`                                     | בונה Next.js לאחר בדיקת התלות המקורית ב- `npm run build` ו- `npm run build:fast`      |
+| `build/colocate-standalone.mjs`                                     | מאגד עובדים עצמאיים לאחר Next.js מצליח ב- `npm run build`                             |
+| `build/prepublish.ts`                                               | `npm run build:cli`: מרכיב את ה-npm `dist/`                                           |
+| `build/postinstall.mjs`                                             | npm `postinstall` וו                                                                  |
+| `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                          |
+| `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (מחדש את PROVIDER_REFERENCE.md)                      |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (יוצר `src/app/docs/lib/openapi.generated.ts`)                   |
+| `i18n/run-translation.mjs`                                          | `npm run i18n:run` (מראות מסמכים)                                                     |
+| `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                             |
+| `release/aggregate-changelog.mjs`                                   | מקפל שברי `changelog.d/` לתוך `CHANGELOG.md`                                          |
+| `check/check-fabricated-docs.mjs`                                   | `npm run check:fabricated-docs` (שער דיוק דוק)                                        |
+| `check/check-tracked-artifacts.mjs`                                 | `npm run check:tracked-artifacts` (חוסם נתיבי שורש `_*` במעקב)                        |
+| `quality/check-quality-ratchet.mjs`                                 | `npm run quality:ratchet` (מחגר מטרי נגד `config/quality/`)                           |
+| `dev/run-playwright-tests.mjs`                                      | `npm run test:e2e`                                                                    |
+| `dev/run-protocol-clients-tests.mjs`, `dev/run-ecosystem-tests.mjs` | `npm run test:protocols:e2e`, `npm run test:ecosystem`                                |
+| `dev/new-worktree.sh`                                               | יוצר עץ עבודה פיתוח מבודד — see [WORKTREE_ISOLATION.md](../ops/WORKTREE_ISOLATION.md) |
+| `dev/sync-ui-kit.sh`                                                | מסנכרן `packages/ui-kit/src` ל-commit מוצמד במעלה הזרם                                |
 
 מלאי שער ומדיניות: [QUALITY_GATES.md](QUALITY_GATES.md).
 

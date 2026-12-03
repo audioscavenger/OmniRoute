@@ -14,10 +14,12 @@ Výchozí zásada mezi poskytovateli umožňuje až tři pokusy poskytovatelů, 
 
 - **Kombinace** selhání mezi jejich cíli podle vlastní strategie a nastavení komba.
 - **Holé ID modelu** (bez předpony `provider/` ), kterou obsluhuje několik aktivních poskytovatelů, bez komba tohoto přesného názvu, se nejprve odešle do výběrů odvozených poskytovatelů. Pokud tento pokus selže tak, že zásady selžou, stejný požadavek je odeslán dalšímu aktivnímu poskytovateli, který poskytuje id. Odpověď nese `x-omniroute-fallback-attempts` s počtem vyzkoušených poskytovatelů před tím, který odpověděl.
-  - Každý náhradník je autorizován přesně tak, jako by jej vybrala inference. Cíl, který klíč API zablokuje nebo nepřizná, je přeskočen bez upstream volání a klient dostane skutečnou upstream chybu, nikoli odmítnutí zásady pro cíl, který nikdy nepojmenoval.
-  - Pouze neúspěšná odpověď se posune dál: po prvním streamovaném bajtu se nic nepřeruší.
+  - Každý náhradník je autorizován přesně tak, jako kdyby jej vybrala inference. Cíl, který klíč API zablokuje nebo nepřizná, je přeskočen bez upstream volání a klient dostane skutečnou upstream chybu, nikoli odmítnutí zásady pro cíl, který nikdy nepojmenoval.
+  - Pouze neúspěšná odpověď se posune dál: po prvním streamovaném bajtu nic nepřejde.
   - Nouzová záměna záložního modelu se použije pouze v případě, že selhal každý poskytovatel požadovaného modelu.
   - Požadavek připojený k připojení (`x-omniroute-connection`) na něm zůstane.
   - Předpona id (`provider/model`) není nikdy přesměrována k jinému poskytovateli.
 
 Stavy obvodu jsou `closed`, `open` a `half_open`. Cooldown naplánuje ohraničenou sondu; úspěšná sonda uzavře obvod a neúspěšná sonda jej znovu otevře.
+
+Přepnutí při selhání poskytovatele běží uvnitř brány. Chování klienta během výpadku brány najdete [v části Když je samotný OmniRoute nedostupný](architecture/RESILIENCE_GUIDE.md#when-omniroute-itself-is-unreachable).

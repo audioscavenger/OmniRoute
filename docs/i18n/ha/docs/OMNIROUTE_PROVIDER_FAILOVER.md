@@ -21,3 +21,5 @@ Tsohuwar manufar mai ba da ƙetare tana ba da damar ƙoƙarce-ƙoƙarcen mai ba 
   - Ba a taɓa sake tura id ɗin da aka riga aka kafi (`provider/model`) zuwa wani mai badawa ba.
 
 Jihohin da'ira sune `closed`, `open`, da `half_open`. Wani sanyi yana tsara tsarin bincike mai iyaka; bincike mai nasara ya rufe da'irar kuma binciken da ya gaza sake buɗe shi.
+
+gazawar mai bayarwa yana gudana cikin ƙofar. Duba [Lokacin da OmniRoute kanta ba ta iya isa](architecture/RESILIENCE_GUIDE.md#when-omniroute-itself-is-unreachable) ga halayen abokin ciniki yayin fitan kofa.

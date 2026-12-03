@@ -4,9 +4,9 @@
 
 ---
 
-> **Ինչն է ապրում, որտեղ. յուրաքանչյուր հետևված վերին մակարդակի գրացուցակ և արմատային ֆայլ՝ մեկ տողով:** Վերջին թարմացումը՝ 2026-11-13 (OmniRoute v3.8.54)
+> **Ինչն է ապրում, որտեղ. յուրաքանչյուր հետևված վերին մակարդակի գրացուցակ և արմատային ֆայլ՝ մեկ տողով:**
 >
-> Օգտագործեք այս քարտեզը՝ ձեր ճանապարհը գտնելու կոդերի բազայի շուրջ, այնուհետև հետևեք հատուկ փաստաթղթերի հղումներին: Ֆայլերի քանակը չափվել է `git ls-files` ով վերը նշված ամսաթվին: Նրանք փոխվում են գրեթե յուրաքանչյուր թողարկման հետ, այնպես որ նրանց վերաբերվեք որպես մեծության կարգերի:
+> Օգտագործեք այս քարտեզը՝ ձեր ճանապարհը գտնելու կոդերի բազայի շուրջ, այնուհետև հետևեք հատուկ փաստաթղթերի հղումներին: Ֆայլերի քանակը գալիս է `git ls-files` ից և փոխվում է գրեթե յուրաքանչյուր թողարկման հետ: Վերաբերվեք նրանց որպես մեծության կարգերի:
 
 ## Վերին մակարդակի ծառ
 
@@ -225,6 +225,8 @@ src/
 
 API երթուղիները հետևում են `Route → CORS → Zod validation → optional auth → policy → handler`; տես [ARCHITECTURE.md](ARCHITECTURE.md) և [API_REFERENCE.md](../reference/API_REFERENCE.md).
 
+Ռադարի էկրանները տեսանելի են լռելյայն: Հոսքի համաժամացումը սկսվում է Radar-ի կամ Free Tiers էկրանի համաձայնությունից հետո: Տես [Ռադարի ակտիվացում](../frameworks/RADAR.md#flag-radar_enabled-default-off) :
+
 ### `src/lib/` — սերվերի գրադարաններ
 
 Մոտ 90 ենթաթղթապանակ և մոտ 90 վերին մակարդակի մոդուլ: Հիմնական խմբեր.
@@ -275,7 +277,7 @@ API երթուղիները հետևում են `Route → CORS → Zod validatio
 | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `domain/policyEngine.ts`                                       | Քաղաքականության շարժիչ                                                                                                                                         |
 | `domain/fallbackPolicy.ts`, `lockoutPolicy.ts`, `costRules.ts` | Հետադարձ որոշումներ, արգելափակման քաղաքականություն, ծախսերի կանոններ                                                                                           |
-| `domain/quotaCache*.ts`, `quotaSnapshot*.ts`                   | Քվոտայի քեշը և լուսանկարի կայունությունը                                                                                                                       |
+| `domain/quotaCache*.ts`, `quotaSnapshot*.ts`                   | Քվոտայի քեշը և լուսանկարի համառությունը                                                                                                                        |
 | `domain/assessment/`                                           | Մոդելի գնահատում (գնահատող, դասակարգող, ինքնաբուժող)                                                                                                           |
 | `server/authz/`                                                | Թույլտվության խողովակաշարի և երթուղու պահակ (`routeGuard.ts`) — տես [AUTHZ_GUIDE.md](AUTHZ_GUIDE.md), [ROUTE_GUARD_TIERS.md](../security/ROUTE_GUARD_TIERS.md) |
 | `server/origin/`, `server/cors/`                               | Public/MCP/WS ծագման բանաձեւը եւ CORS — տես [CORS.md](../security/CORS.md)                                                                                     |
@@ -413,7 +415,7 @@ open-sse/
 
 ## `scripts/` — կառուցում, դարպասներ և գործիքավորում
 
-Մոտ 435 հետևված ֆայլ: Նոր սկրիպտները գնում են `AGENTS.md` կողմից թույլատրված ենթաթղթապանակներից մեկում; միանվագ կոդը մտնում է `scripts/ad-hoc/` ում:
+Մոտ 435 հետագծված ֆայլ: Նոր սկրիպտները գնում են `AGENTS.md` կողմից թույլատրված ենթաթղթապանակներից մեկում; միանվագ կոդը մտնում է `scripts/ad-hoc/` ում:
 
 ```
 scripts/
@@ -454,12 +456,13 @@ scripts/
 | Սցենար                                                              | Նպատակը                                                                                                       |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` վազող                                                                             |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js ինքնուրույն կառուցում)                                                               |
+| `build/build-next-isolated.mjs`                                     | Կառուցում է Next.js `npm run build` ում և `npm run build:fast` ում բնիկ կախվածության ստուգումից հետո          |
+| `build/colocate-standalone.mjs`                                     | Փաթեթավորում է ինքնուրույն աշխատողներին այն բանից հետո, երբ Next.js հաջողության է հասնում `npm run build` ում |
 | `build/prepublish.ts`                                               | `npm run build:cli`: հավաքում է npm `dist/` ը                                                                 |
 | `build/postinstall.mjs`                                             | npm `postinstall` կեռիկ                                                                                       |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                                  |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (վերականգնում է PROVIDER_REFERENCE.md)                                       |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (առաջացնում է `src/app/docs/lib/openapi.generated.ts`)                                        |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (առաջացնում է `src/app/docs/lib/openapi.generated.ts`)                                   |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (փաստաթղթերի հայելիներ)                                                                    |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                                     |
 | `release/aggregate-changelog.mjs`                                   | Ծալում է `changelog.d/` բեկորները `CHANGELOG.md`                                                              |

@@ -4,9 +4,9 @@
 
 ---
 
-> **Шта где живи: сваки праћени директоријум највишег нивоа и роот фајл, са сврхом у једном реду.** Последње ажурирано: 2026-11-13 (OmniRoute в3.8.54)
+> **Шта где живи: сваки праћени директоријум највишег нивоа и роот фајл, са сврхом у једном реду.**
 >
-> Користите ову мапу да бисте се снашли у бази кодова, а затим пратите везе до наменских докумената. Број датотека је мерен помоћу `git ls-files` на датум изнад. Они се мењају са скоро сваким издањем, па их третирајте као редове величине.
+> Користите ову мапу да бисте се снашли у бази кодова, а затим пратите везе до наменских докумената. Број датотека долази од `git ls-files` и мења се са скоро сваким издањем. Третирајте их као редове величине.
 
 ## Дрво највишег нивоа
 
@@ -210,7 +210,7 @@ src/
 
 ### `src/app/` — рутер за апликације
 
-| Пут                                                                 | Сврха                                                                                                                                                                                     |
+| Пут                                                                 | сврха                                                                                                                                                                                     |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `app/api/v1/`                                                       | Јавни API компатибилан са ОпенАИ: ћаскање, довршетак, одговори, поруке, уграђивање, слике, аудио, видео снимци, музика, преранжирање, модерације, претрага, датотеке, групе, вс, модели,… |
 | `app/api/v1beta/`                                                   | Крајње тачке у стилу Близанаца                                                                                                                                                            |
@@ -224,6 +224,8 @@ src/
 | `app/error.tsx`, `global-error.tsx`, `not-found.tsx`, `loading.tsx` | Границе грешака и резерве                                                                                                                                                                 |
 
 API руте прате `Route → CORS → Zod validation → optional auth → policy → handler`; види [ARCHITECTURE.md](ARCHITECTURE.md) и [API_REFERENCE.мд](../reference/API_REFERENCE.md).
+
+Радарски екрани су подразумевано видљиви. Синхронизација фида почиње након сагласности са екрана Радар или Фрее Тиерс. Погледајте [Активирање радара](../frameworks/RADAR.md#flag-radar_enabled-default-off).
 
 ### `src/lib/` — серверске библиотеке
 
@@ -240,7 +242,7 @@ API руте прате `Route → CORS → Zod validation → optional auth →
 | Додаци и услуге             | `plugins/`, `services/` (инсталатери уграђених услуга и супервизор)                                                 | [PLUGINS.md](../frameworks/PLUGINS.md), [EMBEDDED-SERVICES.md](../frameworks/EMBEDDED-SERVICES.md)                                             |
 | Рутирање и отпорност        | `combos/`, `routing/`, `resilience/`, `reasoningRouting/`, `promptCache/`                                           | [RESILIENCE_GUIDE.мд](RESILIENCE_GUIDE.md)                                                                                                     |
 | Проксији и умрежавање       | `proxyHealth/`, `proxySubscription/`, `proxyRelay/`, `proxyEvents/`, тунелски модули                                | [PROXY_GUIDE.мд](../ops/PROXY_GUIDE.md), [TUNNELS_GUIDE.мд](../ops/TUNNELS_GUIDE.md)                                                           |
-| Послови и распоред          | `jobs/`, `jobRegistry/`, `warmupScheduler/`                                                                         |                                                                                                                                                |
+| Послови и заказивање        | `jobs/`, `jobRegistry/`, `warmupScheduler/`                                                                         |                                                                                                                                                |
 | Уочљивост и извоз           | `monitoring/`, `logExport/`, `webhooks/`, `audit/`, `events/`                                                       | [LOG-EXPORT.md](../frameworks/LOG-EXPORT.md), [WEBHOOKS.md](../frameworks/WEBHOOKS.md)                                                         |
 | CLI и IDE интеграција       | `cliTools/`, `cli-helper/`, `vscode/`, `inspector/`, `versionManager/`                                              | [CLI-TOOLS.md](../reference/CLI-TOOLS.md), [VSCODE-COPILOT.md](../guides/VSCODE-COPILOT.md)                                                    |
 | Извори контекста            | `localCorpus/`, `notion/`, `obsidian/`                                                                              | [LOCAL_CORPUS_CONTEXT.мд](../frameworks/LOCAL_CORPUS_CONTEXT.md)                                                                               |
@@ -248,19 +250,19 @@ API руте прате `Route → CORS → Zod validation → optional auth →
 
 Модули највишег нивоа које вреди знати:
 
-| Филе                                                           | Сврха                                                                 |
+| Филе                                                           | сврха                                                                 |
 | -------------------------------------------------------------- | --------------------------------------------------------------------- |
 | `cacheLayer.ts`, `idempotencyLayer.ts`, `semanticCache.ts`     | Кеширање одговора и идемпотенција                                     |
 | `webhookDispatcher.ts`                                         | Испорука веб-хука са потписом ХМАЦ-а                                  |
 | `cloudflaredTunnel.ts`, `ngrokTunnel.ts`, `tailscaleTunnel.ts` | Менаџери тунела                                                       |
 | `tokenHealthCheck*.ts`, `tokenRefreshCircuit.ts`               | Провере здравља акредитива у позадини и коло за освежавање            |
-| `streamingPiiTransform.ts`, `streamingCredentialTransform.ts`  | Стреаминг средства за дезинфекцију                                    |
+| `streamingPiiTransform.ts`, `streamingCredentialTransform.ts`  | Дезинфекциона средства за стримовање одговора                         |
 | `gracefulShutdown.ts`, `serverLifecycle.ts`                    | Животни циклус процеса                                                |
 | `*.stub.ts`                                                    | Стубови профила за изградњу замењени псеудонимима у `next.config.mjs` |
 
 ### `src/lib/db/` — база података
 
-| Пут                   | Сврха                                                                                                                     |
+| Пут                   | сврха                                                                                                                     |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | `db/core.ts`          | `getDbInstance()` синглетон (WAL дневник)                                                                                 |
 | `db/migrations/`      | Нумерисане, идемпотентне `.sql` миграције (236 фајлова у време писања; `check-migration-numbering.mjs` чувари нумерисање) |
@@ -271,7 +273,7 @@ API руте прате `Route → CORS → Zod validation → optional auth →
 
 ### `src/domain/`, `src/server/`, `src/shared/`
 
-| Пут                                                            | Сврха                                                                                                                                                    |
+| Пут                                                            | сврха                                                                                                                                                    |
 | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `domain/policyEngine.ts`                                       | Мотор политике                                                                                                                                           |
 | `domain/fallbackPolicy.ts`, `lockoutPolicy.ts`, `costRules.ts` | Резервне одлуке, политика закључавања, правила о трошковима                                                                                              |
@@ -413,7 +415,7 @@ open-sse/
 
 ## `scripts/` — градња, капије и алати
 
-Око 435 праћених фајлова. Нове скрипте иду у једну од поддиректорија које `AGENTS.md` дозвољава; једнократни код иде у `scripts/ad-hoc/`.
+Око 435 праћених фајлова. Нове скрипте иду у један од подфолдера које дозвољава `AGENTS.md`; једнократни код иде у `scripts/ad-hoc/`.
 
 ```
 scripts/
@@ -451,15 +453,16 @@ scripts/
 
 Често коришћене улазне тачке:
 
-| Скрипта                                                             | Сврха                                                                                        |
+| Скрипта                                                             | сврха                                                                                        |
 | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` тркач                                                            |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js самостална верзија)                                                 |
+| `build/build-next-isolated.mjs`                                     | Гради Next.js након изворне провере зависности у `npm run build` и `npm run build:fast`      |
+| `build/colocate-standalone.mjs`                                     | Групује самосталне раднике након што Next.js успе у `npm run build`                          |
 | `build/prepublish.ts`                                               | `npm run build:cli`: саставља нпм `dist/`                                                    |
 | `build/postinstall.mjs`                                             | нпм `postinstall` кука                                                                       |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                 |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` (регенерише PROVIDER_REFERENCE.мд)                          |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` (генерира `src/app/docs/lib/openapi.generated.ts`)                           |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` (генерира `src/app/docs/lib/openapi.generated.ts`)                      |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (огледала докумената)                                                     |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                    |
 | `release/aggregate-changelog.mjs`                                   | Преклапа `changelog.d/` фрагменте у `CHANGELOG.md`                                           |

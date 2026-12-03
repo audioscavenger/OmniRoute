@@ -4,9 +4,9 @@
 
 ---
 
-> **എന്താണ് ജീവിക്കുന്നത്: ട്രാക്ക് ചെയ്ത എല്ലാ ടോപ്പ്-ലെവൽ ഡയറക്ടറിയും റൂട്ട് ഫയലും, ഒറ്റവരി ഉദ്ദേശ്യത്തോടെ.** അവസാനം അപ്ഡേറ്റ് ചെയ്തത്: 2026-11-13 (OmniRoute v3.8.54)
+> **എന്താണ് ജീവിക്കുന്നത്: ട്രാക്ക് ചെയ്ത എല്ലാ ടോപ്പ്-ലെവൽ ഡയറക്ടറിയും റൂട്ട് ഫയലും, ഒറ്റവരി ഉദ്ദേശ്യത്തോടെ.**
 >
-> കോഡ്ബേസിൽ നിങ്ങളുടെ വഴി കണ്ടെത്താൻ ഈ മാപ്പ് ഉപയോഗിക്കുക, തുടർന്ന് സമർപ്പിത ഡോക്സിലേക്കുള്ള ലിങ്കുകൾ പിന്തുടരുക. ഫയലുകളുടെ എണ്ണം മുകളിലുള്ള തീയതിയിൽ `git ls-files` ഉപയോഗിച്ച് അളന്നു. മിക്കവാറും എല്ലാ റിലീസുകളിലും അവ മാറുന്നു, അതിനാൽ അവയെ മാഗ്നിറ്റ്യൂഡ് ഓർഡറായി പരിഗണിക്കുക.
+> കോഡ്ബേസിൽ നിങ്ങളുടെ വഴി കണ്ടെത്താൻ ഈ മാപ്പ് ഉപയോഗിക്കുക, തുടർന്ന് സമർപ്പിത ഡോക്സിലേക്കുള്ള ലിങ്കുകൾ പിന്തുടരുക. ഫയലുകളുടെ എണ്ണം `git ls-files` ൽ നിന്ന് വരുന്നു, മിക്കവാറും എല്ലാ റിലീസുകളിലും മാറും. അവയെ മാഗ്നിറ്റ്യൂഡ് ഓർഡറായി പരിഗണിക്കുക.
 
 ## ഉയർന്ന നിലയിലുള്ള മരം
 
@@ -36,7 +36,7 @@ OmniRoute/
 └── (root files — see below)
 ```
 
-ലോക്കൽ, ജനറേറ്റഡ് അല്ലെങ്കിൽ സ്വകാര്യ പാതകൾ (എല്ലാം അവഗണിക്കപ്പെട്ടവയാണ്, ഒരിക്കലും ചെയ്തിട്ടില്ല, കൂടുതൽ വിവരിച്ചിട്ടില്ല):
+പ്രാദേശികമോ സൃഷ്ടിച്ചതോ സ്വകാര്യമായതോ ആയ പാതകൾ (എല്ലാം അവഗണിക്കപ്പെട്ടവയാണ്, ഒരിക്കലും പ്രതിജ്ഞാബദ്ധമല്ല, കൂടുതൽ വിവരിച്ചിട്ടില്ല):
 
 ```
 node_modules/            # npm dependencies
@@ -225,6 +225,8 @@ src/
 
 API റൂട്ടുകൾ `Route → CORS → Zod validation → optional auth → policy → handler` പിന്തുടരുന്നു; [ARCHITECTURE.md](ARCHITECTURE.md), [API_REFERENCE കാണുക .md](../reference/API_REFERENCE.md).
 
+റഡാർ സ്ക്രീനുകൾ സ്ഥിരസ്ഥിതിയായി ദൃശ്യമാകും. റഡാർ അല്ലെങ്കിൽ ഫ്രീ ടയർ സ്ക്രീനിൽ നിന്നുള്ള സമ്മതത്തിന് ശേഷം ഫീഡ് സമന്വയം ആരംഭിക്കുന്നു. [റഡാർ സജീവമാക്കൽ](../frameworks/RADAR.md#flag-radar_enabled-default-off) കാണുക.
+
 ### `src/lib/` — സെർവർ ലൈബ്രറികൾ
 
 ഏകദേശം 90 സബ്ഫോൾഡറുകളും കൂടാതെ 90 ടോപ്പ് ലെവൽ മൊഡ്യൂളുകളും. പ്രധാന ഗ്രൂപ്പുകൾ:
@@ -232,9 +234,9 @@ API റൂട്ടുകൾ `Route → CORS → Zod validation → optional aut
 | ഏരിയ                          | ഫോൾഡറുകൾ / ഫയലുകൾ                                                                                                   | ഡീപ് ഡൈവ്                                                                                                                                      |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | ഡാറ്റാബേസ്                    | `db/` — ഡൊമെയ്ൻ മൊഡ്യൂളുകൾ, `migrations/`, `adapters/`, `repositories/`, `migrationRunner/`                         | [`src/lib/db/AGENTS.md`](../../src/lib/db/AGENTS.md), [DATABASE_GUIDE.md](../ops/DATABASE_GUIDE.md)                                            |
-| ഉപയോഗവും ക്വാട്ടയും ചെലവും    | `usage/`, `quota/`, `spend/`                                                                                        | [QUOTA_SHARE.md](../routing/QUOTA_SHARE.md), [COST_TRACKING.md](../guides/COST_TRACKING.md)                                                    |
+| ഉപയോഗം, ക്വാട്ട, ചെലവ്        | `usage/`, `quota/`, `spend/`                                                                                        | [QUOTA_SHARE.md](../routing/QUOTA_SHARE.md), [COST_TRACKING.md](../guides/COST_TRACKING.md)                                                    |
 | ദാതാക്കളും മോഡലുകളും          | `providers/`, `providerModels/`, `modelValidation/`, `catalog/`, `radar/`, `freeProxyProviders/`                    | [RADAR.md](../frameworks/RADAR.md), [MODEL-VALIDATION.md](../guides/MODEL-VALIDATION.md)                                                       |
-| OAuth, ക്രെഡൻഷ്യലുകൾ          | `oauth/` (ദാതാക്കൾ/, സേവനങ്ങൾ/, utils/), `zed-oauth/`, `copilot/`, `cursor/`, `credentialHealth/`                   | `resolvePublicCred()` (ഓപ്പറേറ്റർ ഡോക്, പൊതുവായി നൽകിയിട്ടില്ല)                                                                                |
+| OAuth, യോഗ്യതാപത്രങ്ങൾ        | `oauth/` (ദാതാക്കൾ/, സേവനങ്ങൾ/, utils/), `zed-oauth/`, `copilot/`, `cursor/`, `credentialHealth/`                   | `resolvePublicCred()` (ഓപ്പറേറ്റർ ഡോക്, പൊതുവായി നൽകിയിട്ടില്ല)                                                                                |
 | സുരക്ഷയും ഭരണവും              | `guardrails/`, `compliance/`, `pii/`, `security/`                                                                   | [GUARDRAILS.md](../security/GUARDRAILS.md), [COMPLIANCE.md](../security/COMPLIANCE.md)                                                         |
 | ഏജൻ്റ് സവിശേഷതകൾ              | `a2a/`, `acp/`, `cloudAgent/`, `memory/`, `skills/`, `agentSkills/`                                                 | [AGENT_PROTOCOLS_GUIDE.md](../frameworks/AGENT_PROTOCOLS_GUIDE.md), [MEMORY.md](../frameworks/MEMORY.md), [SKILLS.md](../frameworks/SKILLS.md) |
 | പ്ലഗിനുകളും സേവനങ്ങളും        | `plugins/`, `services/` (എംബെഡഡ്-സർവീസ് ഇൻസ്റ്റാളറുകളും സൂപ്പർവൈസറും)                                               | [PLUGINS.md](../frameworks/PLUGINS.md), [EMBEDDED-SERVICES.md](../frameworks/EMBEDDED-SERVICES.md)                                             |
@@ -276,7 +278,7 @@ API റൂട്ടുകൾ `Route → CORS → Zod validation → optional aut
 | `domain/policyEngine.ts`                                       | പോളിസി എഞ്ചിൻ                                                                                                                                            |
 | `domain/fallbackPolicy.ts`, `lockoutPolicy.ts`, `costRules.ts` | ഫാൾബാക്ക് തീരുമാനങ്ങൾ, ലോക്കൗട്ട് നയം, ചെലവ് നിയമങ്ങൾ                                                                                                    |
 | `domain/quotaCache*.ts`, `quotaSnapshot*.ts`                   | ക്വാട്ട കാഷെയും സ്നാപ്പ്ഷോട്ട് പെർസിസ്റ്റൻസും                                                                                                            |
-| `domain/assessment/`                                           | മോഡൽ വിലയിരുത്തൽ (അസെസ്സർ, കാറ്റഗറൈസർ, സെൽഫ് ഹീലർ)                                                                                                       |
+| `domain/assessment/`                                           | മോഡൽ അസസ്മെൻ്റ് (അസെസ്സർ, കാറ്റഗറൈസർ, സെൽഫ് ഹീലർ)                                                                                                        |
 | `server/authz/`                                                | ഓതറൈസേഷൻ പൈപ്പ് ലൈനും റൂട്ട് ഗാർഡും (`routeGuard.ts`) — കാണുക [AUTHZ_GUIDE.md](AUTHZ_GUIDE.md), [ROUTE_GUARD_TIERS.md](../security/ROUTE_GUARD_TIERS.md) |
 | `server/origin/`, `server/cors/`                               | Public/MCP/WS ഉത്ഭവ മിഴിവും CORS — [CORS.md](../security/CORS.md) കാണുക                                                                                  |
 | `server/ws/`                                                   | തത്സമയ ഡാഷ്ബോർഡ് WebSocket സെർവർ                                                                                                                         |
@@ -454,12 +456,13 @@ scripts/
 | സ്ക്രിപ്റ്റ്                                                        | ഉദ്ദേശ്യം                                                                                                     |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | `dev/run-next.mjs`                                                  | `npm run dev` / `npm start` റണ്ണർ                                                                             |
-| `build/build-next-isolated.mjs`                                     | `npm run build` (Next.js ഒറ്റപ്പെട്ട ബിൽഡ്)                                                                   |
+| `build/build-next-isolated.mjs`                                     | `npm run build`, `npm run build:fast` എന്നിവയിലെ നേറ്റീവ് ഡിപൻഡൻസി പരിശോധനയ്ക്ക് ശേഷം Next.js നിർമ്മിക്കുന്നു |
+| `build/colocate-standalone.mjs`                                     | `npm run build` ൽ Next.js വിജയിച്ചതിന് ശേഷം ഒറ്റപ്പെട്ട തൊഴിലാളികളെ ബണ്ടിലുകൾ ചെയ്യുന്നു                      |
 | `build/prepublish.ts`                                               | `npm run build:cli`: npm `dist/` കൂട്ടിച്ചേർക്കുന്നു                                                          |
 | `build/postinstall.mjs`                                             | npm `postinstall` ഹുക്ക്                                                                                      |
 | `build/publicOpenApi.mjs`                                           | `npm run gen:public-openapi`                                                                                  |
 | `docs/gen-provider-reference.ts`                                    | `npm run gen:provider-reference` ( PROVIDER_REFERENCE.md പുനരുജ്ജീവിപ്പിക്കുന്നു)                             |
-| `docs/gen-openapi-module.mjs`                                       | `prebuild:docs` ( `src/app/docs/lib/openapi.generated.ts` സൃഷ്ടിക്കുന്നു)                                     |
+| `docs/gen-openapi-module.mjs`                                       | `npm run build:docs` ( `src/app/docs/lib/openapi.generated.ts` സൃഷ്ടിക്കുന്നു)                                |
 | `i18n/run-translation.mjs`                                          | `npm run i18n:run` (ഡോക്സ് മിററുകൾ)                                                                           |
 | `i18n/generate-route-namespaces.mjs`                                | `npm run gen:i18n-routes`                                                                                     |
 | `release/aggregate-changelog.mjs`                                   | `changelog.d/` ശകലങ്ങൾ `CHANGELOG.md` ലേക്ക് മടക്കുന്നു                                                       |

@@ -37,7 +37,7 @@ flowchart LR
 `main` ni veja za vsakodnevno integracijo. PR-je, odprte proti `main`,
 je običajno treba pred združitvijo preusmeriti na drugo ciljno vejo.
 
-## Sprostitev zamrznitve (vzporedni cikli)
+## Sprostitev zamrzovanja (vzporedni cikli)
 
 Ko se izdaja usklajuje, se odpre težava označevalca z oznako `release-freeze`. to** ne ustavi razvoja** :
 
@@ -48,7 +48,7 @@ Ko se izdaja usklajuje, se odpre težava označevalca z oznako `release-freeze`.
 Preden domnevate, da je veja, ki jo želite, združljiva, preverite odprto zamrznitev:
 
 ```bash
-gh issue list --repo diegosouzapw/OmniRoute --label release-freeze --state open
+gh issue list --repo cheaper-inference/OmniRoute --label release-freeze --state open
 ```
 
 Mehanika spajanja (lastnik `queue` oznaka → Mergify) je dokumentirana v [MERGE_TRAIN.md](./MERGE_TRAIN.md).

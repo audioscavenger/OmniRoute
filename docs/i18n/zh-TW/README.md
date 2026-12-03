@@ -6,266 +6,226 @@
 
 <div align="center">
 
-<img src="./docs/screenshots/MainOmniRoute.png" alt="OmniRoute 儀表板" width="820"/>
+<img src="./docs/screenshots/MainOmniRoute.png" alt="OmniRoute Dashboard" width="820"/>
 
 <br/>
 <br/>
 
-# 🚀 OmniRoute — 免費 AI 閘道
+# OmniRoute —免費的AI網關
 
-**由 [Diego Souza](https://github.com/diegosouzapw) 建立**
+**創作者：[迭戈·蘇薩](https://github.com/diegosouzapw)**
 
-<img src="./docs/diagrams/readme-hero.svg" width="100%" alt="OmniRoute — 永不停下編碼。每個 AI 工具 → 394 個提供者 — 其中 150+ 個免費 — 透過單一端點。Claude Code、Codex、Cursor、Cline、Copilot 與 Antigravity 皆可連接至免費的 Claude / GPT / Gemini，並具備自動回退功能。RTK + Caveman 堆疊式壓縮可節省 15–95% 的 token（平均約 89%）— 永遠不會達到限制。394 個 AI 提供者 · 150+ 個免費方案 · 每月約 16.2 億個免費 token · 22 種路由策略 · $0 即可開始。"/>
+<img src="./docs/diagrams/readme-hero.svg" width="100%" alt="OmniRoute — Never stop coding. Every AI tool → 395 providers — 140+ with a free offer — through one endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude / GPT / Gemini with auto-fallback. RTK + Caveman stacked compression saves 15–95% tokens (~89% avg) — never hit limits. 395 AI providers · 140+ with a free offer · 22 routing strategies · $0 to start. ~11.4B free tokens a month adding up every catalog row, ended offers included; ~117M a month counting each shared quota once."/>
 
 </div>
 
+<a id="free-tokens"></a>
 <div align="center">
 
-## 💰 每月來自第三方免費方案的約 16.2 億 Tokens
+## ~ 11.4B\* 第三方免費套餐每月免費代幣
 
 </div>
 
-> **請使用您自己的服務提供者帳戶。** 這是分別符合資格的第三方免費方案之預估總和，並非 OmniRoute 提供的 token 額度。請註冊、在需要時取得憑證，並連線您可以使用的服務提供者；每個服務提供者都自行控管其限制、可用性與條款。
+> **這裡的一切都是免費的。沒有付費專區。**<br/> ★[喜歡嗎？在GitHub上給我們加星標](https://github.com/cheaper-inference/OmniRoute)
+
+其他目錄的終身存取即時數據的費用從US 19 美元到US 49 美元不等。這裡一切都是免費的。 <sub>價格於 2026 年 11 月 18 日檢查。</sub>
+
+> **帶上您自己的提供者帳戶。**這些是第三方免費套餐，而不是OmniRoute授予的代幣。註冊，根據提供者的要求取得憑證，然後連接您可以使用的憑證。每個提供者都有自己的限制、可用性和條款。
 >
-> 手動疊加免費方案非常痛苦——數十個 SDK、數十種速率限制，而且完全不知道自己實際擁有多少額度。OmniRoute 目錄收錄 **34 個週期性額度池金鑰中的 465 個免費方案項目**，並根據 **17 個已公布正數月度預算的額度池，加上 Groq 的五個按模型計算的上限** 計算 token 標題數值，並依共用額度池去重。只有在完成區域身分驗證後才會開放的額度（目前為 ModelScope）會另外顯示，區域身分驗證後再增加約 600 萬，且永遠不會加總至標題數值中。結果會持續顯示於儀表板（`/dashboard/free-tiers`）。
+> 手動堆疊免費套餐意味著數十個SDKs、數十個速率限制，並且不清楚您還剩下什麼。 OmniRoute保留 252 個可自由存取的目錄行，並從 19 個具有已發布配額的池中計算實際數字，每個共享池計數一次。僅在區域身份驗證（今天為ModelScope）後開放的配額被分開顯示， +~落後於區域身份驗證 6M，並且從未添加到實際數字中。剩下的內容顯示在儀表板上（`/dashboard/free-tiers`）。
 
-<img src="./docs/diagrams/free-tier-budget.svg" width="100%" alt="OmniRoute 免費方案預算卡：每月穩定提供約 16.2 億個免費 tokens，第一個月在加上註冊點數後最高可達約 22.2 億個，來自涵蓋 465 個目錄免費方案項目的 34 個已記錄週期性額度池金鑰，並透過單一端點提供。誠實且依額度池去重的計算方式——每個共用額度池只計算一次，包括 17 個已公布正數月度 token 預算的週期性額度池，以及 Groq 的五個按模型計算的上限；條款風險目錄中有 12 個服務提供者被標記為應避免使用，由您自行決定。預算列包含 Mistral 10 億、Nara 2.1 億、LLM7 1.5 億、xKiro 1.5 億、Groq 3,000 萬（五個按模型計算的上限）及較小的額度池，另外分別顯示首月註冊點數與永久免費且無 token 上限的服務提供者，因此不會讓標題數值膨脹。在 /dashboard/free-tiers 上查看即時已使用／剩餘額度。"/>
+<img src="./docs/diagrams/free-tier-budget.svg" width="100%" alt="OmniRoute free-tier budget card. ~11.4B free tokens a month adding up every catalog row, ended offers included; ~117M a month counting each shared quota once. Up to ~181M in your first month with one-time signup credits. 19 pools with a published quota and 252 catalog rows with free access behind one endpoint, catalog audited 2026-11-27. The bar shows where the real figure comes from, one segment per pool. Signup credits and free providers without a token cap are listed apart and never added to it. Live used and remaining tokens on /dashboard/free-tiers."/>
 
-> `/dashboard/free-tiers` 即時頁面的動畫摘要。完整方法說明（額度池去重、點數層級、服務提供者條款）：**[docs/reference/FREE_TIERS.md](docs/reference/FREE_TIERS.md)**。
+<sub>\* 目錄中每一行的總和，包括最終優惠，免費層目錄的計數方式。以每個共享配額計算一次，目前每個提供者的一個帳戶每月大約達到~ 117M。[我們如何計算→](docs/reference/FREE_TIERS.md#how-we-count)</sub>
+
+> 即時`/dashboard/free-tiers`頁面的動畫摘要。每個數字的計算方式：** [docs/reference/FREE_TIERS.md#我們如何數數](docs/reference/FREE_TIERS.md#how-we-count)**。
 >
-> <sub>這些數據每兩週會依據即時目錄重新稽核，並且**可能上升也可能下降**——服務提供者結束免費方案，數字就會下降；新的服務提供者加入，數字就會上升。我們公布的是目錄實際計算出的結果，絕不以向上取整的最佳情況呈現。</sub>
+> <sub>目錄上次審核時間為 2026 年 11 月 27 日。這些數字是雙向移動的。提供者結束了免費套餐，實際數量下降。一顆新的登陸並爬升。我們發布目錄計算的結果，而不是匯總的最佳情況。</sub>
 
 <br/>
 
 <div align="center">
 
-<h3>
+### 加入社區
 
-⭐ 如果 OMNIROUTE 幫助您節省費用並讓工作更輕鬆，請為儲存庫點選 Star。
+**👋關注維護者—首先取得新的提供者、版本和提示：**
 
-</h3>
+[![在LinkedIn上關注迭戈](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/) [![在GitHub上關注 @diegosouzapw](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c) ](https://github.com/diegosouzapw)
 
-[![星標](https://img.shields.io/github/stars/diegosouzapw/OmniRoute?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw/OmniRoute)
-<a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="diegosouzapw%2FOmniRoute | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-[![Star History 排名](https://api.star-history.com/badge?repo=diegosouzapw/OmniRoute&theme=dark)](https://www.star-history.com/diegosouzapw/omniroute)
-[![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-omniroute)](https://olud.ai/project/diegosouzapw-omniroute.html)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c) ](https://discord.gg/U47eFqAXCn) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c) ](https://t.me/omnirouteOficial) [![WhatsApp全球](https://img.shields.io/badge/WhatsApp_Global-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&color=e5ac82&labelColor=20211c)](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) [![WhatsApp巴西](https://img.shields.io/badge/WhatsApp_Brasil-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&color=e5ac82&labelColor=20211c)](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) [![網站](https://img.shields.io/badge/Website-omniroute.online-blue?logo=google-chrome&logoColor=white&color=e5ac82&labelColor=20211c)](https://omniroute.online)
 
-### 💬 加入社群
+**問題、提供者提示、路線圖和支援→ [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/omnirouteOficial) · WhatsApp [🌍 Global](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 Brasil](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢官方管道](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R)/[門戶](https://portal.sthub.com.br/communities/groups/st-hub/channels/Omniroute-World-8kRjmK)**
 
-**👋 追蹤維護者——優先取得新服務提供者、版本發布與技巧：**
+[![星](https://img.shields.io/github/stars/cheaper-inference/OmniRoute?style=flat&logo=github&logoColor=white&label=Stars&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/OmniRoute)
+<a href="https://trendshift.io/repositories/23589" target="_blank"><img src="https://trendshift.io/api/badge/repositories/23589" alt="cheaper-inference%2FOmniRoute | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+[![明星歷史排名](https://api.star-history.com/badge?repo=cheaper-inference/OmniRoute&theme=dark)](https://www.star-history.com/cheaper-inference/omniroute) [![olud.ai](https://olud.ai/badge.php?tool=diegosouzapw-omniroute) ](https://olud.ai/project/diegosouzapw-omniroute.html) [![GitHub排名](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.omniroute.online%2Fdata%2Franking-badges.json&query=%24.values.globalRank&label=GitHub%20rank&logo=github&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.omniroute.online/community/#ranking) [![開源LLM網關](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.omniroute.online%2Fdata%2Franking-badges.json&query=%24.values.nichePosition&label=Open-source%20LLM%20gateways&color=e5ac82&labelColor=20211c)](https://www.omniroute.online/community/#ranking)
 
-[![在 LinkedIn 上追蹤 Diego](https://img.shields.io/badge/Follow_Diego_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&color=e5ac82&labelColor=20211c)](https://www.linkedin.com/in/diegosouzapw/)
-[![在 GitHub 上追蹤 @diegosouzapw](https://img.shields.io/github/followers/diegosouzapw?style=for-the-badge&logo=github&logoColor=white&label=Follow%20on%20GitHub&color=e5ac82&labelColor=20211c)](https://github.com/diegosouzapw)
-
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&color=e5ac82&labelColor=20211c)](https://discord.gg/U47eFqAXCn)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&color=e5ac82&labelColor=20211c)](https://t.me/omnirouteOficial)
-[![WhatsApp 全球](https://img.shields.io/badge/WhatsApp_Global-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&color=e5ac82&labelColor=20211c)](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)
-[![WhatsApp 巴西](https://img.shields.io/badge/WhatsApp_Brasil-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&color=e5ac82&labelColor=20211c)](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)
-[![網站](https://img.shields.io/badge/Website-omniroute.online-blue?logo=google-chrome&logoColor=white&color=e5ac82&labelColor=20211c)](https://omniroute.online)
-
-**問題、服務提供者建議、開發路線圖與支援 → [Discord](https://discord.gg/U47eFqAXCn) · [Telegram](https://t.me/omnirouteOficial) · WhatsApp [🌍 全球](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4) / [🇧🇷 巴西](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4) / [📢 官方頻道](https://whatsapp.com/channel/0029VbDwC7A3wtb5PN6a5t2R) / [入口網站](https://portal.sthub.com.br/communities/groups/st-hub/channels/Omniroute-World-8kRjmK)**
-
-<br/>
-
-## 📈 閘道持續成長
-
-<div align="center">
-
-|                     |        v3.8.50        | **v3.8.51** |      `v3.8.55+`       |
-| ------------------- | :-------------------: | :---------: | :-------------------: |
-| 🌐 提供者           |          352          |   **358**   |          394          |
-| 🧠 唯一聊天模型 ID  |         1320          |  **1374**   |         1491          |
-| 🖼️ 模態橋接         | 🆕 視覺 + 音訊 + 影片 |      ✓      |           ✓           |
-| 📡 Radar 免費目錄   |      🆕 選擇加入      |      ✓      |           ✓           |
-| ⚖️ 配額感知排程     |    🆕 Quota-Share     |      ✓      |           ✓           |
-| 📊 配額遙測         |        🆕 即時        |      ✓      |           ✓           |
-| 🧰 無頭模式         |           —           |      —      | 🆕 `serve --headless` |
-| 🛤️ LTS 軌道基礎架構 |           —           |      —      |      🆕 發行頻道      |
-| 🔎 模型探索 API     |           —           |      —      | 🆕 `/v1/models/query` |
-
-**→ [路線圖](ROADMAP.md) — 沿著軌道邁向 `v3.9.0 LTS`**
+<a href="https://www.omniroute.online/community/#ranking"><img src="https://www.omniroute.online/data/ranking-card.svg" width="100%" alt="OmniRoute star ranking: the top five open-source LLM gateways by GitHub stars, with only OmniRoute named. Updated daily from the GitHub API."/></a>
 
 </div>
 
 <br/>
 
-## 🧩 可用
+## 網關不斷成長
 
-[![npm 版本](https://img.shields.io/npm/v/omniroute?color=cb3837&logo=npm)](https://www.npmjs.com/package/omniroute)
-![NPM 每月下載量](https://img.shields.io/npm/dm/omniroute?label=npm/month&color=cb3837&logo=npm)
-[![Docker Hub](https://img.shields.io/docker/v/cheaperinference/omniroute?label=Docker%20Hub&logo=docker&color=2496ED)](https://hub.docker.com/r/cheaperinference/omniroute)
-[![授權條款：MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-![Docker 拉取次數](https://img.shields.io/docker/pulls/diegosouzapw/omniroute?label=docker%20pulls&logo=docker&color=2496ED)
-![Electron 下載次數](https://img.shields.io/github/downloads/diegosouzapw/omniroute/total?style=flat&label=electron%20downloads&logo=electron&color=47848F)
+<img src="./docs/diagrams/readme-lts-rail.svg" width="100%" alt="The OmniRoute release rail. Prepare window: v3.8.50 to v3.8.53 (registry, decomposition, headless mode) and v3.8.54 (release infrastructure, last prepare release). Validate window, fixes, docs, translations and provider updates only: v3.8.55 characterization tests and boundaries, v3.8.56 canary and performance baseline, v3.8.57 security and compliance sweep, v3.8.58 dry run of the 3.9.0 cut, v3.8.59 final freeze and GO/NO-GO. Then v3.9.0 LTS: the stable/v3 line, with v4 opening on develop. There is no v3.8.60."/>
 
 <table>
   <tr>
-    <td align="right"><b>🚀 開始</b></td>
-    <td align="center"><a href="#-quick-start">🚀 快速開始</a></td>
-    <td align="center"><a href="#-more-install-methods--docker-source-pnpm-arch">📦 安裝</a></td>
-    <td align="center"><a href="#first-run">🆓 連線提供者</a></td>
+    <td align="center" width="25%"><b>394</b><br/><sub>提供者</sub></td>
+    <td align="center" width="25%"><b>1,539</b><br/><sub>獨特的聊天模式IDs</sub></td>
+    <td align="center" width="25%"><b>140+</b><br/><sub>標有免費優惠的提供者</sub></td>
+    <td align="center" width="25%"><b>22</b><br/><sub>公共路由策略</sub></td>
   </tr>
   <tr>
-    <td align="right"><b>💡 了解</b></td>
-    <td align="center"><a href="#-the-promise">💥 願景</a></td>
-    <td align="center"><a href="#-why-omniroute">🤔 為什麼選擇 OmniRoute</a></td>
-    <td align="center"><a href="#-what-sets-omniroute-apart">🏆 有何與眾不同</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>⚙️ 功能</b></td>
-    <td align="center"><a href="#-combos--the-flagship">🎯 組合</a></td>
-    <td align="center"><a href="#-394-ai-providers--153-catalog-marked-free">🌐 提供者</a></td>
-    <td align="center"><a href="#-full-cli--a2a--mcp">🔌 CLI 與 MCP</a></td>
-  </tr>
-  <tr>
-    <td align="right"></td>
-    <td align="center"><a href="#%EF%B8%8F-save-1595-tokens--automatically">🗜️ 壓縮</a></td>
-    <td align="center"><a href="#%EF%B8%8F-where-omniroute-runs--anywhere">🖥️ 執行位置</a></td>
-    <td align="center"><a href="#-private--local-first">🔒 私密</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>👀 查看</b></td>
-    <td align="center"><a href="#-omniroute-in-action">🎬 實際操作</a></td>
-    <td align="center"><a href="#-whats-new">✨ 最新消息</a></td>
-    <td align="center"><a href="#-compatible-clis--coding-agents">🤖 相容的 CLI</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>💚 支援</b></td>
-    <td align="center"><a href="#-support-omniroute">💚 支援 / 捐款</a></td>
-    <td align="center"><a href="#-community--help">💬 社群</a></td>
-    <td align="center"><a href="#-sponsors">💖 贊助者</a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>📦 專案</b></td>
-    <td align="center"><a href="#%EF%B8%8F-tech-stack">🛠️ 技術堆疊</a></td>
-    <td align="center"><a href="#-documentation">📖 文件</a></td>
-    <td align="center"><a href="#-1000-contributors">👥 貢獻者</a></td>
+    <td colspan="4" align="center"><sub>v3.8.54（2026 年 11 月 17 日）中測量的聊天計數：3,186 個provider/model對中的 1,539 個IDs 。免費標籤遵循以下目錄審核。</sub></td>
   </tr>
 </table>
 
-</div>
+v3.8.55 到 v3.8.59 的提供程序和模型總數是在每個版本被削減時測量的。沒有目標。
+
+<p align="center"><b><a href="ROADMAP.md">路線圖</a></b> · <a href="docs/ops/RELEASE_STRATEGY.md">發布策略</a> · <a href="docs/ops/LTS_GO_NO_GO.md">LTS GO/NO-GO清單</a> · <a href="SECURITY.md#lts-support-window-v39x">LTS支援窗口</a></p>
+
+<br/>
+
+## 可用的
 
 <div align="center">
-  <b>🌐 提供 67 種語言</b>
+
+[![npm 版本](https://img.shields.io/npm/v/omniroute?logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/omniroute) [![每月 npm 下載次數](https://img.shields.io/npm/dm/omniroute?label=npm%2Fmonth&logo=npm&color=e5ac82&labelColor=20211c)](https://www.npmjs.com/package/omniroute) [![最新版本](https://img.shields.io/github/v/release/cheaper-inference/OmniRoute?label=latest%20release&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/OmniRoute/releases/latest) [![Docker Hub](https://img.shields.io/docker/v/cheaperinference/omniroute?label=Docker%20Hub&logo=docker&color=e5ac82&labelColor=20211c) ](https://hub.docker.com/r/cheaperinference/omniroute) [![Docker拉取](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FOmniRoute%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c)](https://hub.docker.com/r/cheaperinference/omniroute) [MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square&color=e5ac82&labelColor=20211c) [[發布資產下載](https://img.shields.io/github/downloads/cheaper-inference/OmniRoute/total?style=flat&label=release%20asset%20downloads&logo=github&color=e5ac82&labelColor=20211c)](https://github.com/cheaper-inference/OmniRoute/releases) ![LICENSE]
+
+</div>
+
+此README的每個部分都按您想要執行的操作進行分組。
+
+| 目標             | 部分                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **開始**         | [安裝、連接、首次請求](#install-connect-a-provider-then-route-through-one-endpoint)·[快速入門](#quick-start)·[更多安裝方法](#more-install-methods--docker-source-pnpm-arch)·[免費層代幣預算](#free-tokens)·[語言](#languages)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **理解**         | [承諾](#the-promise)·[為什麼OmniRoute？](#why-omniroute) ·[是什麼讓OmniRoute與眾不同](#what-sets-omniroute-apart)·[網關不斷發展](#the-gateway-keeps-growing)·[最新動態](#whats-new)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **路線**         | [組合](#combos-the-flagship)·[零配置`auto`](#zero-config-just-use-auto) · [22 種路由策略](#or-build-your-own-22-routing-strategies)·[彈性層](#resilience-is-built-in-3-independent-layers)· [OmniRoute雷達](#omniroute-radar)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **提供者和工具** | [AI提供者](#ai-providers)·[每個主要實驗室](#every-major-lab--through-one-endpoint)·[每天或每月免費](#free-every-day-or-month)·[試用和註冊積分](#trial-and-signup-credits)·[相容的CLIs和編碼代理](#compatible-clis--coding-agents)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **運行它**       | [OmniRoute在哪裡運行](#where-omniroute-runs)· [OmniCopilot用於VS代碼](#omnicopilot-omniroute-inside-vs-codes-native-copilot-chat)· [OmniRouteTray用於macOS](#omniroutetray-omniroute-in-the-macos-menu-bar) ·[私有和本地優先](#private--local-first)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **CLI和協議**    | [完整的CLI、 MCP和A2A](#full-cli-mcp-and-a2a) · [CLI](#a-real-cli-not-just-start) ·[遠端模式](#remote-mode-the-cli-on-your-laptop-omniroute-on-a-server)·[連線代理](#connect-an-agent)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **保存代幣**     | [壓縮概述](#save-1595-tokens--automatically)·[工作原理](#how-it-works--pipeline-architecture--savings-math)· [12 引擎堆疊](#the-12-engine-stack)·[輸出樣式和每個請求控制](#beyond-the-engines--output-styles-the-adaptive-dial--per-request-control)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **看到它**       | [OmniRoute實際行動](#omniroute-in-action)·[視頻指南](#video-guides)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **參考**         | [技術堆疊](#tech-stack)·[文件](#documentation)·[新用戶](#if-you-are-new-to-omniroute)·[運營商](#if-you-are-deploying-or-operating-a-server)·[路由文件](#if-you-want-to-control-how-requests-are-routed)·[支出和配額](#if-you-want-to-track-spend-and-quota)·[提供者指南](#if-you-are-connecting-a-specific-provider)·[代幣和上下文](#if-you-want-to-save-tokens-or-add-context)·[編碼工具和CLI](#if-you-use-a-coding-tool-or-the-omniroute-cli) · [API](#if-you-are-building-against-the-api) ·[擴展和流量](#if-you-want-to-extend-omniroute-or-watch-its-traffic)·[上游代理](#if-you-route-upstream-traffic-through-proxies)·[安全審查](#if-you-are-reviewing-security)·[代碼](#if-you-want-to-understand-the-code)·[貢獻](#if-you-want-to-contribute)·[資產註釋](#if-you-are-looking-for-asset-notes) |
+| **社群**         | [社群和幫助](#community--help)·[加入社群](#join-the-community)·[頂級貢獻者](#top-contributors)·[透過合併的拉取請求](#external-contributors-by-merged-pull-requests)·[透過 GitHub 歸屬的提交](#github-attributed-commits)·[所有貢獻者](#1200-contributors)·[如何貢獻](#how-to-contribute)·[發布新版本](#releasing-a-new-version)·[星星](#stars)· [StarMapper](#starmapper)                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **支援和積分**   | [支持OmniRoute](#support-omniroute) ·[贊助商](#sponsors)·[開源之友](#supported-by-our-open-source-friends)·[許可](#license)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **致謝**         | [概述](#acknowledgments)·[沿襲和網關](#lineage--gateway)·[壓縮引擎](#context--token-compression--engines)·[緊湊格式和代碼感知工具](#compact-formats-token-research--code-aware-tooling)·[記憶體和RAG](#memory--rag) ·[流量檢查和MITM](#traffic-inspection-mitm--transparent-proxy) ·[模型資料、可觀測性和UI](#model-data-observability--ui) ·[安全性](#security)·[補充工具](#complementary-tools)                                                                                                                                                                                                                                                                                                                                                                                                       |
+
+<a id="languages"></a>
+
+<div align="center">
+  <b>🌐 67種語言</b>
   <br/><br/>
-  <a href="README.md"><img src="docs/assets/flags/us.svg" width="30" alt="英語 (en)" title="英語 (en)"></a>
-  <a href="docs/i18n/pt-BR/README.md"><img src="docs/assets/flags/br.svg" width="30" alt="葡萄牙語 — 巴西 (pt-BR)" title="葡萄牙語 — 巴西 (pt-BR)"></a>
-  <a href="docs/i18n/pt/README.md"><img src="docs/assets/flags/pt.svg" width="30" alt="葡萄牙語 (pt)" title="葡萄牙語 (pt)"></a>
-  <a href="docs/i18n/es/README.md"><img src="docs/assets/flags/es.svg" width="30" alt="西班牙語 (es)" title="西班牙語 (es)"></a>
-  <a href="docs/i18n/fr/README.md"><img src="docs/assets/flags/fr.svg" width="30" alt="法語 (fr)" title="法語 (fr)"></a>
-  <a href="docs/i18n/it/README.md"><img src="docs/assets/flags/it.svg" width="30" alt="義大利語 (it)" title="義大利語 (it)"></a>
-  <a href="docs/i18n/de/README.md"><img src="docs/assets/flags/de.svg" width="30" alt="德語 (de)" title="德語 (de)"></a>
-  <a href="docs/i18n/nl/README.md"><img src="docs/assets/flags/nl.svg" width="30" alt="荷蘭語 (nl)" title="荷蘭語 (nl)"></a>
-  <a href="docs/i18n/ru/README.md"><img src="docs/assets/flags/ru.svg" width="30" alt="俄語 (ru)" title="俄語 (ru)"></a>
-  <a href="docs/i18n/uk-UA/README.md"><img src="docs/assets/flags/ua.svg" width="30" alt="烏克蘭語 (uk-UA)" title="烏克蘭語 (uk-UA)"></a>
-  <a href="docs/i18n/pl/README.md"><img src="docs/assets/flags/pl.svg" width="30" alt="波蘭語 (pl)" title="波蘭語 (pl)"></a>
-  <a href="docs/i18n/cs/README.md"><img src="docs/assets/flags/cz.svg" width="30" alt="捷克語 (cs)" title="捷克語 (cs)"></a>
-  <a href="docs/i18n/sk/README.md"><img src="docs/assets/flags/sk.svg" width="30" alt="斯洛伐克語 (sk)" title="斯洛伐克語 (sk)"></a>
-  <a href="docs/i18n/ro/README.md"><img src="docs/assets/flags/ro.svg" width="30" alt="羅馬尼亞語 (ro)" title="羅馬尼亞語 (ro)"></a>
-  <a href="docs/i18n/hu/README.md"><img src="docs/assets/flags/hu.svg" width="30" alt="匈牙利語 (hu)" title="匈牙利語 (hu)"></a>
-  <a href="docs/i18n/bg/README.md"><img src="docs/assets/flags/bg.svg" width="30" alt="保加利亞語 (bg)" title="保加利亞語 (bg)"></a>
-  <a href="docs/i18n/da/README.md"><img src="docs/assets/flags/dk.svg" width="30" alt="丹麥語 (da)" title="丹麥語 (da)"></a>
-  <a href="docs/i18n/fi/README.md"><img src="docs/assets/flags/fi.svg" width="30" alt="芬蘭語 (fi)" title="芬蘭語 (fi)"></a>
-  <a href="docs/i18n/no/README.md"><img src="docs/assets/flags/no.svg" width="30" alt="挪威語 (no)" title="挪威語 (no)"></a>
-  <a href="docs/i18n/sv/README.md"><img src="docs/assets/flags/se.svg" width="30" alt="瑞典語 (sv)" title="瑞典語 (sv)"></a>
-  <a href="docs/i18n/zh-CN/README.md"><img src="docs/assets/flags/cn.svg" width="30" alt="中文 — 簡體 (zh-CN)" title="中文 — 簡體 (zh-CN)"></a>
+  <a href="README.md"><img src="docs/assets/flags/us.svg" width="30" alt="English (en)" title="English (en)"></a>
+  <a href="docs/i18n/pt-BR/README.md"><img src="docs/assets/flags/br.svg" width="30" alt="Português — Brasil (pt-BR)" title="Português — Brasil (pt-BR)"></a>
+  <a href="docs/i18n/pt/README.md"><img src="docs/assets/flags/pt.svg" width="30" alt="Português (pt)" title="Português (pt)"></a>
+  <a href="docs/i18n/es/README.md"><img src="docs/assets/flags/es.svg" width="30" alt="Español (es)" title="Español (es)"></a>
+  <a href="docs/i18n/fr/README.md"><img src="docs/assets/flags/fr.svg" width="30" alt="Français (fr)" title="Français (fr)"></a>
+  <a href="docs/i18n/it/README.md"><img src="docs/assets/flags/it.svg" width="30" alt="Italiano (it)" title="Italiano (it)"></a>
+  <a href="docs/i18n/de/README.md"><img src="docs/assets/flags/de.svg" width="30" alt="Deutsch (de)" title="Deutsch (de)"></a>
+  <a href="docs/i18n/nl/README.md"><img src="docs/assets/flags/nl.svg" width="30" alt="Nederlands (nl)" title="Nederlands (nl)"></a>
+  <a href="docs/i18n/ru/README.md"><img src="docs/assets/flags/ru.svg" width="30" alt="Русский (ru)" title="Русский (ru)"></a>
+  <a href="docs/i18n/uk-UA/README.md"><img src="docs/assets/flags/ua.svg" width="30" alt="Українська (uk-UA)" title="Українська (uk-UA)"></a>
+  <a href="docs/i18n/pl/README.md"><img src="docs/assets/flags/pl.svg" width="30" alt="Polski (pl)" title="Polski (pl)"></a>
+  <a href="docs/i18n/cs/README.md"><img src="docs/assets/flags/cz.svg" width="30" alt="Čeština (cs)" title="Čeština (cs)"></a>
+  <a href="docs/i18n/sk/README.md"><img src="docs/assets/flags/sk.svg" width="30" alt="Slovenčina (sk)" title="Slovenčina (sk)"></a>
+  <a href="docs/i18n/ro/README.md"><img src="docs/assets/flags/ro.svg" width="30" alt="Română (ro)" title="Română (ro)"></a>
+  <a href="docs/i18n/hu/README.md"><img src="docs/assets/flags/hu.svg" width="30" alt="Magyar (hu)" title="Magyar (hu)"></a>
+  <a href="docs/i18n/bg/README.md"><img src="docs/assets/flags/bg.svg" width="30" alt="Български (bg)" title="Български (bg)"></a>
+  <a href="docs/i18n/da/README.md"><img src="docs/assets/flags/dk.svg" width="30" alt="Dansk (da)" title="Dansk (da)"></a>
+  <a href="docs/i18n/fi/README.md"><img src="docs/assets/flags/fi.svg" width="30" alt="Suomi (fi)" title="Suomi (fi)"></a>
+  <a href="docs/i18n/no/README.md"><img src="docs/assets/flags/no.svg" width="30" alt="Norsk (no)" title="Norsk (no)"></a>
+  <a href="docs/i18n/sv/README.md"><img src="docs/assets/flags/se.svg" width="30" alt="Svenska (sv)" title="Svenska (sv)"></a>
+  <a href="docs/i18n/zh-CN/README.md"><img src="docs/assets/flags/cn.svg" width="30" alt="中文 — 简体 (zh-CN)" title="中文 — 简体 (zh-CN)"></a>
   <a href="docs/i18n/zh-TW/README.md"><img src="docs/assets/flags/tw.svg" width="30" alt="中文 — 繁體 (zh-TW)" title="中文 — 繁體 (zh-TW)"></a>
-  <a href="docs/i18n/ja/README.md"><img src="docs/assets/flags/jp.svg" width="30" alt="日語 (ja)" title="日語 (ja)"></a>
-  <a href="docs/i18n/ko/README.md"><img src="docs/assets/flags/kr.svg" width="30" alt="韓語 (ko)" title="韓語 (ko)"></a>
-  <a href="docs/i18n/th/README.md"><img src="docs/assets/flags/th.svg" width="30" alt="泰語 (th)" title="泰語 (th)"></a>
-  <a href="docs/i18n/vi/README.md"><img src="docs/assets/flags/vn.svg" width="30" alt="越南語 (vi)" title="越南語 (vi)"></a>
-  <a href="docs/i18n/id/README.md"><img src="docs/assets/flags/id.svg" width="30" alt="印尼語 (id)" title="印尼語 (id)"></a>
-  <a href="docs/i18n/ms/README.md"><img src="docs/assets/flags/my.svg" width="30" alt="馬來語 (ms)" title="馬來語 (ms)"></a>
-  <a href="docs/i18n/phi/README.md"><img src="docs/assets/flags/ph.svg" width="30" alt="菲律賓語 (phi)" title="菲律賓語 (phi)"></a>
-  <a href="docs/i18n/hi/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="印地語 (hi)" title="印地語 (hi)"></a>
-  <a href="docs/i18n/gu/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="古吉拉特語 (gu)" title="古吉拉特語 (gu)"></a>
-  <a href="docs/i18n/mr/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="馬拉地語 (mr)" title="馬拉地語 (mr)"></a>
-  <a href="docs/i18n/ta/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="泰米爾語 (ta)" title="泰米爾語 (ta)"></a>
-  <a href="docs/i18n/te/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="泰盧固語 (te)" title="泰盧固語 (te)"></a>
-  <a href="docs/i18n/bn/README.md"><img src="docs/assets/flags/bd.svg" width="30" alt="孟加拉語 (bn)" title="孟加拉語 (bn)"></a>
-  <a href="docs/i18n/ur/README.md"><img src="docs/assets/flags/pk.svg" width="30" alt="烏爾都語 (ur)" title="烏爾都語 (ur)"></a>
-  <a href="docs/i18n/fa/README.md"><img src="docs/assets/flags/ir.svg" width="30" alt="波斯語 (fa)" title="波斯語 (fa)"></a>
-  <a href="docs/i18n/ar/README.md"><img src="docs/assets/flags/sa.svg" width="30" alt="阿拉伯語 (ar)" title="阿拉伯語 (ar)"></a>
-  <a href="docs/i18n/he/README.md"><img src="docs/assets/flags/il.svg" width="30" alt="希伯來語 (he)" title="希伯來語 (he)"></a>
-  <a href="docs/i18n/tr/README.md"><img src="docs/assets/flags/tr.svg" width="30" alt="土耳其語 (tr)" title="土耳其語 (tr)"></a>
-  <a href="docs/i18n/az/README.md"><img src="docs/assets/flags/az.svg" width="30" alt="亞塞拜然語 (az)" title="亞塞拜然語 (az)"></a>
-  <a href="docs/i18n/sw/README.md"><img src="docs/assets/flags/tz.svg" width="30" alt="斯瓦希里語 (sw)" title="斯瓦希里語 (sw)"></a>
-  <a href="docs/i18n/el/README.md"><img src="docs/assets/flags/gr.svg" width="30" alt="希臘語 (el)" title="希臘語 (el)"></a>
-  <a href="docs/i18n/hr/README.md"><img src="docs/assets/flags/hr.svg" width="30" alt="克羅埃西亞語 (hr)" title="克羅埃西亞語 (hr)"></a>
-  <a href="docs/i18n/sr/README.md"><img src="docs/assets/flags/rs.svg" width="30" alt="塞爾維亞語 (sr)" title="塞爾維亞語 (sr)"></a>
-  <a href="docs/i18n/lt/README.md"><img src="docs/assets/flags/lt.svg" width="30" alt="立陶宛語 (lt)" title="立陶宛語 (lt)"></a>
-  <a href="docs/i18n/et/README.md"><img src="docs/assets/flags/ee.svg" width="30" alt="愛沙尼亞語 (et)" title="愛沙尼亞語 (et)"></a>
-  <a href="docs/i18n/lv/README.md"><img src="docs/assets/flags/lv.svg" width="30" alt="拉脫維亞語 (lv)" title="拉脫維亞語 (lv)"></a>
-  <a href="docs/i18n/sl/README.md"><img src="docs/assets/flags/si.svg" width="30" alt="斯洛維尼亞語 (sl)" title="斯洛維尼亞語 (sl)"></a>
-  <a href="docs/i18n/mt/README.md"><img src="docs/assets/flags/mt.svg" width="30" alt="馬爾他語 (mt)" title="馬爾他語 (mt)"></a>
-  <a href="docs/i18n/ga/README.md"><img src="docs/assets/flags/ie.svg" width="30" alt="愛爾蘭語 (ga)" title="愛爾蘭語 (ga)"></a>
-  <a href="docs/i18n/kn/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="卡納達語 (kn)" title="卡納達語 (kn)"></a>
-  <a href="docs/i18n/ml/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="馬拉雅拉姆語 (ml)" title="馬拉雅拉姆語 (ml)"></a>
-  <a href="docs/i18n/or/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="奧里亞語 (or)" title="奧里亞語 (or)"></a>
-  <a href="docs/i18n/pa/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="旁遮普語 (pa)" title="旁遮普語 (pa)"></a>
-  <a href="docs/i18n/ne/README.md"><img src="docs/assets/flags/np.svg" width="30" alt="尼泊爾語 (ne)" title="尼泊爾語 (ne)"></a>
-  <a href="docs/i18n/si/README.md"><img src="docs/assets/flags/lk.svg" width="30" alt="僧伽羅語 (si)" title="僧伽羅語 (si)"></a>
-  <a href="docs/i18n/my/README.md"><img src="docs/assets/flags/mm.svg" width="30" alt="緬甸語 (my)" title="緬甸語 (my)"></a>
-  <a href="docs/i18n/km/README.md"><img src="docs/assets/flags/kh.svg" width="30" alt="高棉語 (km)" title="高棉語 (km)"></a>
-  <a href="docs/i18n/ha/README.md"><img src="docs/assets/flags/ng.svg" width="30" alt="豪薩語 (ha)" title="豪薩語 (ha)"></a>
-  <a href="docs/i18n/yo/README.md"><img src="docs/assets/flags/ng.svg" width="30" alt="約魯巴語 (yo)" title="約魯巴語 (yo)"></a>
-  <a href="docs/i18n/ig/README.md"><img src="docs/assets/flags/ng.svg" width="30" alt="伊博語 (ig)" title="伊博語 (ig)"></a>
-  <a href="docs/i18n/am/README.md"><img src="docs/assets/flags/et.svg" width="30" alt="阿姆哈拉語 (am)" title="阿姆哈拉語 (am)"></a>
-  <a href="docs/i18n/uz/README.md"><img src="docs/assets/flags/uz.svg" width="30" alt="烏茲別克語 (uz)" title="烏茲別克語 (uz)"></a>
-  <a href="docs/i18n/ka/README.md"><img src="docs/assets/flags/ge.svg" width="30" alt="喬治亞語 (ka)" title="喬治亞語 (ka)"></a>
-  <a href="docs/i18n/hy/README.md"><img src="docs/assets/flags/am.svg" width="30" alt="亞美尼亞語 (hy)" title="亞美尼亞語 (hy)"></a>
-  <a href="docs/i18n/bs/README.md"><img src="docs/assets/flags/ba.svg" width="30" alt="波士尼亞語 (bs)" title="波士尼亞語 (bs)"></a>
+  <a href="docs/i18n/ja/README.md"><img src="docs/assets/flags/jp.svg" width="30" alt="日本語 (ja)" title="日本語 (ja)"></a>
+  <a href="docs/i18n/ko/README.md"><img src="docs/assets/flags/kr.svg" width="30" alt="한국어 (ko)" title="한국어 (ko)"></a>
+  <a href="docs/i18n/th/README.md"><img src="docs/assets/flags/th.svg" width="30" alt="ไทย (th)" title="ไทย (th)"></a>
+  <a href="docs/i18n/vi/README.md"><img src="docs/assets/flags/vn.svg" width="30" alt="Tiếng Việt (vi)" title="Tiếng Việt (vi)"></a>
+  <a href="docs/i18n/id/README.md"><img src="docs/assets/flags/id.svg" width="30" alt="Bahasa Indonesia (id)" title="Bahasa Indonesia (id)"></a>
+  <a href="docs/i18n/ms/README.md"><img src="docs/assets/flags/my.svg" width="30" alt="Bahasa Melayu (ms)" title="Bahasa Melayu (ms)"></a>
+  <a href="docs/i18n/phi/README.md"><img src="docs/assets/flags/ph.svg" width="30" alt="Filipino (phi)" title="Filipino (phi)"></a>
+  <a href="docs/i18n/hi/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="हिन्दी (hi)" title="हिन्दी (hi)"></a>
+  <a href="docs/i18n/gu/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="ગુજરાતી (gu)" title="ગુજરાતી (gu)"></a>
+  <a href="docs/i18n/mr/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="मराठी (mr)" title="मराठी (mr)"></a>
+  <a href="docs/i18n/ta/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="தமிழ் (ta)" title="தமிழ் (ta)"></a>
+  <a href="docs/i18n/te/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="తెలుగు (te)" title="తెలుగు (te)"></a>
+  <a href="docs/i18n/bn/README.md"><img src="docs/assets/flags/bd.svg" width="30" alt="বাংলা (bn)" title="বাংলা (bn)"></a>
+  <a href="docs/i18n/ur/README.md"><img src="docs/assets/flags/pk.svg" width="30" alt="اردو (ur)" title="اردو (ur)"></a>
+  <a href="docs/i18n/fa/README.md"><img src="docs/assets/flags/ir.svg" width="30" alt="فارسی (fa)" title="فارسی (fa)"></a>
+  <a href="docs/i18n/ar/README.md"><img src="docs/assets/flags/sa.svg" width="30" alt="العربية (ar)" title="العربية (ar)"></a>
+  <a href="docs/i18n/he/README.md"><img src="docs/assets/flags/il.svg" width="30" alt="עברית (he)" title="עברית (he)"></a>
+  <a href="docs/i18n/tr/README.md"><img src="docs/assets/flags/tr.svg" width="30" alt="Türkçe (tr)" title="Türkçe (tr)"></a>
+  <a href="docs/i18n/az/README.md"><img src="docs/assets/flags/az.svg" width="30" alt="Azərbaycan (az)" title="Azərbaycan (az)"></a>
+  <a href="docs/i18n/sw/README.md"><img src="docs/assets/flags/tz.svg" width="30" alt="Kiswahili (sw)" title="Kiswahili (sw)"></a>
+  <a href="docs/i18n/el/README.md"><img src="docs/assets/flags/gr.svg" width="30" alt="Ελληνικά (el)" title="Ελληνικά (el)"></a>
+  <a href="docs/i18n/hr/README.md"><img src="docs/assets/flags/hr.svg" width="30" alt="Hrvatski (hr)" title="Hrvatski (hr)"></a>
+  <a href="docs/i18n/sr/README.md"><img src="docs/assets/flags/rs.svg" width="30" alt="Српски (sr)" title="Српски (sr)"></a>
+  <a href="docs/i18n/lt/README.md"><img src="docs/assets/flags/lt.svg" width="30" alt="Lietuvių (lt)" title="Lietuvių (lt)"></a>
+  <a href="docs/i18n/et/README.md"><img src="docs/assets/flags/ee.svg" width="30" alt="Eesti (et)" title="Eesti (et)"></a>
+  <a href="docs/i18n/lv/README.md"><img src="docs/assets/flags/lv.svg" width="30" alt="Latviešu (lv)" title="Latviešu (lv)"></a>
+  <a href="docs/i18n/sl/README.md"><img src="docs/assets/flags/si.svg" width="30" alt="Slovenščina (sl)" title="Slovenščina (sl)"></a>
+  <a href="docs/i18n/mt/README.md"><img src="docs/assets/flags/mt.svg" width="30" alt="Malti (mt)" title="Malti (mt)"></a>
+  <a href="docs/i18n/ga/README.md"><img src="docs/assets/flags/ie.svg" width="30" alt="Gaeilge (ga)" title="Gaeilge (ga)"></a>
+  <a href="docs/i18n/kn/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="ಕನ್ನಡ (kn)" title="ಕನ್ನಡ (kn)"></a>
+  <a href="docs/i18n/ml/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="മലയാളം (ml)" title="മലയാളം (ml)"></a>
+  <a href="docs/i18n/or/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="ଓଡ଼ିଆ (or)" title="ଓଡ଼ିଆ (or)"></a>
+  <a href="docs/i18n/pa/README.md"><img src="docs/assets/flags/in.svg" width="30" alt="ਪੰਜਾਬੀ (pa)" title="ਪੰਜਾਬੀ (pa)"></a>
+  <a href="docs/i18n/ne/README.md"><img src="docs/assets/flags/np.svg" width="30" alt="नेपाली (ne)" title="नेपाली (ne)"></a>
+  <a href="docs/i18n/si/README.md"><img src="docs/assets/flags/lk.svg" width="30" alt="සිංහල (si)" title="සිංහල (si)"></a>
+  <a href="docs/i18n/my/README.md"><img src="docs/assets/flags/mm.svg" width="30" alt="မြန်မာ (my)" title="မြန်မာ (my)"></a>
+  <a href="docs/i18n/km/README.md"><img src="docs/assets/flags/kh.svg" width="30" alt="ខ្មែរ (km)" title="ខ្មែរ (km)"></a>
+  <a href="docs/i18n/ha/README.md"><img src="docs/assets/flags/ng.svg" width="30" alt="Hausa (ha)" title="Hausa (ha)"></a>
+  <a href="docs/i18n/yo/README.md"><img src="docs/assets/flags/ng.svg" width="30" alt="Yorùbá (yo)" title="Yorùbá (yo)"></a>
+  <a href="docs/i18n/ig/README.md"><img src="docs/assets/flags/ng.svg" width="30" alt="Igbo (ig)" title="Igbo (ig)"></a>
+  <a href="docs/i18n/am/README.md"><img src="docs/assets/flags/et.svg" width="30" alt="አማርኛ (am)" title="አማርኛ (am)"></a>
+  <a href="docs/i18n/uz/README.md"><img src="docs/assets/flags/uz.svg" width="30" alt="Oʻzbekcha (uz)" title="Oʻzbekcha (uz)"></a>
+  <a href="docs/i18n/ka/README.md"><img src="docs/assets/flags/ge.svg" width="30" alt="ქართული (ka)" title="ქართული (ka)"></a>
+  <a href="docs/i18n/hy/README.md"><img src="docs/assets/flags/am.svg" width="30" alt="Հայերեն (hy)" title="Հայերեն (hy)"></a>
+  <a href="docs/i18n/bs/README.md"><img src="docs/assets/flags/ba.svg" width="30" alt="Bosanski (bs)" title="Bosanski (bs)"></a>
 </div>
 
 <br/>
 <br/>
-
-<div align="center">
 
 <a id="first-run"></a>
 
-## 🆓 安裝、連線提供者，然後透過單一端點路由
+## 安裝、連接提供者，然後透過一個端點進行路由
 
-</div>
-
-<img src="./docs/diagrams/works-zero-config.svg" width="100%" alt="三個步驟：安裝並啟動 OmniRoute，使用您自己的帳戶或 API 金鑰連線符合資格的提供者，然後將您的工具指向 localhost:20128/v1，並使用 OmniRoute API 金鑰與模型 auto。路由取決於可用的符合資格連線與提供者限制。"/>
+<img src="./docs/diagrams/works-zero-config.svg" width="100%" alt="Four steps to use OmniRoute. Install with npm install -g omniroute, run omniroute, connect a provider and create an API key in the dashboard, then call http://localhost:20128/v1 with model auto."/>
 
 ```bash
-# 連線提供者後，從儀表板 → 端點複製您的 OmniRoute 金鑰：
+# After connecting a provider, create your OmniRoute key in Dashboard → API Keys:
 curl http://localhost:20128/v1/chat/completions \
   -H "Authorization: Bearer YOUR_OMNIROUTE_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
 ```
 
-<sub>`auto` 需要符合資格的路由。全新安裝可能沒有符合資格的免金鑰目標，而免金鑰提供者可能拒絕第三方用戶端。標記為 `tos: avoid` 的提供者（包括 Kiro）預設會排除在自動路由之外；連線帳戶不會覆寫此設定。選擇提供者前，請參閱 [免費方案指南](docs/getting-started/FREE-TIERS-GUIDE.md)。</sub>
+<sub>`auto`需要一條合格的路線。全新安裝可能沒有合格的無金鑰目標，且無金鑰提供者可能會拒絕第三方用戶端。預設情況下，標記為`tos: avoid`提供者（包括Kiro）被排除在自動路由之外；連線帳戶不會覆寫該設定。選擇提供者之前，請參閱[免費套餐指南](docs/getting-started/FREE-TIERS-GUIDE.md)。</sub>
 
-<sub>📦 Python、Node.js、PHP 和 **cURL** 的可複製貼上快速入門指令碼 → [`examples/quickstart/`](examples/quickstart/)</sub>
+<sub>複製貼上快速入門腳本**Python、 Node.js、 PHP和cURL** : [`examples/quickstart/`](examples/quickstart/).逐步版本：[快速入門](#quick-start)。</sub>
 
 <br/>
 
-<div align="center">
+<br/>
 
-# 💥 OmniRoute 的承諾
+# 承諾
 
-</div>
-
-<img src="./docs/diagrams/promise-pillars.svg" width="100%" alt="OmniRoute 的承諾 — 單一端點與 394 個提供者。只要仍有其他健康的目標可用，自動備援就會持續路由。六大支柱：跨 394 個提供者的高韌性備援 · 符合資格的工作負載最高可節省 95% 的權杖 · $0 起步，提供 150+ 個免費方案，以及 40 個定期提供／免金鑰、永久免費的提供者 · 透過單一設定支援 39 個 CLI／代理程式整合 · 在 /v1 相容於 OpenAI、Claude、Gemini 與 Responses API · 生產環境控制項，包括斷路器、TLS 隱匿、MCP 110 個工具、A2A、記憶、護欄、評估，以及分布於 7,800+ 個受追蹤測試檔案中的 56,000+ 個靜態測試宣告。"/>
+<img src="./docs/diagrams/promise-pillars.svg" width="100%" alt="The Promise — One endpoint and 395 providers. Automatic fallback keeps routing while another healthy target is available. Six pillars: resilient fallback across 395 providers · up to 95% token savings on eligible workloads · $0 to start with 140+ providers with a free offer and 44 recurring/keyless free-forever providers · 39 CLI/agent integrations through one config · OpenAI, Claude, Gemini and Responses API compatibility at /v1 · production controls including circuit breakers, TLS stealth, MCP 110 tools, A2A, memory, guardrails, evals and 65,000+ static test declarations across 9,500+ tracked test files."/>
 
 <br/>
 <br/>
 
-<div align="center">
+# 為什麼是OmniRoute？
 
-# 🤔 為什麼選擇 OmniRoute？
-
-</div>
-
-<img src="./docs/diagrams/why-pain-fix.svg" width="100%" alt="為什麼選擇 OmniRoute — 不再周旋於 10 個儀表板、失效的 API 金鑰和意外帳單之間。十項每日痛點及其解決方案：配額到期而未使用 → 最大化訂閱效益；編碼途中遇到速率限制 → 4 層自動備援（訂閱 → API → 低價 → 免費）；工具輸出消耗權杖 → RTK + Caveman 壓縮（15–95%）；昂貴的 API → 成本最佳化路由；每個工具都要個別設定 → 單一端點、單一儀表板；AI 受阻 → 3 層代理 + TLS 隱匿；失效金鑰 → 3 層韌性（斷路器、金鑰冷卻、模型鎖定）；團隊共用一個訂閱 → 具備公平配額的金鑰池；提示詞經過他人的雲端 → 以本機優先，並使用 AES-256-GCM 加密金鑰；無法掌握支出 → 即時分析（使用量、配額、節省金額、p95 延遲）。"/>
+<img src="./docs/diagrams/why-pain-fix.svg" width="100%" alt="Why OmniRoute — stop juggling 10 dashboards, dead API keys and surprise bills. Ten daily pains vs fixes: quota expiring unused → maximize subscriptions; rate limits mid-coding → 4-tier auto-fallback (Subscription → API → Cheap → Free); tool outputs burning tokens → RTK + Caveman compression (15–95%); expensive APIs → cost-optimized routing that tries lower input-token prices first; every tool its own setup → one endpoint, one dashboard; AI blocked → 3-level proxy + TLS stealth; dead keys → 3-layer resilience (circuit breakers, key cooldown, model lockout); team sharing one subscription → key pools with fair-share quotas; prompts through someone's cloud → local-first with AES-256-GCM encrypted keys; no spend visibility → live analytics (usage, quota, savings, p95 latency)."/>
 
 <div align="center">
 
-<img src="./docs/diagrams/tier-cascade.svg" width="100%" alt="OmniRoute 請求流程：您的 IDE 或 CLI（Claude Code、Cursor、Cline…）呼叫單一本機端點（http://localhost:20128/v1）；OmniRoute 智慧路由器（RTK + Caveman 壓縮、22 種路由策略、斷路器、TLS 隱匿、MCP、A2A、護欄）可以在符合資格的健康目標仍可用時，跨 4 個提供者層級進行備援 — 第 1 層訂閱、第 2 層 API 金鑰、第 3 層低價，以及第 4 層免費。"/>
+<img src="./docs/diagrams/tier-cascade.svg" width="100%" alt="OmniRoute request flow: your IDE or CLI (Claude Code, Cursor, Cline…) calls one local endpoint (http://localhost:20128/v1); the OmniRoute Smart Router (RTK + Caveman compression, 22 routing strategies, circuit breakers, TLS stealth, MCP, A2A, guardrails) can fall back across 4 provider tiers while an eligible healthy target remains — Tier 1 Subscription, Tier 2 API Key, Tier 3 Cheap and Tier 4 Free."/>
 
 </div>
 
@@ -273,17 +233,17 @@ curl http://localhost:20128/v1/chat/completions \
 
 <div align="center">
 
-## 🤝 由我們的開源夥伴支持
+## 由我們的開源朋友支持
 
 </div>
 
 <p align="center">
   <a href="https://platform.kimi.ai?track_id=track-8197581fdd7d4139a0f562e4a03c3798&aff=omniroute">
-    <img src="public/sponsors/kimi-k3-banner.png" width="100%" alt="Kimi K3 — 開放前沿智能 · 2.8T 參數 · 1M-token 上下文"/>
+    <img src="public/sponsors/kimi-k3-banner.png" width="100%" alt="Kimi K3 — Open Frontier Intelligence · 2.8T parameters · 1M-token context"/>
   </a>
 </p>
 
-> **想成為開源夥伴嗎？** 這些公司支持開源並協助 OmniRoute 持續發展 — 而且我們會公開說明他們提供給我們的每個 token 的用途。歡迎聯絡：[diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
+> **想加入開源之友嗎？**這些公司支持開源並幫助OmniRoute推動— ，我們公開表示他們給我們的每個代幣的去向。聯絡我們： [diegosouza.pw@outlook.com](mailto:diegosouza.pw@outlook.com)
 
 <table>
   <tr>
@@ -291,16 +251,16 @@ curl http://localhost:20128/v1/chat/completions \
       <a href="https://platform.kimi.ai?track_id=track-8197581fdd7d4139a0f562e4a03c3798&aff=omniroute">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="public/providers/kimi-logomark-dark.svg">
-          <img src="public/providers/kimi-logomark-light.svg" width="64" alt="Kimi（Moonshot AI）"/>
+          <img src="public/providers/kimi-logomark-light.svg" width="64" alt="Kimi (Moonshot AI)"/>
         </picture>
       </a>
       <br/><b>Kimi</b><br/><sub>Moonshot AI</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Founding_Friend-1783FF?style=flat-square" alt="創始開源夥伴"/>
+      <img src="https://img.shields.io/badge/Founding_Friend-1783FF?style=flat-square" alt="Founding Open Source Friend"/>
     </td>
     <td>
-      感謝我們的創始開源夥伴 <b>Kimi（Moonshot AI）</b> 對本專案的支持！Kimi 是開發開放權重 K2 與 K3 模型系列的 AI 實驗室 — <b>Kimi K3</b> 提供 1M-token 上下文視窗、原生視覺能力，以及媲美前沿模型的程式設計能力，價格僅為封閉模型的一小部分，並且可直接搭配 Claude Code、Codex 以及 OmniRoute 提供的所有程式設計工具使用。
+      感謝我們的創始開源朋友<b>Kimi (Moonshot AI)</b>對這個專案的支持！ Kimi是開放權重 K2 和 K3 模型系列背後的AI實驗室— <b>Kimi K3 </b>以封閉模型價格的一小部分提供 1M 代幣上下文視窗、原生視覺和前沿級編碼，並且可以與Claude Code、 Codex和OmniRoute提供的每個編碼工具一起使用。
       <br/><br/>
-      <b>Kimi 的支持用途：</b>Kimi 的 API 額度支援 OmniRoute 的 AI 驗證發布流程 — 其中包括 <i>由 Kimi K3 驅動的合併驗證</i> 階段，會在每個 pull request 發布前進行審查 — 以及日常功能開發。OmniRoute 在兩種方式上都提供一流的 Kimi 支援：直接使用 <a href="https://platform.kimi.ai?track_id=track-8197581fdd7d4139a0f562e4a03c3798&aff=omniroute">Kimi API</a>（<code>kimi-k3</code>），以及使用 <a href="https://www.kimi.ai/code?aff=omniroute">Kimi Code 程式設計方案</a>（OAuth 與 API key）。OmniRoute 也是 Kimi 支援計畫中的第一個巴西開源專案。<a href="https://platform.kimi.ai?track_id=track-8197581fdd7d4139a0f562e4a03c3798&aff=omniroute"><b>取得 Kimi API key，額外獲得 15% 額度 →</b></a>
+      <b>Kimi的支援能力有哪些：</b> Kimi的API歸功於OmniRoute的 AI 驗證發布管道— <i>由Kimi K3 提供支援的合併驗證</i> 在發布—以及日常功能開發之前審查每個 Pull 請求的階段。一流的Kimi支援船在兩條鐵路上運行：直接 <a href="https://platform.kimi.ai?track_id=track-8197581fdd7d4139a0f562e4a03c3798&aff=omniroute">Kimi API</a> (<code>kimi-k3</code>) 和 <a href="https://www.kimi.ai/code?aff=omniroute">Kimi代碼編碼方案</a> （OAuth和API密鑰）。 OmniRoute也是Kimi支援計畫中的第一個巴西開源專案。 <a href="https://platform.kimi.ai?track_id=track-8197581fdd7d4139a0f562e4a03c3798&aff=omniroute"><b>獲得Kimi API密鑰以及 15% 額外積分→</b></a>
     </td>
   </tr>
   <tr>
@@ -308,25 +268,25 @@ curl http://localhost:20128/v1/chat/completions \
       <a href="https://cheaperinference.com/?utm_source=omniroute">
         <img src="./public/providers/cli-generic.svg" width="64" alt="Cheaper Inference"/>
       </a>
-      <br/><b>Cheaper Inference</b><br/><sub>cheaperinference.com</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="開源夥伴"/>
+      <br/><b>更便宜的推理</b><br/><sub>便宜推理.com</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Open_Source_Friend-31f889?style=flat-square&labelColor=04170d" alt="Open Source Friend"/>
     </td>
     <td>
-      感謝 OmniRoute 開源夥伴 <b>Cheaper Inference</b> 對本專案的支持！Cheaper Inference 是一個依成本排序的閘道，轉售 42 個前沿模型 — Claude、GPT-5.x、Gemini、Kimi K3、GLM、DeepSeek、Grok 與 MiniMax — 並透過單一 OpenAI-compatible endpoint 提供服務，將每個請求路由至符合條件且最便宜的提供者，且價格絕不高於模型製造商的公開定價。
+      感謝OmniRoute開源朋友<b> Cheaper Inference </b>對這個專案的支持！ Cheaper Inference 是一種按成本排名的網關，在一個 OpenAI 相容端點後面轉售 42 個前沿模型— Claude、 GPT-5.x 、 Gemini、 Kimi K3 、 GLM、 DeepSeek、 Grok和MiniMax — ，將每個提供者路由到最便宜的商品費用
       <br/><br/>
-      <b>OmniRoute 的一流支援：</b>Chat Completions、原生 <code>/v1/responses</code> endpoint、視覺能力、工具呼叫，以及 3 個影像模型（<code>grok-imagine</code>、<code>nano-banana-pro</code>、<code>nano-banana-2</code>，可透過 <code>cheaperinference/&lt;model&gt;</code> 使用）。<a href="https://cheaperinference.com/?utm_source=omniroute"><b>取得 API key →</b></a>
+      <b>OmniRoute的一流支援：</b> 聊天完成、本機<code>/v1/responses</code>端點、視覺、工具呼叫和 3 個圖像模型（<code>grok-imagine</code>、 <code>nano-banana-pro</code>、 <code>nano-banana-2</code>，可透過<code>cheaperinference/&lt;model&gt;</code>存取）。 <a href="https://cheaperinference.com/?utm_source=omniroute"><b>取得API密鑰→</b></a>
     </td>
   </tr>
 </table>
 
-<sub>標有 <code>aff=omniroute</code> 的連結是合作夥伴連結。這些連結會為本專案提供資金，但不會增加你的任何成本。</sub>
+<sub>標記為<code>aff=omniroute</code>連結是合作夥伴連結。他們為該項目提供資金，無需您支付額外費用。</sub>
 
 <br/>
 
 <details open>
-<summary><sub><b>🎟️ 聯盟推廣</b> — 來自非贊助提供者的免費註冊優惠券（點擊展開）</sub></summary>
+<summary><sub><b>🎟️附屬公司促銷</b> 來自我們不贊助的提供者的—免費註冊優惠券（點擊展開）</sub></summary>
 
-<sub><i>本節僅提供推薦／優惠券代碼。贊助合作夥伴列於上方的 <b>🤝 由我們的開源夥伴支持</b>。OmniRoute 與此處列出的提供者沒有任何贊助或合作關係 — 這些是任何人都能使用的公開優惠券。</i></sub>
+<sub><i>本節僅適用於referral/coupon程式碼。贊助夥伴位於 <b>🤝由我們的開源朋友支持</b> 多於。 OmniRoute與此處列出的提供者沒有贊助或合作關係—這些是任何人都可以使用的公共優惠券。</i></sub>
 
 <table>
   <tr>
@@ -334,219 +294,161 @@ curl http://localhost:20128/v1/chat/completions \
       <a href="https://agentrouter.org/register?aff=70LM">
         <img src="./public/providers/cli-generic.svg" width="32" alt="AgentRouter"/>
       </a>
-      <br/><sub><b>AgentRouter</b></sub><br/><sub>agentrouter.org</sub>
+      <br/><sub><b>AgentRouter</b></sub><br/><sub>代理路由器網站</sub>
     </td>
     <td>
-      <sub><b><a href="https://agentrouter.org/register?aff=70LM">AgentRouter</a></b> — 聯盟註冊 · 註冊即可獲得 <b>$100 免費額度</b>（免費伺服器，預期延遲較高 — 適合測試，不適合生產環境）。自 <b>v3.8.50</b> 起，OmniRoute 提供一流支援：Chat Completions、Anthropic-compatible wire format，以及 OpenAI-compatible path。可用模型包括 <code>claude-opus-4-8</code>、<code>claude-opus-5</code>、<code>gpt-5.6-sol</code> 等。<b><a href="https://agentrouter.org/register?aff=70LM">領取你的 $100 →</a></b></sub>
+      <sub><b><a href="https://agentrouter.org/register?aff=70LM">AgentRouter</a></b> —推薦連結（官方網站： <a href="https://agentrouter.org">代理路由器網站</a>) · <b>每日 25 美元的入住積分</b>，並且使用邀請碼註冊可額外獲得 50 美元（2026 年 11 月 28 日檢查；免費伺服器，預計更高的延遲—最適合測試，而不是生產）。自OmniRoute以來提供一流的支持 <b>v3.8.50</b>：聊天完成、Anthropic 相容的有線格式和 OpenAI 相容的路徑。其公開模型清單目前顯示<code>gpt-6.1-sol</code>和<code>gpt-5.6-sol</code>。 <b><a href="https://agentrouter.org/register?aff=70LM">註冊→</a></b></sub>
       <br/><br/>
-      <sub>⚠️ <i>聯盟連結 — OmniRoute 與此提供者沒有任何贊助或合作關係。</i></sub>
+      <sub>⚠️ <i>附屬連結— OmniRoute與該提供者沒有贊助或合作關係。</i></sub>
     </td>
   </tr>
 </table>
 
-<sub>知道其他能為 OmniRoute 使用者提供慷慨免費註冊優惠券的提供者嗎？請提交 issue，我們會將其加入此處。</sub>
+<sub>知道另一家提供慷慨的免費註冊優惠券並讓OmniRoute用戶受益的提供者嗎？打開一個問題，我們會將其添加到此處。</sub>
 
 </details>
 
 <br/>
 
-<div align="center">
+## 組合：旗艦
 
-## 🎯 組合 — 旗艦功能
+1. **從`auto`開始。**在相容 OpenAI 的客戶端中設定模型。 OmniRoute透過互聯的提供者建立虛擬組合，並對候選人進行即時評分。
+2. **保存組合以獲得更多控制。**選擇名稱、目標清單和策略，然後使用該名稱作為模型。該策略規定了首先執行哪個目標以及如何嘗試其餘目標。
 
-</div>
+組合會自動跨模型路由。當配額耗盡、提供者失敗或模型鎖定時，它會嘗試下一個合格的、健康的目標。
 
-<img src="./docs/diagrams/strategies-grid.svg" width="100%" alt="22 種組合路由策略中的 18 種動畫範例 — 每個策略各一個圖示：priority、fill-first、weighted、round-robin、p2c、least-used、random、strict-random、cost-optimized、headroom、reset-window、reset-aware、context-relay、context-optimized、lkgp、auto、fusion、pipeline。cache-optimized、quota-weighted、expiry-first 和 jev 沒有動畫；下表說明全部 22 種策略。"/>
+### 零配置：只需使用`auto`
 
-> **組合**是 OmniRoute 會**自動**跨多個模型進行路由的鏈結。如果配額用盡、提供者故障或成本飆升，組合可以切換至下一個符合條件且健康的模型。🛡️
+```bash
+curl http://localhost:20128/v1/chat/completions \
+  -H "Authorization: Bearer <your-omniroute-key>" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "auto", "messages": [{"role": "user", "content": "Hello"}]}'
+```
 
-### ⚡ 零設定 — 直接使用 `auto`
+變體調整權重。最後已知的良好路由保留在最後一個成功的提供者處，直到它失敗，然後重新評分。 `auto/fast`和`auto/cheap`表達偏好，但不保證最快或最便宜的型號。
 
-無需建立組合。將模型設定為 `auto`（或其變體），OmniRoute 會根據已連線的提供者即時評分並建立虛擬組合：
+| 型號ID              | 行為                                                                                                                                                                     |
+| :------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `auto`              | 平衡預設權重。                                                                                                                                                           |
+| `auto/fast`         | 有利於低延遲和提供者健康。                                                                                                                                               |
+| `auto/cheap`        | 有利於降低目錄價格。                                                                                                                                                     |
+| `auto/coding`       | 程式碼產生的品質優先權重。                                                                                                                                               |
+| `auto/smart`        | 品質優先權重，探索率為 10%（預設為 5%）。                                                                                                                                |
+| `auto/lkgp`         | 具有與`auto`相同權重的顯式最後已知良好路由。                                                                                                                             |
+| `auto/subscription` | 僅使用即時驗證的計劃配額。當沒有可用時返回HTTP 503，並避免計費回退。                                                                                                     |
+| `auto/thrifty`      | 計劃→無鑰匙→免費→便宜→高級。當配額和冷卻時間允許時，可能會達到計費模型並返回到計劃。                                                                                     |
+| `auto/offline`      | 有利於配額和速率限制空間。請求仍會發送給您的提供者。                                                                                                                     |
+| `auto/chaos`        | 每個提供者並行一個模型，預設最多五個，配置後最多十個。每個模型一次上游呼叫。如果頂級模型失敗，則傳回排名最高的回應或最後一個成功的面板回應。使用`fusion`與法官合成回應。 |
 
-<table>
-  <tr><th align="left">模型 ID</th><th align="left">最佳化目標</th></tr>
-  <tr><td align="left" nowrap><code>auto</code></td><td align="left">🎯 平衡的預設選項（LKGP — 維持使用上一個狀態良好的提供者）</td></tr>
-  <tr><td align="left" nowrap><code>auto/coding</code></td><td align="left">🧑💻 針對程式碼生成的品質優先權重</td></tr>
-  <tr><td align="left" nowrap><code>auto/fast</code></td><td align="left">⚡ 優先選擇最低延遲</td></tr>
-  <tr><td align="left" nowrap><code>auto/cheap</code></td><td align="left">💰 優先選擇每個 token 成本最低的選項</td></tr>
-  <tr><td align="left" nowrap><code>auto/subscription</code></td><td align="left">🎟️ 僅使用你已付費的訂閱配額 — 失敗時直接結束，絕不使用會產生費用的備援選項（<a href="./docs/routing/SUBSCRIPTION_LADDER.md">指南</a>）</td></tr>
-  <tr><td align="left" nowrap><code>auto/thrifty</code></td><td align="left">🪜 優先使用方案配額，然後逐級切換至最便宜的付費選項 — 配額重設後回到方案（<a href="./docs/routing/SUBSCRIPTION_LADDER.md">指南</a>）</td></tr>
-  <tr><td align="left" nowrap><code>auto/offline</code></td><td align="left">🔋 優先選擇配額／速率限制餘裕最大的選項</td></tr>
-  <tr><td align="left" nowrap><code>auto/smart</code></td><td align="left">🔭 品質優先 + 10% 探索比例，以發掘更好的模型</td></tr>
-  <tr><td align="left" nowrap><code>auto/lkgp</code></td><td align="left">📌 明確維持上一個狀態良好的提供者</td></tr>
-  <tr><td align="left" nowrap><code>auto/chaos</code></td><td align="left">🧪 平行分發至一組模型（預設每個提供者一個，共 5 個），並回傳一個答案；每個組內模型各發出一次上游呼叫，而非注入故障</td></tr>
-</table>
+類別和可選層範例包括`auto/coding:fast`、 `auto/coding:free`、 `auto/reasoning:pro`和`auto/vision`。如果沒有連接的候選者匹配，則請求返回HTTP 503 並且池保持狹窄。[自動組合指南](./docs/routing/AUTO-COMBO.md)·[訂閱優先路由](./docs/routing/SUBSCRIPTION_LADDER.md)
 
-##
+### 或建立自己的：22 種路由策略
 
-### 🔀 或自行建立 — 22 種路由策略
+```bash
+omniroute combo create my-pool --strategy fill-first \
+  --models "provider-a/model-1,provider-b/model-2"
+```
 
-全部 **22** 種策略 — 可針對每個組合步驟自由混搭：
+CLI接受 22 種策略中的 15 種。儀表板和組合API接受全部 22 個。
 
-<table>
-  <tr>
-    <th>#</th>
-    <th align="left">策略</th>
-    <th align="left">功能</th>
-  </tr>
-  <tr>
-    <td align="center">1</td>
-    <td nowrap><code>priority</code></td>
-    <td>依第一目標排序的清單 — 用盡每個目標後再處理下一個 🥇</td>
-  </tr>
-  <tr>
-    <td align="center">2</td>
-    <td nowrap><code>fill-first</code></td>
-    <td>在移至下一個目標前，先完全填滿每個目標的配額</td>
-  </tr>
-  <tr>
-    <td align="center">3</td>
-    <td nowrap><code>weighted</code></td>
-    <td>依每個目標的權重進行加權隨機選擇</td>
-  </tr>
-  <tr>
-    <td align="center">4</td>
-    <td nowrap><code>round-robin</code></td>
-    <td>依序循環遍歷目標</td>
-  </tr>
-  <tr>
-    <td align="center">5</td>
-    <td nowrap><code>p2c</code></td>
-    <td>兩選一的隨機負載平衡</td>
-  </tr>
-  <tr>
-    <td align="center">6</td>
-    <td nowrap><code>least-used</code></td>
-    <td>選擇目前負載最低的目標</td>
-  </tr>
-  <tr>
-    <td align="center">7</td>
-    <td nowrap><code>random</code></td>
-    <td>均勻隨機選擇（去除重複項目）</td>
-  </tr>
-  <tr>
-    <td align="center">8</td>
-    <td nowrap><code>strict-random</code></td>
-    <td>隨機選擇，不去除重複項目 🎲</td>
-  </tr>
-  <tr>
-    <td align="center">9</td>
-    <td nowrap><code>cost-optimized</code></td>
-    <td>依即時目錄定價，將每次請求的 $ 成本降至最低 💸</td>
-  </tr>
-  <tr>
-    <td align="center">10</td>
-    <td nowrap><code>headroom</code></td>
-    <td>選擇剩餘配額最多的目標</td>
-  </tr>
-  <tr>
-    <td align="center">11</td>
-    <td nowrap><code>quota-weighted</code></td>
-    <td>略過已用盡配額的帳戶，然後依剩餘配額 ÷ 進行中負載的比例抽選 — 現有對話會維持固定分配 ⚖️</td>
-  </tr>
-  <tr>
-    <td align="center">12</td>
-    <td nowrap><code>reset-window</code></td>
-    <td>優先選擇配額視窗最早重設的目標</td>
-  </tr>
-  <tr>
-    <td align="center">13</td>
-    <td nowrap><code>reset-aware</code></td>
-    <td>依配額重設時間排序 — 優先使用較短的視窗 📊</td>
-  </tr>
-  <tr>
-    <td align="center">14</td>
-    <td nowrap><code>context-relay</code></td>
-    <td>在長對話中跨目標傳遞內容 🧠</td>
-  </tr>
-  <tr>
-    <td align="center">15</td>
-    <td nowrap><code>context-optimized</code></td>
-    <td>為目前的內容大小選擇最合適的目標</td>
-  </tr>
-  <tr>
-    <td align="center">16</td>
-    <td nowrap><code>cache-optimized</code></td>
-    <td>將每個可重複使用的提示前綴固定至同一個帳戶 — 最大化提示快取命中率 🎯</td>
-  </tr>
-  <tr>
-    <td align="center">17</td>
-    <td nowrap><code>lkgp</code></td>
-    <td>最近已知良好路徑 — 固定使用上次成功的提供者，然後再回退至規則</td>
-  </tr>
-  <tr>
-    <td align="center">18</td>
-    <td nowrap><code>auto</code></td>
-    <td>對每個連線進行涵蓋 **16 項因素**的即時評分 🤖</td>
-  </tr>
-  <tr>
-    <td align="center">19</td>
-    <td nowrap><code>fusion</code></td>
-    <td>將請求分發至一組模型，再由評審綜合出一個答案 🧬</td>
-  </tr>
-  <tr>
-    <td align="center">20</td>
-    <td nowrap><code>pipeline</code></td>
-    <td>串聯各個步驟 — 每個目標的輸出會傳給下一個目標 🔗</td>
-  </tr>
-  <tr>
-    <td align="center">21</td>
-    <td nowrap><code>expiry-first</code></td>
-    <td>優先使用即將在未使用的情況下過期的帳戶配額 — 剩餘配額最多且重設時間最近者勝出 ⏳</td>
-  </tr>
-  <tr>
-    <td align="center">22</td>
-    <td nowrap><code>jev</code></td>
-    <td>您的排序清單；TypeSafe Jev 會針對每次請求選擇要執行的項目，並回退至您指定的順序（選用旗標）⚖️</td>
-  </tr>
-</table>
+| 策略                | 行為                                                                                                                                        |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------ |
+| `auto`              | 使用 16 因素自動組合評分器對候選人進行排名。                                                                                                |
+| `cache-optimized`   | 首選可能在快取中保存提示前綴的帳戶。                                                                                                        |
+| `context-optimized` | 首先嘗試最大的已知上下文視窗。                                                                                                              |
+| `context-relay`     | 切換帳戶時保留您的訂單並傳遞對話摘要。                                                                                                      |
+| `cost-optimized`    | 按目錄輸入代幣價格排序，未知的最後。最終請求成本可能有所不同。                                                                              |
+| `expiry-first`      | 支出配額可能會過期，每小時最高剩餘金額，直到首先重置。                                                                                      |
+| `fill-first`        | 停留在第一個可用目標上，直到它耗盡或失敗，然後繼續前進。                                                                                    |
+| `fusion`            | 並行詢問小組並讓法官綜合一個答案。                                                                                                          |
+| `headroom`          | 在 5 小時和每週視窗中選擇最多的可用容量。                                                                                                   |
+| `jev`               | TypeSafe Jev 選擇排名清單中執行的條目。打開`COMBO_JEV_STRATEGY_ENABLED`以發送每個請求的摘錄並使用付費TypeSafe呼叫。關閉後，您的訂單將適用。 |
+| `least-used`        | 選擇此組合中記錄請求最少的目標。                                                                                                            |
+| `lkgp`              | 首先嘗試最後一個成功的提供者，否則保留您的訂單。                                                                                            |
+| `p2c`               | 對兩個目標進行採樣並根據成功率和延遲進行選擇。                                                                                              |
+| `pipeline`          | 將每個步驟的輸出依序輸入到下一個目標，並僅傳回最終答案。                                                                                    |
+| `priority`          | 嘗試您訂單中的目標。會話粘性保留了它。                                                                                                      |
+| `quota-weighted`    | 跳過耗盡的帳戶並根據剩餘配額和飛行負載提取。                                                                                                |
+| `random`            | 對每個請求進行隨機播放。相同的第一個目標可以重複。                                                                                          |
+| `reset-aware`       | 對剩餘配額和時間進行評分，以便在會話和每週視窗中重置。                                                                                      |
+| `reset-window`      | 嘗試配額視窗重設最快的帳戶。                                                                                                                |
+| `round-robin`       | 依序輪換，預設每個目標成功 3 次。                                                                                                           |
+| `strict-random`     | 從洗牌的牌組中發牌，以便每個目標在重複之前領先一次。                                                                                        |
+| `weighted`          | 根據重量設定第一個目標，並將其餘目標作為後備。這種分裂是統計性的。使用`round-robin`進行嚴格輪換。                                           |
 
-<sub>Auto-Combo 引擎會依 **16 項因素**（健康狀態、配額、成本、延遲、工作適配度、品質、工作階段可用性……）為每個候選項目評分 — 請參閱 [`docs/routing/AUTO-COMBO.md`](docs/routing/AUTO-COMBO.md)。</sub>
+配額策略使用提供者報告的即時數據，包括 5 小時和每週訂閱窗口。 `fusion`和`pipeline`每個請求進行多個上游呼叫。
 
-##
+16 因素評分器使用配額、運作狀況、成本、延遲、任務適合度、穩定性、層級優先順序、層親和力、特異性匹配、情境親和力、快取親和力、會話可用性、重置視窗親和力、連接密度、品質和可靠性。重量因配置檔案而異。預設情況下，快取關聯性、重置視窗關聯性和可靠性的權重為零。[評分因素](./docs/routing/AUTO-COMBO.md#how-it-works-persisted-auto-combos)
 
-### 🧱 內建韌性（3 個獨立層級）
+<img src="./docs/diagrams/strategies-grid.svg" width="100%" alt="Animated grid showing how all 22 public OmniRoute combo routing strategies select, order, or chain targets."/>
 
-<img src="./docs/diagrams/resilience-layers.svg" width="100%" alt="OmniRoute 韌性 — 3 個獨立的自我修復層級，針對不同故障使用適當的層級。第 1 層：提供者斷路器（整個提供者）：僅在 408/5xx 時觸發，門檻為 OAuth 8× / API-key 12× / local 2×，並在 60s/30s/15s 後重設為 HALF-OPEN 探測，採用延遲恢復；處於 OPEN 狀態時，組合會重新路由至下一個提供者。第 2 層：連線冷卻（單一金鑰/帳戶）：OAuth 基準為 5s / API-key 基準為 3s，採用 ×2 指數退避並設有防驚群保護，429 會遵循 Retry-After，成功後會清除所有錯誤狀態；冷卻中的金鑰會被略過，而同一連線的其他金鑰仍可繼續提供服務。第 3 層：模型鎖定（單一模型）：每個模型的 429、local 404 或模式拒絕只會鎖定該模型 — 絕不會鎖定整個連線。終止狀態（遭封鎖、已過期、點數耗盡）是提供操作者處理的狀態，而非冷卻狀態。"/>
+在與`strategy: "auto"`保存的組合中， `config.routerStrategy`選擇`rules`、 `score`、 `cost` (`eco`)、 `latency` (`fast`)、 `sla-aware` (`sla`)、 `lkgp`、 `nadir`或`decision`。[自動佈線策略](./docs/routing/AUTO-COMBO.md#auto-router-strategies)
 
-<sub>📖 [Auto-Combo 引擎](docs/routing/AUTO-COMBO.md) · [韌性指南](docs/architecture/RESILIENCE_GUIDE.md)</sub>
+<img src="./docs/diagrams/auto-router-strategies.svg" width="100%" alt="Eight auto router strategies with example picks and aliases grouped. Nadir and decision fall back to rules when their deciders are unavailable."/>
+
+### 彈性內建：3 個獨立層
+
+故障在三個範圍內進行處理，因此一種錯誤的模型不會導致其帳戶關閉，而一種錯誤的帳戶也不會導致其提供者關閉。
+
+<img src="./docs/diagrams/resilience-layers.svg" width="100%" alt="OmniRoute resilience: 3 independent self-healing layers, the right layer for the right failure. Layer 1, provider circuit breaker (whole provider): trips only on 408/500/502/503/504, opens after 8 failures for OAuth providers or 12 for API-key providers, resets after 60s or 30s into a HALF-OPEN probe, lazy recovery; while OPEN the combo reroutes to the next provider. Layer 2, connection cooldown (one key or account): base 5s OAuth or 3s API-key, exponential backoff with an anti-thundering-herd guard, success clears the error state; one cooling key is skipped while sibling keys keep serving. Layer 3, model lockout (one model): per-model 429, 404 or access denials lock just that model, never the whole connection. Terminal states (banned, expired, credits exhausted) wait for the operator; they are not cooldowns."/>
+
+#### 如果整個提供者宕機
+
+這**提供者斷路器**在 8 (OAuth) 或 12 (API key) 次失敗後打開，狀態為 408、500、502、503 或 504。組合在開啟時跳過該提供者。 60秒或30秒後，一次探測請求決定是否關閉。
+
+#### 如果一個金鑰或一個帳戶受到速率限制
+
+這**連接冷卻時間**僅對那個連接進行測試，從 5 s (OAuth) 或 3 s (API key) 開始進行指數退避。同一提供者的其他金鑰繼續提供服務。
+
+#### 如果某一型號被拒絕
+
+這**模型鎖定**在每個模型出現 429、404 或存取拒絕後，僅阻止該連線上的該模型。同一連接上的其他模型繼續提供服務。
+
+被禁止、過期和信用不足的連線是終止狀態，而不是冷卻時間：它們等待您修復它們。
+
+<sub>[自動組合引擎](docs/routing/AUTO-COMBO.md)·[彈性指南](docs/architecture/RESILIENCE_GUIDE.md)</sub>
 
 <br/>
 
-<div align="center">
+## OmniRoute有何獨特之處
 
-## 🏆 OmniRoute 的獨特之處
+<img src="./docs/diagrams/comparison-table.svg" width="100%" alt="What sets OmniRoute apart — a dated feature snapshot vs 9router, OpenRouter, CLIProxyAPI and LiteLLM across 13 capabilities. OmniRoute: 395 providers, 140+ providers with a free offer, 22 routing strategies, 12-engine token compression, built-in MCP server with 110 tools, A2A agent protocol, persistent memory, guardrails, cloud agents, TLS fingerprint stealth, Desktop/Termux/PWA and 67 i18n UI locales. OmniRoute is MIT-licensed and self-hostable. Competitor capabilities and counts may change; see the linked methodology."/>
 
-</div>
-
-<img src="./docs/diagrams/comparison-table.svg" width="100%" alt="OmniRoute 的獨特之處 — 與 9router、OpenRouter、CLIProxyAPI 和 LiteLLM 在 13 項功能上的最新功能快照比較。OmniRoute：394 個提供者、內建 150+ 個免費方案、22 種路由策略、12 引擎 Token 壓縮、內建支援 110 個工具的 MCP 伺服器、A2A 代理程式通訊協定、持久記憶體、防護措施、雲端代理程式、TLS 指紋隱匿、Desktop/Termux/PWA，以及 67 種 i18n UI 語系。OmniRoute 採用 MIT 授權並可自行託管。競爭產品的功能與數量可能會變更；請參閱連結的方法說明。"/>
-
-<sub>📊 與 9router、OpenRouter、CLIProxyAPI 和 LiteLLM 的完整方法說明與各功能詳細比較 → [`docs/comparison/OMNIROUTE_VS_ALTERNATIVES.md`](docs/comparison/OMNIROUTE_VS_ALTERNATIVES.md)</sub>
+<sub>📊完整方法&amp;每個功能詳細資料與 9router、 OpenRouter、 CLIProxyAPI &amp; LiteLLM → [`docs/comparison/OMNIROUTE_VS_ALTERNATIVES.md`](docs/comparison/OMNIROUTE_VS_ALTERNATIVES.md)</sub>
 
 <br/>
 
-## 💚 支持 OmniRoute
+<a id="-support-omniroute"></a>
+<a id="support"></a>
 
-OmniRoute 採用 MIT 授權，並以開放方式維護。如果它為您節省了時間或金錢，您可以透過以下方式協助它保持獨立 — 請選擇最適合您的方式。贊助絕不會影響路由優先順序；它只能換取曝光，而非排名。
+## 支持OmniRoute
+
+OmniRoute獲得 MIT 許可並公開維護。如果它可以節省您的時間或金錢，這些方法可以幫助您保持獨立性。贊助永遠不會影響路由：它購買的是可見性，而不是排名。
 
 <table>
-  <tr><td nowrap>⭐ <b>為儲存庫加上星號</b></td><td>免費 — 確實有助於提升能見度</td><td><a href="https://github.com/diegosouzapw/OmniRoute">為 OmniRoute 加上星號</a></td></tr>
-  <tr><td nowrap>🐙 <b>GitHub Sponsors</b></td><td>單次或每月贊助 · 平台費用為零</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
-  <tr><td nowrap>☕ <b>Ko-fi</b></td><td>快速單次贊助，贊助者無須註冊</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap>🧋 <b>Buy Me a Coffee</b></td><td>小額、非正式的支持</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap>🖐 <b>Liberapay</b></td><td>定期贊助 · 非營利 · 開放原始碼</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
-  <tr><td nowrap>🇧🇷 <b>PIX</b>（巴西）</td><td>即時、免手續費</td><td>金鑰與 QR 碼如下</td></tr>
-  <tr><td nowrap>₿ <b>加密貨幣</b></td><td>BTC · ETH · USDT-TRC20 · USDC-Solana</td><td>地址如下</td></tr>
+  <tr><th align="left">方法</th><th align="left">最適合</th><th align="left">關聯</th></tr>
+  <tr><td nowrap><b>給倉庫加註星標</b></td><td>免費，有助於提高知名度</td><td><a href="https://github.com/cheaper-inference/OmniRoute">明星OmniRoute</a></td></tr>
+  <tr><td nowrap><b>GitHub商</b></td><td>一次性或每月一次。個人帳戶贊助不收取平台費</td><td><a href="https://github.com/sponsors/diegosouzapw">github.com/sponsors/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>科菲</b></td><td>快速一次性小費，捐贈者無需註冊</td><td><a href="https://ko-fi.com/diegosouzapw">ko-fi.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>請我喝杯咖啡</b></td><td>小而非正式的手勢</td><td><a href="https://www.buymeacoffee.com/diegosouzapw">buymeacoffee.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>自由支付</b></td><td>經常性，由非營利組織運營</td><td><a href="https://liberapay.com/diegosouzapw">liberapay.com/diegosouzapw</a></td></tr>
+  <tr><td nowrap><b>開放集體</b><br/><sub>公司、發票</sub></td><td>即將開幕：集體正在等待財政東道國批准，尚不接受捐款</td><td><a href="https://opencollective.com/omniroute">opencollective.com/omniroute</a></td></tr>
+  <tr><td nowrap><b>PIX</b> （巴西）</td><td>即時、無任何費用</td><td>下面是key和QR</td></tr>
+  <tr><td nowrap><b>加密貨幣</b></td><td>BTC、 ETH、 USDT-TRC20、 USDC-Solana （門羅幣即將推出）</td><td>地址如下</td></tr>
 </table>
 
-**🇧🇷 PIX** — 即時、免手續費（巴西）
+### 作為公司贊助
 
-<img src="docs/assets/pix-qr.png" width="140" align="right" alt="OmniRoute PIX QR 碼"/>
+Companies can sponsor today from a GitHub organization account through GitHub Sponsors, which offers invoiced billing for organizations. The [Open Collective page](https://opencollective.com/omniroute) is set up for companies that need invoices and public accounting, but it opens only after a fiscal host approves it. Tax treatment will depend on that host and on your country. OmniRoute does not promise that a contribution is tax-deductible.
 
-金鑰（隨機）：`5d865059-bc44-483a-962d-43ceb80126eb`
+### PIX （巴西）
 
-Pix 複製貼上碼：
+<img src="docs/assets/pix-qr.png" width="140" align="right" alt="OmniRoute PIX QR code"/>
+
+金鑰（隨機）： `5d865059-bc44-483a-962d-43ceb80126eb`
+
+Pix 可樂可樂：
 
 ```
 00020101021126580014br.gov.bcb.pix01365d865059-bc44-483a-962d-43ceb80126eb5204000053039865802BR5922OMNIROUTE CONTRIBUICAO6006BRASIL62070503***630475DD
@@ -554,160 +456,236 @@ Pix 複製貼上碼：
 
 <br clear="right"/>
 
-<details>
-<summary><b>₿ 加密貨幣</b> — BTC · ETH · USDT-TRC20 · USDC-Solana（點擊展開）</summary>
+### 加密貨幣
 
 <table>
-  <tr><td nowrap><b>₿ BTC</b></td><td nowrap>Bitcoin (SegWit)</td><td><code>bc1qh00smz004sy85wyl28v77tenkt3ckl6eaep7fd</code></td></tr>
-  <tr><td nowrap><b>Ξ ETH</b></td><td nowrap>Ethereum (ERC20)</td><td><code>0x64Cf6B68A6Ff34288e89172950a2d00102337a84</code></td></tr>
-  <tr><td nowrap><b>₮ USDT</b></td><td nowrap>Tron (TRC20)</td><td><code>TKAF41JpuQrHbKTnsQa9svJE2T192Hvsc2</code></td></tr>
-  <tr><td nowrap><b>$ USDC</b></td><td nowrap>Solana</td><td><code>2emNNZzVVWQc3FQ2wk9M6qXUQmW8AKdjjL174fXR28Tu</code></td></tr>
+  <tr><th align="left">硬幣</th><th align="left">網路</th><th align="left"><img width="2000" height="0" alt=""> 地址</th></tr>
+  <tr><td nowrap><b>BTC</b></td><td nowrap>比特幣（SegWit）</td><td><code>bc1qh00smz004sy85wyl28v77tenkt3ckl6eaep7fd</code></td></tr>
+  <tr><td nowrap><b>ETH</b></td><td nowrap>以太坊（ERC20）</td><td><code>0x64Cf6B68A6Ff34288e89172950a2d00102337a84</code></td></tr>
+  <tr><td nowrap><b>USDT</b></td><td nowrap>波場 (TRC20)</td><td><code>TKAF41JpuQrHbKTnsQa9svJE2T192Hvsc2</code></td></tr>
+  <tr><td nowrap><b>USDC</b></td><td nowrap>索拉納</td><td><code>2emNNZzVVWQc3FQ2wk9M6qXUQmW8AKdjjL174fXR28Tu</code></td></tr>
+  <tr><td nowrap><b>XMR</b></td><td nowrap>門羅幣</td><td>地址即將推出</td></tr>
 </table>
 
-<sub>⚠️ 每種貨幣請僅透過所示網路傳送 — 使用錯誤的網路可能導致資金遺失。</sub>
+> [!IMPORTANT]
+> 僅在所示網路上發送每個硬幣。在錯誤的網路上進行轉帳可能會損失資金。
 
-</details>
-
-🐛 發現錯誤或有意見要回饋？請建立一則[討論](https://github.com/diegosouzapw/OmniRoute/discussions)。
-
-<br/>
-
-<p><strong>開發者注意事項：</strong>為方便開發者，本專案可能會在 npm install/postinstall 期間產生本機 <code>.env</code> 檔案。此檔案已刻意透過 <code>.gitignore</code> 忽略（請參閱 <code>.gitignore</code>），且絕不可提交 — 若不慎提交，請輪替所有可能外洩的密鑰，並從歷史記錄中移除該檔案。如需管理本機環境檔案與密鑰的指引，請參閱 <a href="docs/DEVELOPER-ENVIRONMENT.md">docs/DEVELOPER-ENVIRONMENT.md</a>。</p>
-
-## 📡 OmniRoute Radar
-
-免費方案的主要亮點仍是上述已記錄且經資源池去重複處理的目錄所提供的**每月約 1.62B 個 token**。提供者提供的臨時註冊額度可另行將首月額度提升至**約 2.22B**。Radar 是可選用且具簽章驗證的目錄覆蓋層，適合希望在 OmniRoute 發布版本之間取得更新免費模型可用性資訊的使用者；社群目錄及所有現有免費功能仍維持免費。
-
-贊助者可取得即時目錄及其他提供者機會。其獨立且可能變動的上限為**每月至多約 3B 個 token**，實際取決於提供者的可用性。此上限並非保證：提供者可隨時變更配額、資格條件、模型或地區。
-
-Radar 採選擇加入制，且僅使用 GET。OmniRoute 用戶端不會上傳提示詞、流量、提供者設定、使用情況遙測資料，或本機公告忽略狀態。如需瞭解資格條件與目前目錄，請前往 **[radar.omniroute.online/planos](https://radar.omniroute.online/planos)**。
+發現錯誤或有回饋？展開[討論](https://github.com/cheaper-inference/OmniRoute/discussions)。
 
 <br/>
 
-<div align="center">
+<p><strong>開發者註意事項：</strong> 為了方便開發人員，專案在 npm install/postinstall期間可能會產生本機<code>.env</code>檔案。該文件透過<code>.gitignore</code>被故意忽略，並且永遠不能提交。如果是意外發生，請輪換任何暴露的機密並從歷史記錄中刪除該文件。看 <a href="docs/DEVELOPER-ENVIRONMENT.md">docs/DEVELOPER-ENVIRONMENT.md</a> 有關管理本地環境文件和機密的指導。</p>
 
-## ✨ 最新消息
+## OmniRoute雷達
 
-</div>
+Radar 是上述免費目錄的即時簽名副本，對所有人免費。沒有付費牆，也沒有等待期。它是選擇性加入且僅限 GET。 OmniRoute客戶端不會向 Radar 發送任何內容：沒有提示、流量、提供者配置或使用情況遙測。
 
-> **v3.8.20 → v3.8.55** 的近期重點。完整歷史記錄請參閱 [`CHANGELOG.md`](CHANGELOG.md)。
+上面的數字來自此版本附帶的目錄。雷達可以顯示版本之間的更新資料。每週都會新增新的免費優惠和促銷活動。在雷達上觀察實際數字的成長。
 
-- **⚖️ `quota-weighted` 路由** — 第 20 種組合策略會跳過已耗盡的帳戶，接著按照剩餘配額 ÷ 執行中負載的比例，在其餘帳戶中進行抽選，同時讓現有對話維持固定路由。→ [自動組合](docs/routing/AUTO-COMBO.md)
-- **🧰 無頭模式** — `omniroute serve --headless`（或 `OMNIROUTE_HEADLESS=1`）只執行 `/v1/*` 代理引擎，關閉儀表板及僅供儀表板使用的子系統。→ [無頭模式](docs/guides/HEADLESS.md)
-- **🔎 模型探索** — `/v1/models` 可依功能、上下文、種類和文字進行篩選，而 `POST /v1/models/query` 會依相同的每金鑰可見性，傳回精簡且具決定性的候選清單。→ [API 參考](docs/reference/API_REFERENCE.md)
-- **🔑 每金鑰路由控制** — 使用 `forcedModel` 將 API 金鑰固定到單一模型或組合，並以原子方式新增或移除金鑰的模型和組合（`/api/keys/{id}/access`）。→ [API 參考](docs/reference/API_REFERENCE.md) · [OpenAPI](docs/openapi.yaml)
-- **🛡️ 更細緻的 PII 控制** — 支援依類型選擇、最多 20 個經驗證的自訂遮罩模式，以及依類型的偵測計數器；遮罩功能本身仍需選擇性啟用。→ [防護措施](docs/security/GUARDRAILS.md)
-- **🌍 67 種語言** — 涵蓋儀表板、文件鏡像和 CLI，使用 `npm run i18n:add-locale` 即可透過單一指令在所有位置新增語言。→ [i18n 指南](docs/guides/I18N.md)
-- **🎛️ OmniConductor** — 對您的代理程式群組進行入站 A2A 委派、在 Agent Card 上提供 Conductor 技能，以及搭配 Faro 按下說話功能語音聊天的儀表板面板。→ [A2A 伺服器](docs/frameworks/A2A-SERVER.md)
-- **🛂 自適應准入與過載防護** — 重量級聊天請求會進入佇列，而不是回傳 503；每個連線則使用原子 RPM 滾動租約。→ [復原能力指南](docs/architecture/RESILIENCE_GUIDE.md)
-- **🗂️ 標準 `/v1/models` 排序** — 每個提供者各有一個連續且依提供者分組的區塊（組合優先置頂），無論目錄來源為何都保持穩定。→ [API 參考](docs/reference/API_REFERENCE.md)
-- **🗜️ 壓縮強化** — 預設啟用膨脹防護、適用於 DE / FR / JA 與中文（文言）的 Caveman 封裝，以及適用於 Gradle 和 .NET 的 RTK 篩選器。→ [壓縮](docs/compression/COMPRESSION_ENGINES.md)
-- **💸 誠實的單一費率成本** — 訂閱型／coding-plan 提供者在成本分析中顯示為 **$0**；預算、配額和路由仍會進行估算。→ [API 參考](docs/reference/API_REFERENCE.md)
-- **⚖️ Quota-Share 路由** — 將共用帳戶的配額公平地分配給共用金鑰，並以工作守恆方式將閒置配額借出。→ [復原能力指南](docs/architecture/RESILIENCE_GUIDE.md)
-- **🤖 單一指令 CLI／代理程式設定** — 註冊了 15 個 `setup-*` 指令；`omniroute run` 可啟動 7 個 CLI（Claude Code、Codex、Aider、Goose、OpenCode、Qwen Code、Gemini CLI）；`omniroute configure` 支援 11 個目標，並提供互動式提供者＋模型選擇器和依上下文設定的最愛項目。→ [CLI 整合](docs/guides/CLI-INTEGRATIONS.md)
-- **🛰️ 遠端模式** — 使用具範圍限制的權杖（`connect`／`contexts`／`tokens`）操作遠端 OmniRoute，並透過 `antigravity` OAuth 輔助工具支援 VPS 安裝。→ [遠端模式](docs/guides/REMOTE-MODE.md)
-- **🧭 更智慧的自動路由** — `auto/<category>:<tier>` 組合、**Fusion**（模型面板＋評審）、感知任務的路由，以及每個請求的模型／模式／美元預算覆寫。→ [自動組合](docs/routing/AUTO-COMBO.md)
-- **🗜️ 可插拔壓縮** — 12 個可組合引擎與 Compression Studios：LLMLingua-2、雙層 Ultra、omniglyph、每步保真度閘門、GCF v3.2，以及可拖曳重新排序的編輯器。→ [壓縮](docs/compression/COMPRESSION_ENGINES.md)
-- **🕵️ 透明 MITM 解密（TPROXY）** — 捕捉忽略代理環境變數的 CLI，並提供依 SNI 建立 CA 與安裝信任存放區的工具。→ [MITM／TPROXY](docs/security/MITM-TPROXY-DECRYPT.md)
-- **💸 全面成本遙測** — 每個端點都提供 `X-OmniRoute-*` 成本／使用量標頭、快取命中節省標頭，以及每金鑰的美元支出配額。→ [API 參考](docs/reference/API_REFERENCE.md)
-- **🧠 由您控制的記憶** — 預設關閉，可選擇啟用 int8 向量量化與具類型的衰減，並支援每個請求使用 `x-omniroute-no-memory`。→ [記憶](docs/frameworks/MEMORY.md)
-- **🛡️ 安全性** — 每個 LLM 路由都具備提示注入防護（紅隊測試套件）、可選用的憑證遮罩防護（雙向遮蔽外洩的 API 金鑰／密鑰）、免費的 DuckDuckGo 最後手段網路搜尋，以及可選的儀表板 OIDC 登入閘門（密碼登入始終可用）。→ [防護措施](docs/security/GUARDRAILS.md)
-- **🖼️ 新端點** — `/v1/ocr`（Mistral OCR）和 `/v1/audio/translations`（Whisper 風格）完善了媒體功能範圍。→ [API 參考](docs/reference/API_REFERENCE.md)
-- **🎨 圖像／影片／音訊生成** — 以單一 API 處理媒體：xAI Grok Imagine 與 Novita AI 影片、ComfyUI、Magnific、Adobe Firefly、Segmind，以及 ElevenLabs 等語音提供者。→ [API 參考](docs/reference/API_REFERENCE.md)
-- **🌍 部署與運維** — 反向代理 `basePath`、瀏覽器語言自動偵測、每金鑰裝置追蹤、無 root 的 MITM 信任，以及 zh-TW 本地化。→ [環境](docs/reference/ENVIRONMENT.md)
-- **🤝 更多提供者與代理程式** — 雲端代理程式（Codex Cloud、Cursor、Devin、Jules）、支援瀏覽器＋OAuth 登入的 Grok Build（xAI）、一級支援的 Ollama 卡片、Claude Opus 5 與 Sonnet 5、Kimi 官方合作夥伴（Code／Web／Moonshot）、Zed、Requesty、SenseNova、Yuanbao、Agnes AI……以及更新後的 **394 個提供者目錄**。→ [提供者](docs/reference/PROVIDER_REFERENCE.md)
-- **📡 路由透明度** — 每個回應都會攜帶 `X-OmniRoute-Decision` 標頭，標示提供服務的策略／提供者／延遲；新的 `cache-optimized` 組合策略與 Auto-Combo `cacheAffinity` 因子會將重複請求路由回持有快取前綴的連線；唯讀的 `/v1/auto-combo/{channel}/candidates` 端點則會公開 `auto/*` 頻道的即時候選池。→ [自動組合](docs/routing/AUTO-COMBO.md)
-- **⚡ 本機效能與基礎架構** — 一鍵啟用本機 Redis、Cloudflare Workers / Deno Deploy 中繼部署器，以及由監督管理的內嵌 Bifrost 與 Mux 服務。→ [內嵌服務](docs/frameworks/EMBEDDED-SERVICES.md)
-- **🧩 內含更多功能** — 外掛框架與市集、Omni/Agent/GitHub 技能框架、Obsidian vault 整合（22 個 MCP 工具）、相容於 OpenAI 的 Batch 與 Files API、語意回應快取、包含排行榜的遊戲化功能、ACP 代理程式探索（15 個內建代理程式）、排程將日誌匯出至 BigQuery、`auto/chaos` 平行多模型分流、Telegram 機器人橋接、應用程式內版本管理員，以及 LMArena-ELO 免費提供者排名。→ [文件](docs/README.md)
+**[OmniRoute Radar →](docs/frameworks/RADAR.md)**
 
 <br/>
 
-<div align="center">
+## 什麼是新的
 
-## 🤖 相容的 CLI 與程式碼代理程式
+<a id="v3854"></a>
 
-> 僅需一個設定 — `http://localhost:20128/v1` — 所有 AI IDE 或 CLI 都能執行免費與低成本模型。
+### v3.8.54 (2026-11-17)
 
-<div align="center">
+最新發布。[發行說明](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54)。
+
+- **帳戶路由。**將自動組合帳戶標記為首選、正常、保留或排除。當首選帳戶回應緩慢時，啟用到同級帳戶的故障轉移。[自動組合](docs/routing/AUTO-COMBO.md#account-preferences-for-saved-auto-combos)· [PR #19259](https://github.com/cheaper-inference/OmniRoute/pull/19259)
+- **新的組合策略。** `expiry-first`優先考慮臨近到期的配額。 `jev`使用系統一來選擇目標及其後備。[自動組合](docs/routing/AUTO-COMBO.md)
+- **按端點組合。**為聊天、搜尋和獲取、嵌入、重新排名、圖像、視訊、音樂、 OCR和音訊設定單獨的目標和策略。 [PR #18731](https://github.com/cheaper-inference/OmniRoute/pull/18731)
+- **代理管道。**結果不變或連續失敗的重複工具輪次將控制權傳回給規劃者。 [PR #19318](https://github.com/cheaper-inference/OmniRoute/pull/19318)
+- **API按鍵控制。**儲存無秘密的可重複使用的策略，並為每個金鑰設定滾動的五小時支出限制。[關鍵模板](docs/guides/KEY-TEMPLATES.md)· [PR #18362](https://github.com/cheaper-inference/OmniRoute/pull/18362)
+- **提供者登入。**使用「使用ChatGPT登入」進行公開回覆API或使用工作或學校帳號登入Microsoft 365 Copilot 。 [PR #15201](https://github.com/cheaper-inference/OmniRoute/pull/15201) · [Microsoft 365 Copilot](docs/providers/COPILOT-M365.md)
+- **新的提供者。** Replicate 新增了聊天功能，以及 Cerebrium、Hetzner Inference 和 Grokified 的新連接器。 [PR #19206](https://github.com/cheaper-inference/OmniRoute/pull/19206)
+
+<a id="v3853"></a>
+
+### v3.8.53 (2026-11-06)
+
+重新設計的儀表板、團隊成本中心、用於API訪問的 Entra ID 、兩因素儀表板登入和 Kubernetes 清單。[發行說明](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53)。
+
+<a id="v3852"></a>
+
+### v3.8.52 (2026-10-19)
+
+無頭模式、模型發現過濾器、每鍵模型固定、Nadir 路由器和LLMLingua壓縮 sidecar。[發行說明](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52)。
+
+<a id="v3851"></a>
+
+### v3.8.51 (2026-09-30)
+
+訂閱優先路由、 `quota-weighted`策略、編排儀表板、擴充語言支援和OpenCode v2 外掛程式。[發行說明](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.51)。
+
+<a id="v3850"></a>
+
+### v3.8.50 (2026-08-26)
+
+Modality Bridge、可選雷達目錄、 OmniConductor車隊委派以及將桌面應用程式連接到正在運行的伺服器的支援。[發行說明](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.50)。
+
+有關所有更改，請參閱[CHANGELOG.md](CHANGELOG.md)有關計劃工作，請參閱[ROADMAP.md](ROADMAP.md) 。
+
+<br/>
+
+## 相容的CLIs和編碼代理
+
+儀表板目錄列表**39 種集成**（28 個編碼工具和 11 個代理程式）。 CLI清單加入了Gemini CLI，它與`omniroute run`一起啟動，以及它只能檢測的四個工具。在他們所有人中，** 8**使用`omniroute run`啟動，** 12**可以使用`omniroute configure`設置，並且**16**有一個專用的`setup-*`指令。選擇與您想要的相符的路徑。
+
+### 如果您想透過一個命令啟動一個工具
+
+`omniroute run`使用OmniRoute的URL和環境中的金鑰啟動該工具。沒有任何內容寫入磁碟。
+
 <table>
   <tr>
-    <td align="center" width="76"><a href="https://github.com/anthropics/claude-code"><img src="./public/providers/claude.svg" width="40" alt="Claude Code"/><br/><sub><b>Claude Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://github.com/openai/codex"><img src="./public/providers/codex.svg" width="40" alt="Codex CLI"/><br/><sub><b>Codex CLI</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/cline.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cline.svg" width="40" alt="Cline"/></picture><br/><sub><b>Cline</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/Kilo-Org/kilocode"><img src="./public/providers/cli-generic.svg" width="40" alt="Kilo Code"/><br/><sub><b>Kilo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><a href="https://github.com/Zoo-Code-Org/Zoo-Code"><img src="./public/providers/cli-generic.svg" width="40" alt="Zoo Code"/><br/><sub><b>Zoo Code</b></sub><br/><sub>                           </sub></a></td>
-    <td align="center" width="76"><img src="./public/providers/continue.svg" width="40" alt="Continue"/><br/><sub><b>Continue</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Aider"/><br/><sub><b>Aider</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="ForgeCode"/><br/><sub><b>ForgeCode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="jcode"/><br/><sub><b>jcode</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/deepseek.svg" width="40" alt="DeepSeek TUI"/><br/><sub><b>DeepSeek TUI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="CodeWhale"/><br/><sub><b>CodeWhale</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://github.com/anomalyco/opencode"><img src="./public/providers/cli-generic.svg" width="40" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub><br/><sub>                           </sub></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Factory Droid"/><br/><sub><b>Factory Droid</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/copilot.svg" width="40" alt="GitHub Copilot CLI"/><br/><sub><b>Copilot CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cursor.svg" width="40" alt="Cursor CLI"/><br/><sub><b>Cursor CLI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Smelt"/><br/><sub><b>Smelt</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Pi (pi-coding-agent)"/><br/><sub><b>Pi</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/grok.svg" width="40" alt="Grok Build (xAI)"/><br/><sub><b>Grok Build</b></sub><br/><sub>                           </sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/nousresearch.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nousresearch.svg" width="40" alt="Hermes Agent (Nous Research)"/></picture><br/><sub><b>Hermes Agent</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/openclaw.svg" width="40" alt="OpenClaw"/><br/><sub><b>OpenClaw</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/goose.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/goose.svg" width="40" alt="Goose"/></picture><br/><sub><b>Goose</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Open Interpreter"/><br/><sub><b>Open Interpreter</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><img src="./public/providers/cli-generic.svg" width="40" alt="Warp AI"/><br/><sub><b>Warp AI</b></sub><br/><sub>                           </sub></td>
-    <td align="center" width="76"><a href="https://deyin.ai"><img src="./public/deyin.svg" width="40" alt="deyin.ai"/><br/><sub><b>deyin.ai</b></sub><br/><sub>                           </sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/anthropics/claude-code"><img src="./public/providers/claude.svg" width="40" height="40" alt="Claude Code"/><br/><sub><b>Claude代碼</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/openai/codex"><img src="./public/providers/codex.svg" width="40" height="40" alt="Codex CLI"/><br/><sub><b>Codex CLI</b></sub></a></td>
+    <td align="center" width="96"><img src="./public/providers/gemini.svg" width="40" height="40" alt="Gemini CLI"/><br/><sub><b>Gemini CLI</b></sub></td>
+    <td align="center" width="96"><a href="https://qwenlm.github.io/qwen-code-docs/en/users/configuration/model-providers/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qwen-color.svg" width="40" height="40" alt="Qwen Code"/><br/><sub><b>Qwen代碼</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/anomalyco/opencode"><img src="./docs/assets/cli-icons/opencode-tile.svg" width="40" height="40" alt="OpenCode"/><br/><sub><b>OpenCode</b></sub></a></td>
+    <td align="center" width="96"><a href="https://aider.chat/docs/config/options.html"><img src="./docs/assets/cli-icons/aider-tile.svg" width="40" height="40" alt="Aider"/><br/><sub><b>艾德爾</b></sub></a></td>
+    <td align="center" width="96"><a href="https://block.github.io/goose/"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/goose.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/goose.svg" width="40" height="40" alt="Goose"/></picture><br/><sub><b>鵝</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/whycorporation/whycodes"><img src="./docs/assets/cli-icons/whycodes-tile.svg" width="40" height="40" alt="WhyCodes"/><br/><sub><b>WhyCodes</b></sub></a></td>
   </tr>
 </table>
-</div>
-
-<div align="center">
-<b>＋ 也適用於</b> · Agent Deck · Kiro · Command Code · Antigravity · Windsurf · AMP · <b>任何與 OpenAI 相容的工具</b>
-</div>
-
-<sub>📖 所有 39 個工具的工具專屬設定（28 個 CLI Code + 11 個 CLI Agents）→ [`docs/reference/CLI-TOOLS.md`](docs/reference/CLI-TOOLS.md) · 🧩 OpenCode 外掛程式 → [`@omniroute/opencode-provider`](https://www.npmjs.com/package/@omniroute/opencode-provider)</sub>
-
-</div>
-
-<br/>
-
-**透過 OmniRoute 用一個指令啟動任何受支援的 CLI** — 不會寫入設定檔，
-每個程序注入憑證，Qwen/Gemini 會取得一次性隔離的 home：
 
 ```bash
 omniroute run claude   --model openai/gpt-5.4          # Claude Code
-omniroute run codex    --model glm/glm-5.2             # OpenAI Codex CLI
+omniroute run codex    --model glm/glm-5.2             # Codex CLI
 omniroute run aider    --model glm/glm-5.2 -- --message "reply OK"
 omniroute run goose    --model glm/glm-5.2
 omniroute run opencode --model glm/glm-5.2 -- run "reply OK"
 omniroute run qwen     --model glm/glm-5.2 -- -p "reply OK"
 omniroute run gemini   --model glm/glm-5.2 -- --skip-trust -p "reply OK"
+omniroute setup-whycodes && omniroute run whycodes --model glm/glm-5.2
 
-# 或互動式選擇提供者和模型，並寫入工具本身的設定：
-omniroute configure codex          # 也可以使用：claude opencode qwen aider goose gemini cline continue kilo 5dive
+# Or pick provider and model interactively and write the tool's own config:
+omniroute configure codex   # also: claude opencode qwen aider goose gemini whycodes cline continue kilo 5dive
 ```
 
-每個指令都會遵循目前的遠端內容（`omniroute connect <host>`），`--dry-run`
-會在不執行的情況下預覽確切的 env/args，而 `--api-key-env NAME` 可避免機密資訊出現在
-Shell 歷程記錄中。→ [CLI 整合](docs/guides/CLI-INTEGRATIONS.md)
+每個命令都遵循活動的遠端上下文 (`omniroute connect <host>`)。 `--dry-run`列印準確的 env 和 args 而不運行任何東西，而`--api-key-env NAME`則將金鑰保留在 shell 歷史記錄之外。 Qwen程式碼和Gemini CLI在臨時主目錄中運行，該主目錄在退出時被刪除。 WhyCodes僅從`config.toml`讀取其提供程序，因此在`run whycodes`之前執行`setup-whycodes`一次。 → [CLI集成](docs/guides/CLI-INTEGRATIONS.md)
 
-<br/>
+### 如果你想讓OmniRoute寫工具的配置
+
+`omniroute configure <tool>`允許您選擇提供者和模型，然後編寫該工具自己的設定檔。所有八個啟動目標以及下面的四個工具都支援它。另外四個工具有一個專用的`setup-*`指令。
+
+<table>
+  <tr>
+    <td align="center" width="96"><a href="https://docs.cline.bot/"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/cline.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cline.svg" width="40" height="40" alt="Cline"/></picture><br/><sub><b>Cline</b></sub></a></td>
+    <td align="center" width="96"><a href="https://docs.continue.dev/"><img src="./public/providers/continue.svg" width="40" height="40" alt="Continue"/><br/><sub><b>繼續</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/Kilo-Org/kilocode"><img src="./docs/assets/cli-icons/kilo-tile.svg" width="40" height="40" alt="Kilo Code"/><br/><sub><b>基洛程式碼</b></sub></a></td>
+    <td align="center" width="96"><a href="https://5dive.ai"><img src="./docs/assets/cli-icons/5dive-tile.svg" width="40" height="40" alt="5dive"/><br/><sub><b>5次潛水</b></sub></a></td>
+    <td align="center" width="96"><a href="https://docs.cursor.com/settings/models"><img src="./public/providers/cursor.svg" width="40" height="40" alt="Cursor"/><br/><sub><b>Cursor</b></sub></a></td>
+    <td align="center" width="96"><a href="https://docs.roocode.com/"><img src="./docs/assets/cli-icons/roocode-themed.svg" width="40" height="40" alt="Roo Code"/><br/><sub><b>袋鼠程式碼</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/charmbracelet/crush"><img src="./docs/assets/cli-icons/crush-tile.svg" width="40" height="40" alt="Crush"/><br/><sub><b>壓碎</b></sub></a></td>
+    <td align="center" width="96"><a href="https://zed.dev/docs/ai/llm-providers#openai-api-compatible"><img src="./public/providers/zed-hosted.svg" width="40" height="40" alt="Zed"/><br/><sub><b>Zed</b></sub></a></td>
+  </tr>
+</table>
+
+| <img width="2000" height="0" alt="">工具                                                    | 命令                           | 它寫了什麼                       |
+| ------------------------------------------------------------------------------------------- | ------------------------------ | -------------------------------- |
+| [Claude代碼](https://github.com/anthropics/claude-code)                                     | `omniroute configure claude`   | ~/.claude/settings.json          |
+| [Codex CLI](https://github.com/openai/codex)                                                | `omniroute configure codex`    | ~/.codex/config.toml             |
+| Gemini CLI                                                                                  | `omniroute configure gemini`   | ~/.gemini/settings.json          |
+| [Qwen代碼](https://qwenlm.github.io/qwen-code-docs/en/users/configuration/model-providers/) | `omniroute configure qwen`     | ~/.qwen/settings.json            |
+| [OpenCode](https://github.com/anomalyco/opencode)                                           | `omniroute configure opencode` | ~/.config/opencode/opencode.json |
+| [艾德爾](https://aider.chat/docs/config/options.html)                                       | `omniroute configure aider`    | ~/.aider。conf.yml               |
+| [鵝](https://block.github.io/goose/)                                                        | `omniroute configure goose`    | ~/.config/goose/config.yaml      |
+| [WhyCodes](https://github.com/whycorporation/whycodes)                                      | `omniroute configure whycodes` | ~/.whycodes/config.toml          |
+| [Cline](https://docs.cline.bot/)                                                            | `omniroute configure cline`    | ~/.cline/data/globalState.json   |
+| [繼續](https://docs.continue.dev/)                                                          | `omniroute configure continue` | ~/.continue/config.yaml          |
+| [基洛程式碼](https://github.com/Kilo-Org/kilocode)                                          | `omniroute configure kilo`     | ~/.local/share/kilo/auth.json    |
+| [5次潛水](https://5dive.ai)                                                                 | `omniroute configure 5dive`    | 5dive 身份驗證設定檔             |
+| [Cursor](https://docs.cursor.com/settings/models)                                           | `omniroute setup-cursor`       | 沒有什麼;列印Cursor設定步驟      |
+| [袋鼠程式碼](https://docs.roocode.com/)                                                     | `omniroute setup-roo`          | Roo導入JSON和autoImport指針      |
+| [壓碎](https://github.com/charmbracelet/crush)                                              | `omniroute setup-crush`        | ~/.config/crush/crush.json       |
+| [Zed](https://zed.dev/docs/ai/llm-providers#openai-api-compatible)                          | `omniroute setup-zed`          | Zed settings.json                |
+
+### 如果您的工具只需要基礎URL
+
+這些目錄條目在儀表板中具有每個工具的指南。將工具的 OpenAI 或 Anthropic 相容基礎URL設定為`http://localhost:20128/v1`並使用OmniRoute API鑰。其中三個（Factory Droid、 Cursor Agent CLI和Warp AI）僅部分支援自訂基礎URL 。
+
+<table>
+  <tr>
+    <td align="center" width="96"><a href="https://github.com/Hmbown/CodeWhale"><img src="./docs/assets/cli-icons/codewhale-tile.svg" width="40" height="40" alt="CodeWhale"/><br/><sub><b>CodeWhale</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/hunterbown/deepseek-tui"><img src="./public/providers/deepseek.svg" width="40" height="40" alt="DeepSeek TUI"/><br/><sub><b>DeepSeek TUI</b></sub></a></td>
+    <td align="center" width="96"><img src="./public/providers/factory.svg" width="40" height="40" alt="Factory Droid"/><br/><sub><b>工廠機器人</b></sub></td>
+    <td align="center" width="96"><a href="https://github.com/antinomyhq/forge"><img src="./docs/assets/cli-icons/forge-tile.svg" width="40" height="40" alt="ForgeCode"/><br/><sub><b>ForgeCode</b></sub></a></td>
+    <td align="center" width="96"><a href="https://x.ai/cli"><img src="./public/providers/grok.svg" width="40" height="40" alt="Grok Build"/><br/><sub><b>Grok構建</b></sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/nousresearch.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nousresearch.svg" width="40" height="40" alt="Hermes Agent"/></picture><br/><sub><b>愛馬仕代理</b></sub></td>
+    <td align="center" width="96"><a href="https://github.com/1jehuang/jcode"><img src="./docs/assets/cli-icons/jcode-tile.svg" width="40" height="40" alt="jcode"/><br/><sub><b>程式碼</b></sub></a></td>
+    <td align="center" width="96"><a href="https://docs.letta.com"><img src="./docs/assets/cli-icons/letta-tile.svg" width="40" height="40" alt="Letta CLI"/><br/><sub><b>萊塔CLI</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/can1357/oh-my-pi"><img src="./docs/assets/cli-icons/omp-tile.svg" width="40" height="40" alt="Oh My Pi"/><br/><sub><b>喔我的圓周率</b></sub></a></td>
+    <td align="center" width="96"><img src="./public/providers/openclaw.svg" width="40" height="40" alt="OpenClaw"/><br/><sub><b>OpenClaw</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><a href="https://github.com/badlogic/pi"><img src="./docs/assets/cli-icons/pi-tile.svg" width="40" height="40" alt="Pi"/><br/><sub><b>圓周率</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/PrimeIntellect-ai/prime-agent"><img src="./docs/assets/cli-icons/prime-agent-tile.svg" width="40" height="40" alt="Prime Agent"/><br/><sub><b>首席經紀人</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/leonardcser/smelt"><img src="./docs/assets/cli-icons/smelt-tile.svg" width="40" height="40" alt="Smelt"/><br/><sub><b>冶煉</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/asheshgoplani/agent-deck"><img src="./docs/assets/cli-icons/agent-deck-tile.svg" width="40" height="40" alt="Agent Deck"/><br/><sub><b>特工套牌</b></sub></a></td>
+    <td align="center" width="96"><a href="https://code.visualstudio.com/docs/copilot/overview"><img src="./public/providers/copilot.svg" width="40" height="40" alt="GitHub Copilot"/><br/><sub><b>GitHub Copilot</b></sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><a href="https://docs.cursor.com/advanced/api"><img src="./public/providers/cursor.svg" width="40" height="40" alt="Cursor Agent CLI"/><br/><sub><b>Cursor代理CLI</b></sub></a></td>
+    <td align="center" width="96"><a href="https://docs.openinterpreter.com/"><img src="./docs/assets/cli-icons/interpreter-tile.svg" width="40" height="40" alt="Open Interpreter"/><br/><sub><b>打開解釋器</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/Gitlawb/openclaude"><img src="./docs/assets/cli-icons/openclaude-tile.svg" width="40" height="40" alt="OpenClaude"/><br/><sub><b>OpenClaude</b></sub></a></td>
+    <td align="center" width="96"><a href="https://docs.warp.dev/"><img src="./docs/assets/cli-icons/warp-tile.svg" width="40" height="40" alt="Warp AI"/><br/><sub><b>Warp AI</b></sub></a></td>
+    <td align="center" width="96"><img src="./public/providers/cli-generic.svg" width="40" height="40" alt="Custom CLI"/><br/><sub><b>客製化CLI</b></sub></td>
+  </tr>
+</table>
+
+```bash
+export OPENAI_BASE_URL=http://localhost:20128/v1
+export OPENAI_API_KEY=<your OmniRoute API key>
+```
+
+### 如果您的工具沒有基本URL設置，或僅檢測到
+
+這些工具不接受自訂基礎URL。 ZCode透過其本機應用程式伺服器進行連接， Antigravity和Kiro透過OmniRoute的MITM目標進行連接，Hermes 有一個僅指南條目（使用 Hermes 代理進行基本 URL 設定）。 Amp、 Devin CLI、 Qoder CLI和Windsurf在您的電腦上偵測到，但不在目錄中。
+
+<table>
+  <tr>
+    <td align="center" width="96"><a href="https://zcode.z.ai"><img src="./public/providers/zhipu.svg" width="40" height="40" alt="ZCode"/><br/><sub><b>ZCode</b></sub></a></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/nousresearch.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nousresearch.svg" width="40" height="40" alt="Hermes"/></picture><br/><sub><b>赫爾墨斯</b></sub></td>
+    <td align="center" width="96"><img src="./docs/assets/cli-icons/antigravity-tile.svg" width="40" height="40" alt="Antigravity"/><br/><sub><b>Antigravity</b></sub></td>
+    <td align="center" width="96"><img src="./public/providers/kiro.svg" width="40" height="40" alt="Kiro"/><br/><sub><b>Kiro</b></sub></td>
+    <td align="center" width="96"><img src="./docs/assets/cli-icons/amp-tile.svg" width="40" height="40" alt="Amp"/><br/><sub><b>擴大機</b></sub></td>
+    <td align="center" width="96"><img src="./docs/assets/cli-icons/devin-tile.svg" width="40" height="40" alt="Devin CLI"/><br/><sub><b>Devin CLI</b></sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/qoder-color.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qoder-color.svg" width="40" height="40" alt="Qoder CLI"/></picture><br/><sub><b>Qoder CLI</b></sub></td>
+    <td align="center" width="96"><img src="./public/providers/windsurf.svg" width="40" height="40" alt="Windsurf"/><br/><sub><b>Windsurf</b></sub></td>
+  </tr>
+</table>
+
+### 還報道了工作
+
+deyin.ai 和 Zoo Code 不在目錄或CLI清單中。將它們配置為通用 OpenAI 相容客戶端。
+
+<table>
+  <tr>
+    <td align="center" width="96"><a href="https://deyin.ai"><img src="./public/deyin.svg" width="40" height="40" alt="deyin.ai"/><br/><sub><b>德音網</b></sub></a></td>
+    <td align="center" width="96"><a href="https://github.com/Zoo-Code-Org/Zoo-Code"><img src="./docs/assets/cli-icons/zoo-code-tile.svg" width="40" height="40" alt="Zoo Code"/><br/><sub><b>動物園守則</b></sub></a></td>
+  </tr>
+</table>
+
+<sub>灰色文字圖塊標記其圖示未儲存在此儲存庫中的工具；它們是佔位符，而不是項目的標誌。每個工具設定→ [`docs/reference/CLI-TOOLS.md`](docs/reference/CLI-TOOLS.md) · OpenCode軟體包： [`@omniroute/opencode-plugin`](https://www.npmjs.com/package/@omniroute/opencode-plugin) （OpenCode v1，由`omniroute setup opencode`安裝）和[`@omniroute/opencode-plugin-v2`](https://www.npmjs.com/package/@omniroute/opencode-plugin-v2) （OpenCode v2）。舊的`@omniroute/opencode-provider`已被棄用。</sub>
+
+<a id="ai-providers"></a>
+
+## 395 個AI提供者，其中 54 個可免費訪問
+
+每個數字都有不同的意義。它們中沒有一個被添加到另一個。
+
+<img src="./docs/diagrams/provider-numbers.svg" width="100%" alt="What each number counts. 395 registered providers. 140+ flagged with a free offer. 54 with free access: 48 with an API key, 5 without a key, 1 through a tool account and 0 through a web chat. 252 catalog rows with free access, 219 distinct free models, 40 recurring or keyless providers, and 19 pools with a published quota. ~11.4B free tokens a month adding up every catalog row, ended offers included; ~117M a month counting each shared quota once."/>
+
+<sub>聊天目錄：來自 250 個提供者的靜態模型清單、3,186 個provider/model對、1,539 個不同的原始模型IDs。</sub>
+
+### 每個主要實驗室都透過一個端點—
 
 <div align="center">
-
-## 🌐 394 個 AI 提供者 — 153 個標記為免費
-
-</div>
-
-> **394 個已註冊的提供者**，涵蓋標準聊天、媒體、搜尋、本機、雲端代理程式與系統集合，其中包括 **153 個帶有 `hasFree: true` 探索中繼資料的提供者**。聊天模型登錄表涵蓋 **239 個提供者 / 3,059 組不同的提供者—模型配對 / 1,475 個原始模型 ID**；獨立的免費額度目錄則有 **465 筆按模型列出的資料**、**34 個週期性資源池**，以及 **40 個週期性／免金鑰的永久免費提供者**。這些分母本來就不同；定義與經資源池去重的計算方式，請參閱[提供者參考](docs/reference/PROVIDER_REFERENCE.md)與[免費方案](docs/reference/FREE_TIERS.md)。
-
-<div align="center">
-
-### 🏢 所有主要實驗室 — 透過單一端點
 
 <table>
   <tr>
@@ -720,14 +698,14 @@ Shell 歷程記錄中。→ [CLI 整合](docs/guides/CLI-INTEGRATIONS.md)
   </tr>
   <tr>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qwen-color.svg" width="40" alt="Qwen"/><br/><sub>Qwen</sub><br/><sub>                           </sub></td>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/meta-color.svg" width="40" alt="Meta Llama"/><br/><sub>Meta Llama</sub><br/><sub>                           </sub></td>
+    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/meta-color.svg" width="40" alt="Meta Llama"/><br/><sub>元Llama</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/groq.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/groq.svg" width="40" alt="Groq"/></picture><br/><sub>Groq</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/nvidia-color.svg" width="40" alt="NVIDIA"/><br/><sub>NVIDIA</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/minimax-color.svg" width="40" alt="MiniMax"/><br/><sub>MiniMax</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/cohere-color.svg" width="40" alt="Cohere"/><br/><sub>Cohere</sub><br/><sub>                           </sub></td>
   </tr>
   <tr>
-    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/perplexity-color.svg" width="40" alt="Perplexity"/><br/><sub>Perplexity</sub><br/><sub>                           </sub></td>
+    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/perplexity-color.svg" width="40" alt="Perplexity"/><br/><sub>困惑</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/huggingface-color.svg" width="40" alt="Hugging Face"/><br/><sub>HuggingFace</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/together-color.svg" width="40" alt="Together"/><br/><sub>Together</sub><br/><sub>                           </sub></td>
     <td align="center" width="80"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/fireworks-color.svg" width="40" alt="Fireworks"/><br/><sub>Fireworks</sub><br/><sub>                           </sub></td>
@@ -736,214 +714,268 @@ Shell 歷程記錄中。→ [CLI 整合](docs/guides/CLI-INTEGRATIONS.md)
   </tr>
 </table>
 
-<sub>……以及另外 350 多個 — 每個圖示都會從儀表板的提供者目錄即時解析。📖 [提供者參考](docs/reference/PROVIDER_REFERENCE.md)</sub>
+<sub>顯示了 395 家註冊提供者中的 18 家。在[Provider Reference](docs/reference/PROVIDER_REFERENCE.md)中查看所有內容。</sub>
 
-<br/>
+</div>
 
-### 🆓 永久免費 — $0，免信用卡</
+### 每天或每月免費
+
+這些提供者提供定期或無鑰匙免費存取。
 
 <table>
   <tr>
-    <td align="center" width="150"><img src="./public/providers/cli-generic.svg" width="42" alt="OpenCode Zen"/><br/><b>OpenCode Zen</b><br/><sub>DeepSeek V4、Nemotron 3<br/>無 token 上限</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cli-generic.svg" width="42" alt="Kilo Code"/><br/><b>Kilo Code</b><br/><sub>自動路由器、Tencent Hy3<br/>永久免費</sub></td>
-    <td align="center" width="150"><img src="./public/providers/requesty.svg" width="42" alt="Requesty"/><br/><b>Requesty</b><br/><sub>GPT-OSS 120B、Nemotron<br/>永久免費</sub></td>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/siliconcloud-color.svg" width="42" alt="SiliconFlow"/><br/><b>SiliconFlow</b><br/><sub>DeepSeek V3.2 / R1<br/>免費方案</sub></td>
-    <td align="center" width="150"><img src="./public/providers/zhipu.svg" width="42" alt="Z.AI GLM"/><br/><b>Z.AI GLM</b><br/><sub>GLM-4.7 / 4.5-Flash<br/>永久免費</sub></td>
-    <td align="center" width="150"><img src="./public/providers/baidu.svg" width="42" alt="Baidu ERNIE"/><br/><b>Baidu ERNIE</b><br/><sub>ERNIE 4.0<br/>永久免費</sub></td>
+    <td align="center" width="150"><img src="./docs/assets/provider-icons/kilo-gateway-tile.svg" width="42" alt="Kilo Gateway"/><br/><b>基洛網關</b><br/><sub>再次發生的<br/>基洛自動免費， Tencent Hy3<br/>12 免費模型，無公開代幣上限</sub></td>
+    <td align="center" width="150"><img src="./public/providers/requesty.svg" width="42" alt="Requesty"/><br/><b>有要求的</b><br/><sub>再次發生的<br/>GPT-OSS 120B、Nemotron 3 Nano 30B<br/>約200個requests/day</sub></td>
+    <td align="center" width="150"><img src="./public/providers/zhipu.svg" width="42" alt="Z.AI GLM"/><br/><b>AI GLM</b><br/><sub>再次發生的<br/>GLM-4.7-快閃記憶體、 GLM-4.5-快閃記憶體<br/>沒有公佈代幣上限</sub></td>
+    <td align="center" width="150"><img src="./public/providers/baidu.svg" width="42" alt="Baidu ERNIE"/><br/><b>Baidu ERNIE</b><br/><sub>再次發生的<br/>ERNIE 4.0 8K<br/>沒有公佈代幣上限</sub></td>
+    <td align="center" width="150"><img src="./docs/assets/provider-icons/pollinations-themed.svg" width="42" alt="Pollinations"/><br/><b>授粉</b><br/><sub>免鑰匙<br/>24款，免鑰匙<br/>盡力匿名訪問</sub></td>
+    <td align="center" width="150"><img src="./public/providers/cloudflare.svg" width="42" alt="Cloudflare Workers AI"/><br/><b>Cloudflare工人AI</b><br/><sub>日常的<br/>9 款<br/>10K Neurons/day</sub></td>
   </tr>
   <tr>
-    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qoder-color.svg" width="42" alt="Qoder AI"/><br/><b>Qoder AI</b><br/><sub>Qwen3-Max、Kimi-K2<br/>無限免費</sub></td>
-    <td align="center" width="150"><img src="./public/providers/pollinations.svg" width="42" alt="Pollinations"/><br/><b>Pollinations</b><br/><sub>GPT、Llama、Claude<br/>不需要金鑰</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cloudflare.svg" width="42" alt="Cloudflare AI"/><br/><b>Cloudflare AI</b><br/><sub>50+ 個模型<br/>每日 10K 個神經元</sub></td>
-    <td align="center" width="150"><img src="./public/providers/nvidia.svg" width="42" alt="NVIDIA NIM"/><br/><b>NVIDIA NIM</b><br/><sub>GLM、MiniMax<br/>免費約 40 RPM</sub></td>
-    <td align="center" width="150"><img src="./public/providers/cerebras.svg" width="42" alt="Cerebras"/><br/><b>Cerebras</b><br/><sub>GLM 4.7、GPT-OSS<br/>一次性 $5 額度；需要信用卡</sub></td>
-    <td align="center" width="150"><img src="./public/providers/openrouter.svg" width="42" alt="OpenRouter"/><br/><b>OpenRouter</b><br/><sub>:free 模型<br/>+$10 → 更高 RPM</sub></td>
+    <td align="center" width="150"><img src="./public/providers/nvidia.svg" width="42" alt="NVIDIA NIM"/><br/><b>NVIDIA NIM</b><br/><sub>再次發生的<br/>Gemma 4 31B、Nemotron 3.5 Super<br/>約40個RPM</sub></td>
+    <td align="center" width="150"><img src="./public/providers/openrouter.svg" width="42" alt="OpenRouter"/><br/><b>OpenRouter</b><br/><sub>日常的<br/><code>:free</code>模型<br/>一次性充值 10 美元即可將上限提高至 1,000 requests/day</sub></td>
+    <td align="center" width="150"><img src="./public/providers/gemini.svg" width="42" alt="Gemini"/><br/><b>Gemini</b><br/><sub>再次發生的<br/>Gemini 2.5 Flash、 Gemini 3 Flash 預覽<br/>速率有限，沒有公佈的代幣上限</sub></td>
+    <td align="center" width="150"><img src="./public/providers/groq.svg" width="42" alt="Groq"/><br/><b>Groq</b><br/><sub>日常的<br/>GPT-OSS 120B、GPT-OSS 20B<br/>每個模型的每日上限</sub></td>
+    <td align="center" width="150"><img src="./public/providers/cohere.svg" width="42" alt="Cohere"/><br/><b>Cohere</b><br/><sub>每月<br/>指揮A家族<br/>約800K tokens/month</sub></td>
+    <td align="center" width="150"><img src="./public/providers/morph.svg" width="42" alt="Morph"/><br/><b>變形</b><br/><sub>每月<br/>morph-v3-large, morph-v3-fast<br/>200 requests/month</sub></td>
   </tr>
 </table>
 
-📖 完整的機器可讀目錄 → [`docs/reference/PROVIDER_REFERENCE.md`](docs/reference/PROVIDER_REFERENCE.md)
+### 試用和註冊積分
 
-<br/>
-</div>
-
-<div align="center">
-
-## 🖥️ OmniRoute 執行環境 — 隨處皆可
-
-</div>
-
-> 同一個應用程式，在你的電腦上，遵循你的規則。從全域 npm 安裝，到透過 Termux 在**你的手機**上執行。
+這些試用和註冊積分是一次性優惠，會過期或過期。
 
 <table>
-  <tr><th align="left">平台</th><th align="left">安裝</th><th align="left">特色</th></tr>
-  <tr><td align="left" nowrap>📦 <b>npm（全域）</b></td><td align="left" nowrap><code>npm install -g omniroute</code></td><td align="left">一個指令，適用任何作業系統</td></tr>
-  <tr><td align="left" nowrap>⚡ <b>Bun（全域）</b></td><td align="left" nowrap><code>bun add -g omniroute</code></td><td align="left">相同的 registry tarball，更快速的安裝</td></tr>
-  <tr><td align="left" nowrap>🐳 <b>Docker</b></td><td align="left" nowrap><code>docker run … cheaperinference/omniroute</code></td><td align="left">多架構 <b>AMD64 + ARM64</b></td></tr>
-  <tr><td align="left" nowrap>🖥️ <b>桌面版（Electron）</b></td><td align="left" nowrap><code>npm run electron:build</code></td><td align="left">原生視窗 + 系統匣 — <b>Windows / macOS / Linux</b></td></tr>
-  <tr><td align="left" nowrap>🎩 <b>選單列（OmniRouteTray）</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/omniroute-tray</code></td><td align="left">監控並自動更新伺服器 — <b>macOS</b></td></tr>
-  <tr><td align="left" nowrap>💪 <b>ARM</b></td><td align="left" nowrap>原生 <code>arm64</code></td><td align="left">Raspberry Pi、ARM 伺服器、Apple Silicon</td></tr>
-  <tr><td align="left" nowrap>📱 <b>Android（Termux）</b></td><td align="left" nowrap><code>pkg install nodejs && npx -y omniroute</code></td><td align="left">在<b>你的手機</b>上執行，全天候 24/7，無需 root</td></tr>
-  <tr><td align="left" nowrap>📲 <b>PWA</b></td><td align="left" nowrap>"加入主畫面"</td><td align="left">全螢幕、離線，可從瀏覽器安裝</td></tr>
-  <tr><td align="left" nowrap>🧩 <b>OpenCode 外掛程式</b></td><td align="left" nowrap><code>@omniroute/opencode-provider</code></td><td align="left">原生 OpenCode 整合</td></tr>
-  <tr><td align="left" nowrap>🤖 <b>VS Code Copilot Chat</b></td><td align="left" nowrap>安裝 <b>OmniCopilot</b> 擴充功能</td><td align="left">所有 OmniRoute 模型都會出現在原生 Copilot Chat 選擇器中 — 穩定版與 Insiders</td></tr>
-  <tr><td align="left" nowrap>🛠️ <b>從原始碼開始</b></td><td align="left" nowrap><code>npm install && npm run dev</code></td><td align="left">修改程式碼、貢獻心力</td></tr>
+  <tr>
+    <td align="center" width="150"><img src="./public/providers/cerebras.svg" width="42" alt="Cerebras"/><br/><b>Cerebras</b><br/><sub>GLM 4.7，GPT-OSS 120B<br/>一次性 5 美元積分，有效期 30 天。需要刷卡。</sub></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme:dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@1.91.0/dark/qoder-color.png"/><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/qoder-color.svg" width="42" alt="Qoder"/></picture><br/><b>Qoder</b><br/><sub>Qwen3.8-Max-預覽版， Kimi-K3<br/>9 個型號的註冊積分</sub></td>
+    <td align="center" width="150"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.91.0/icons/siliconcloud-color.svg" width="42" alt="SiliconFlow"/><br/><b>SiliconFlow</b><br/><sub>SiliconFlow列出的$0型號<br/>1 美元積分，身份驗證後可加 0 美元模型</sub></td>
+    <td align="center" width="150"><img src="./public/providers/deepseek.svg" width="42" alt="DeepSeek"/><br/><b>DeepSeek</b><br/><sub>DeepSeek V4 Pro、V4 快閃記憶體<br/>註冊時可獲得 500 萬代幣，無卡</sub></td>
+    <td align="center" width="150"><img src="./public/providers/fireworks.svg" width="42" alt="Fireworks"/><br/><b>Fireworks</b><br/><sub>DeepSeek V4、 GLM 5.1<br/>1 美元入門積分</sub></td>
+    <td align="center" width="150"><img src="./public/providers/hyperbolic.svg" width="42" alt="Hyperbolic"/><br/><b>雙曲線</b><br/><sub>QwQ 32B、 DeepSeek R1<br/>$1–5 試用積分</sub></td>
+  </tr>
 </table>
 
-<sub>📖 [Docker 指南](docs/guides/DOCKER_GUIDE.md) · [桌面版](electron/README.md) · [選單列系統匣](https://github.com/zoispag/omniroute-tray) · [Termux](docs/guides/TERMUX_GUIDE.md) · [PWA](docs/guides/PWA_GUIDE.md) · [OpenCode](docs/frameworks/OPENCODE.md)</sub>
+提供者限制和資格變更；在依賴配額之前檢查提供者。完整目錄→[提供者參考](docs/reference/PROVIDER_REFERENCE.md)· 限制、池和預算數學→[免費套餐](docs/reference/FREE_TIERS.md)· 即時使用→ <code>/dashboard/free-tiers</code>
 
-<br/>
+## OmniRoute運行的地方
 
-<div align="center">
+> 一台伺服器，許多家庭：全域 npm 安裝、容器、桌面應用程式、 macOS選單列或 Android 手機。然後客戶端從瀏覽器、 VS Code 或OpenCode連接到它。
 
-### 🧩 最新功能：在 VS Code 原生 Copilot Chat 中使用 OmniRoute
+<p align="center">
+  <a href="https://www.npmjs.com/package/omniroute"><img src="https://img.shields.io/npm/dm/omniroute?logo=npm&label=npm%20downloads&color=e5ac82&labelColor=20211c" alt="npm downloads per month"/></a>
+  <a href="https://hub.docker.com/r/cheaperinference/omniroute"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcheaper-inference%2FOmniRoute%2FHEAD%2Fdocs%2Fbadges%2Fdocker-pulls.json&color=e5ac82&labelColor=20211c" alt="Docker pulls of diegosouzapw/omniroute and cheaperinference/omniroute combined"/></a>
+  <a href="https://github.com/cheaper-inference/OmniRoute/releases"><img src="https://img.shields.io/github/downloads/cheaper-inference/OmniRoute/total?logo=github&label=release%20asset%20downloads&color=e5ac82&labelColor=20211c" alt="GitHub release asset downloads"/></a>
+  <a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot"><img src="https://img.shields.io/open-vsx/v/diegosouzapw/omnicopilot?label=OmniCopilot%20on%20Open%20VSX&color=e5ac82&labelColor=20211c" alt="OmniCopilot version on Open VSX"/></a>
+  <a href="https://github.com/zoispag/omniroute-tray/releases"><img src="https://img.shields.io/github/downloads/zoispag/omniroute-tray/total?logo=apple&label=OmniRouteTray%20downloads&color=e5ac82&labelColor=20211c" alt="OmniRouteTray DMG downloads"/></a>
+</p>
 
-</div>
-
-> 不需要新的側邊欄，也不需要新的聊天介面 — OmniRoute 提供的每個模型，都會直接出現在你
-> **已經在使用的 Copilot Chat 模型選擇器**中。自 VS Code 1.122 起，提供者模型無需
-> GitHub 登入或 Copilot 訂閱即可運作 — 免費提供代理程式模式、工具呼叫與視覺功能。
-
-安裝 **[OmniCopilot](https://github.com/diegosouzapw/OmniCopilot)** 擴充功能，將其指向你的
-OmniRoute 伺服器（預設為 `localhost:20128`），然後開啟 Copilot Chat → 模型選擇器
-→ **管理模型…** → **OmniRoute**。
+### 運行伺服器
 
 <table>
-  <tr><th align="left">商店</th><th align="left">連結</th><th align="left">支援環境</th></tr>
-  <tr><td align="left" nowrap>🧩 <b>VS Code Marketplace</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">安裝 →</a></td><td align="left">VS Code — 穩定版與 Insiders</td></tr>
-  <tr><td align="left" nowrap>🔓 <b>Open VSX Registry</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">安裝 →</a></td><td align="left">Cursor、Windsurf、VSCodium、Theia、code-server、Gitpod、Antigravity、Kiro…</td></tr>
+  <tr><th align="left">平台</th><th align="left">安裝</th><th align="left">筆記</th></tr>
+  <tr><td align="left" nowrap><b>npm（Node.js）</b></td><td align="left" nowrap><code>npm install -g --ignore-scripts --include=optional omniroute</code> → <code>omniroute</code></td><td align="left">Windows、 macOS和Linux。 Node.js <code>&gt;=22.22.2 &lt;23</code>或<code>&gt;=24 &lt;27</code></td></tr>
+  <tr><td align="left" nowrap><b>Docker</b></td><td align="left"><code>docker run -d -p 20128:20128 -v omniroute-data:/app/data cheaperinference/omniroute:latest</code></td><td align="left"><code>linux/amd64</code>和<code>linux/arm64</code>。早期圖像和<code>next</code>頻道保留在<code>diegosouzapw/omniroute</code>上</td></tr>
+  <tr><td align="left" nowrap><b>波德曼</b></td><td align="left" nowrap><code>podman compose</code>或四聯體</td><td align="left">現成單位 <a href="contrib/podman/README.md"><code>contrib/podman</code></a></td></tr>
+  <tr><td align="left" nowrap><b>無頭伺服器/ VPS</b></td><td align="left" nowrap><code>omniroute serve --headless</code></td><td align="left">僅限API ，儀表板關閉。硬化的 Compose 捆綁包 <a href="contrib/vps/README.md"><code>contrib/vps</code></a></td></tr>
+  <tr><td align="left" nowrap><b>桌面應用程式（Electron）</b></td><td align="left" nowrap><a href="https://github.com/cheaper-inference/OmniRoute/releases/latest">從發行版下載</a></td><td align="left">Windows <code>.exe</code>、 macOS <code>.dmg</code> （Intel 和 Apple Silicon）、 Linux <code>.AppImage</code>和<code>.deb</code> （x64 和 arm64）</td></tr>
+  <tr><td align="left" nowrap><b>來自CLI系統托盤</b></td><td align="left" nowrap><code>omniroute serve --tray</code></td><td align="left">macOS、 Windows和圖形Linux。托盤選單可開啟儀表板和日誌、切換自動啟動、停止伺服器</td></tr>
+  <tr><td align="left" nowrap><b>macOS選單列 (OmniRouteTray)</b></td><td align="left" nowrap><code>brew install --cask zoispag/tap/omniroute-tray</code></td><td align="left">社區應用程式。監督並自動更新伺服器。蘋果矽， macOS 13 +。 <a href="#omniroutetray">詳情如下</a></td></tr>
+  <tr><td align="left" nowrap><b>安卓（Termux）</b></td><td align="left" nowrap><code>pkg install nodejs python build-essential git</code><br/><code>npx -y omniroute@latest</code></td><td align="left">無根。需要 Node 22.x 或 24.x +以及本機模組的建置工具。禁用電池優化以保持其運行</td></tr>
+  <tr><td align="left" nowrap><b>從源頭</b></td><td align="left" nowrap><code>npm ci &amp;&amp; npm run setup:dev &amp;&amp; npm run dev</code></td><td align="left">破解它並做出貢獻</td></tr>
 </table>
 
-在編輯器內：開啟 **Extensions** 檢視，搜尋 **"OmniRoute"**，按一下 **Install**
-— 兩個商店的操作方式完全相同。原始碼、問題回報與發布流程文件都位於
-[diegosouzapw/OmniCopilot](https://github.com/diegosouzapw/OmniCopilot)。
+> [!NOTE]
+> **Node.js是受支援的運行時。**盡力相容路徑允許`bun install -g omniroute`在`bun:sqlite`上啟動，而無需相同的支援保證。
 
-<sub>📖 [VS Code Copilot Chat 指南](docs/guides/VSCODE-COPILOT.md) — 設定、選擇器顯示內容、分頁中的儀表板、疑難排解</sub>
+### 連接到正在運行的伺服器
+
+<table>
+  <tr><th align="left">客戶</th><th align="left">如何</th><th align="left">筆記</th></tr>
+  <tr><td align="left" nowrap><b>瀏覽器/ PWA</b></td><td align="left" nowrap>打開儀表板→ “新增至主畫面”/“安裝應用程式”</td><td align="left">Android、 iOS和桌面Chrome/Edge.全螢幕運作並快取靜態資源；伺服器必須保持可存取以進行路由</td></tr>
+  <tr><td align="left" nowrap><b>VS代碼Copilot聊天</b></td><td align="left" nowrap>安裝 <b>OmniCopilot</b> 擴大</td><td align="left">原生Copilot聊天選擇器中的OmniRoute模型。 <a href="#omnicopilot">詳情如下</a></td></tr>
+  <tr><td align="left" nowrap><b>OpenCode</b></td><td align="left" nowrap><code>omniroute config opencode</code>或<code>@omniroute/opencode-provider</code></td><td align="left">為您的網關寫入OpenCode提供者配置</td></tr>
+</table>
+
+### 分佈快照
+
+採集於2026年12月2日。
+
+| 措施                      |       數數 | 範圍                                                                                               |
+| ------------------------- | ---------: | -------------------------------------------------------------------------------------------------- |
+| npm 下載量，過去 30 天    |   313,000+ | `omniroute`, 收集日期前 30 天                                                                      |
+| Docker拉動，兩個影像      | 2,233,000+ | `diegosouzapw/omniroute`和`cheaperinference/omniroute`，自 2026 年 2 月起                          |
+| 所有GitHub發布資產下載    |   654,000+ | 安裝程式以及更新清單、來源檔案、 SBOMs和可選包                                                     |
+| 自首次發布以來 npm 下載量 | 1,450,000+ | `omniroute`, 2026 年 2 月 14 日 – 11 月 15 日                                                      |
+| Docker拉，歷史形象        |  2,167,893 | `diegosouzapw/omniroute`, 2026 年 2 月 – 11 月 29 日                                               |
+| Docker拉動，組織形象      |      7,906 | `cheaperinference/omniroute`，官方圖片，2026 年 11 月 16 日至 29 日                                |
+| 桌面安裝程式下載          |   201,000+ | 截至 2026 年 11 月 16 日，已發布以`.exe`、 `.dmg`、 `.AppImage`或`.deb`結尾的資產，共有 283 個版本 |
+| OmniCopilot, VS代碼市場   |    54,400+ | 截至 2026 年 12 月 2 日的市場`install`統計數據                                                     |
+| OmniCopilot,打開VSX       |    23,800+ | 開放VSX `downloadCount`，截至 2026 年 12 月 2 日                                                   |
+| OmniRouteTray DMG下載     |     1,600+ | 截至 2026 年 11 月 16 日的所有`zoispag/omniroute-tray`版本                                         |
+
+<sub>收集器每天更新前三行，其餘每一行都是在其「範圍」儲存格中註明日期的手動調查。下載、安裝和拉取不是唯一的用戶，每行都有自己的範圍，因此行不會添加在一起。來源：npm 下載API、 Docker Hub API、 GitHub發布API、Visual Studio Marketplace 畫廊API、開啟VSX API。上面的徽章即時更新。</sub>
+
+<sub>指南： [Docker](docs/guides/DOCKER_GUIDE.md) ·[無頭模式](docs/guides/HEADLESS.md)·[桌面](docs/guides/ELECTRON_GUIDE.md)· [Termux](docs/guides/TERMUX_GUIDE.md) · [PWA](docs/guides/PWA_GUIDE.md) · [OpenCode](docs/frameworks/OPENCODE.md) ·[選單列托盤](https://github.com/zoispag/omniroute-tray)</sub>
 
 <br/>
 
-<div align="center">
+<a id="omnicopilot"></a>
 
-### 🎩 最新功能：OmniRouteTray — 常駐選單列的閘道
+### OmniCopilot: VS程式碼中的OmniRoute原生Copilot聊天
 
-</div>
+> 沒有新的側邊欄，也沒有新的聊天UI。您的OmniRoute服務的每個聊天模型都會出現在**您已使用的Copilot聊天模型選擇器**，和Copilot的代理模式、工具呼叫、 MCP伺服器和自訂指令繼續在您選擇的模型上工作。
 
-> `omniroute serve` 最適合長時間持續執行。**[OmniRouteTray](https://github.com/zoispag/omniroute-tray)**
-> 將其變成適用於 macOS 的設定後即忘選單列應用程式：它會啟動伺服器、在重新啟動後維持
-> 執行狀態、就地更新，並讓你只需按一下即可查看即時 token 預算 — **不必開啟終端機視窗，
-> 也不必使用 `npm install -g omniroute` 維護。**
-
-OmniRouteTray 使用 [Tauri v2](https://v2.tauri.app/) 建置（核心採用 Rust，大小幾乎可忽略），
-內建自有的簽署 Node 24 執行環境，並管理由應用程式專用的 OmniRoute 安裝，因此不會與你的
-全域 `node`/`bun` 發生衝突。它會**共用你現有的 `~/.omniroute/` 設定與資料庫** — 因此
-這仍是你已經在執行的同一個 OmniRoute，只是戴上了一頂帽子。🎩
+安裝**OmniCopilot** ，啟動你的OmniRoute伺服器（副檔名預設為`http://localhost:20128`），然後開啟Copilot聊天→模型選擇器→**管理模型...** →**OmniRoute**並勾選您想要的型號。您也可以在編輯器中打開**擴充**查看、搜尋**“OmniRoute”**然後單擊**安裝**。
 
 <table>
-  <tr><th align="left">功能</th><th align="left">說明</th></tr>
-  <tr><td align="left" nowrap>🟢 <b>監督伺服器</b></td><td align="left">啟動 <code>omniroute serve</code>；若已有執行中的執行個體，則採用該執行個體而不重複啟動</td></tr>
-  <tr><td align="left" nowrap>📊 <b>即時使用量一目瞭然</b></td><td align="left">提供者配額列、Claude 工作階段／每週限制與重設倒數計時，以及 30 天費用明細</td></tr>
-  <tr><td align="left" nowrap>🔄 <b>就地自動更新</b></td><td align="left">分階段安裝、原子交換，失敗時自動復原——始終使用最新版本</td></tr>
-  <tr><td align="left" nowrap>🚀 <b>登入時啟動</b></td><td align="left">可選擇在登入時啟動；僅顯示於系統匣，不顯示 Dock 圖示</td></tr>
-  <tr><td align="left" nowrap>🩺 <b>診斷與記錄</b></td><td align="left">一鍵執行診斷並存取伺服器記錄</td></tr>
+  <tr><th align="left">店鋪</th><th align="left">安裝</th><th align="left">編輯</th><th align="right">快照，2026 年 12 月 2 日</th></tr>
+  <tr><td align="left" nowrap><b>VS代碼市場</b></td><td align="left"><a href="https://marketplace.visualstudio.com/items?itemName=diegosouzapw.omnicopilot">迭戈蘇扎普w.omnicopilot</a></td><td align="left">VS程式碼穩定和 Insiders</td><td align="right">54,400 個+安裝</td></tr>
+  <tr><td align="left" nowrap><b>開啟VSX註冊表</b></td><td align="left"><a href="https://open-vsx.org/extension/diegosouzapw/omnicopilot">diegosouzapw/omnicopilot</a></td><td align="left">Cursor、 Windsurf、 VSCodium、Theia、代碼伺服器、Gitpod、 Antigravity、 Kiro</td><td align="right">23,800 次+下載</td></tr>
+</table>
+
+<sub>兩家商店的當前版本： <b>1.5.3</b> （發佈於 2026 年 11 月 29 日）。 Marketplace 安裝量和 Open VSX下載量是不同的指標，不會相加。分叉必須實作VS Code 的聊天提供者API才能顯示模型。</sub>
+
+<table>
+  <tr><th align="left">能力</th><th align="left">你得到什麼</th></tr>
+  <tr><td align="left" nowrap><b>代理模式和工具呼叫</b></td><td align="left">在VS Code 的本地語言模型提供者API上運行，因此Copilot的代理模式、工具、 MCP伺服器和指令保持不變。超過 64 個字元的MCP工具名稱在線路上被縮短並恢復</td></tr>
+  <tr><td align="left" nowrap><b>想像</b></td><td align="left">OmniRoute目錄中標記為具有視覺功能的模型接受聊天中的圖像附件</td></tr>
+  <tr><td align="left" nowrap><b>流式推理</b></td><td align="left">思考模型將其推理顯示在答案之上。在VS代碼 1.120 +上，a <b>思考努力</b> 菜單發送<code>reasoning_effort</code></td></tr>
+  <tr><td align="left" nowrap><b>選擇器中的價格和組合</b></td><td align="left">每個型號都會顯示其價格和上下文視窗。 OmniRoute組合顯示為模型，及其策略和步驟</td></tr>
+  <tr><td align="left" nowrap><b>連接與使用</b></td><td align="left">狀態列點、每日限制百分比和活動列面板，其中包含您的金鑰支出和提供者配額（需要 v3.8.50 或更高版本的OmniRoute伺服器）</td></tr>
+  <tr><td align="left" nowrap><b>鑰匙妥善保管</b></td><td align="left">VS代碼SecretStorage （OS鑰匙串）中的API鑰，綁定到保存它的伺服器。每個工作區的可選密鑰</td></tr>
+  <tr><td align="left" nowrap><b>編碼CLIs</b></td><td align="left"><code>OmniRoute: Configure Coding CLI</code>為Codex CLI、 Claude Code、 Cline、Continue、 Cursor、Aider、 OpenCode等編寫OmniRoute設定檔</td></tr>
+  <tr><td align="left" nowrap><b>選項卡中的儀表板</b></td><td align="left">當使用<code>DASHBOARD_ALLOW_EMBED=vscode</code>建立伺服器時，在編輯器標籤中開啟OmniRoute儀表板；否則它會回退到瀏覽器</td></tr>
+  <tr><td align="left" nowrap><b>42種語言</b></td><td align="left">副檔名UI遵循您的VS程式碼顯示語言</td></tr>
+</table>
+
+> [!NOTE]
+> **要求。** OmniCopilot需求**VS代碼 1.104 +** 。從**VS代碼1.122** ，提供者模型無需GitHub登入或Copilot方案即可運作；舊版本也需要登入Copilot方案。內聯補全和基於嵌入的功能位於提供者API之外，但仍需要GitHub Copilot。在Copilot Business/Enterprise上，管理員可以停用第三方模型提供者。上游使用遵循每個提供者自己的定價和配額。
+
+<sub>來源、問題和發布： [cheaper-inference/OmniCopilot](https://github.com/cheaper-inference/OmniCopilot) (MIT)。設定、選擇器計數、儀表板標籤和故障排除： [VS代碼Copilot聊天指南](docs/guides/VSCODE-COPILOT.md)。</sub>
+
+<br/>
+
+<a id="omniroutetray"></a>
+
+### OmniRouteTray: macOS選單列中的OmniRoute
+
+> **[OmniRouteTray](https://github.com/zoispag/omniroute-tray)**讓`omniroute serve`從功能表列運行：它啟動伺服器，在重新啟動後保持活動狀態並就地更新，沒有終端保持開啟狀態。它使用[Tauri v2](https://v2.tauri.app/)構建，提供自己簽署的 Node 24 運行時和應用程式擁有的OmniRoute安裝，並共享您現有的`~/.omniroute/`配置和資料庫。
+
+<table>
+  <tr><th align="left">特徵</th><th align="left">它的作用</th></tr>
+  <tr><td align="left" nowrap><b>伺服器監管</b></td><td align="left">產生<code>omniroute serve</code>或採用已運行的實例；一鍵重啟</td></tr>
+  <tr><td align="left" nowrap><b>網關健康狀況</b></td><td align="left">一條狀態列中的活動提供者、p95 延遲、提示快取率和開路斷路器</td></tr>
+  <tr><td align="left" nowrap><b>配額</b></td><td align="left">提供者配額欄和Claude session/weekly限制以及重設倒數計時，顯示為剩餘百分比或已使用百分比；隱藏您不需要的帳戶</td></tr>
+  <tr><td align="left" nowrap><b>成本與趨勢</b></td><td align="left">今天、昨天、1D、7D 或 30D 的支出，以美元或代幣形式，加上 30 天的使用迷你圖</td></tr>
+  <tr><td align="left" nowrap><b>自動更新</b></td><td align="left">就地安裝新的OmniRoute版本：分階段安裝、原子交換、失敗時回滾。也標記較新的托盤版本</td></tr>
+  <tr><td align="left" nowrap><b>醫生、日誌、儀表板</b></td><td align="left">透過連接埠連結進行一鍵診斷、伺服器日誌和儀表板</td></tr>
+  <tr><td align="left" nowrap><b>僅托盤，從登入時開始</b></td><td align="left">沒有停靠圖示；跟隨活動空間，包括全螢幕應用程式；登入時可選啟動</td></tr>
 </table>
 
 ```sh
 brew install --cask zoispag/tap/omniroute-tray
 ```
 
-<sub>偏好下載嗎？請從
-<a href="https://github.com/zoispag/omniroute-tray/releases">發行版本</a>取得最新的 <code>.dmg</code>。原始碼、問題回報與建置
-文件位於 <a href="https://github.com/zoispag/omniroute-tray">zoispag/omniroute-tray</a>。
-<br/>💛 這是由社群打造的專案，<a href="https://github.com/zoispag">@zoispag</a> — 並非 OmniRoute 的官方版本。</sub>
+<sub>Apple Silicon、 macOS 13 Ventura 或更新版本。最新發布 <b>v0.1.22</b>; <b>1,600 次+ DMG下載</b> 截至 2026 年 11 月 16 日的各個版本。想要下載嗎？從以下位置取得<code>.dmg</code> <a href="https://github.com/zoispag/omniroute-tray/releases">發布</a>;該構建是臨時簽名的，因此運行<code>xattr -dr com.apple.quarantine /Applications/OmniRouteTray.app</code>一次（Homebrew 會為您執行此操作）。<br/>一個社區項目 <a href="https://github.com/zoispag">@zoispag</a> (MIT)，不是官方OmniRoute版本。</sub>
 
 <br/>
 
-<div align="center">
+## 私人和本地優先
 
-## 🔒 隱私優先與本機優先
+<img src="./docs/diagrams/privacy-local.svg" width="100%" alt="Private and local-first — OmniRoute's gateway and control plane run on your machine. Prompts are sent to the upstream provider selected for each request; OmniRoute adds no hosted prompt-processing hop and telemetry is disabled by default. Credentials are encrypted at rest with AES-256-GCM; controls include API-key scoping, IP filtering, rate limits, prompt-injection guards, upstream-header scrubbing, opt-in PII redaction, sanitized errors and a local SQLite audit trail. OmniRoute is MIT-licensed and self-hostable."/>
 
-</div>
-
-<img src="./docs/diagrams/privacy-local.svg" width="100%" alt="隱私優先與本機優先 — OmniRoute 的閘道與控制平面皆在您的電腦上執行。提示會傳送至每個請求所選的上游提供者；OmniRoute 不會額外加入任何託管式提示處理中繼站，且預設停用遙測。憑證以 AES-256-GCM 加密後靜態儲存；控制措施包括 API 金鑰範圍限制、IP 篩選、速率限制、提示注入防護、上游標頭清理、選擇性 PII 遮蔽、經清理的錯誤訊息，以及本機 SQLite 稽核軌跡。OmniRoute 採用 MIT 授權，並支援自行託管。"/>
-
-<sub>📖 [授權](docs/architecture/AUTHZ_GUIDE.md) · [防護機制](docs/security/GUARDRAILS.md) · [合規性](docs/security/COMPLIANCE.md)</sub>
+<sub>📖[授權](docs/architecture/AUTHZ_GUIDE.md)·[護欄](docs/security/GUARDRAILS.md)·[合規](docs/security/COMPLIANCE.md)</sub>
 
 <br/>
 
-<div align="center">
+<a id="-full-cli--a2a--mcp"></a>
+<a id="cli-protocols"></a>
 
-## 🔌 完整 CLI + A2A 與 MCP
+## 完整的CLI, MCP和A2A
 
-</div>
+> OmniRoute提供了一個命令列客戶端**91個頂級命令和命令組**（754 個命令計算子命令）**MCP伺服器具有 110 個工具和 33 個範圍**，和一個**A2A代理有6個技能**。腳本、終端機和AI代理程式都可以操作同一個網關。
 
-> 除了伺服器之外，OmniRoute 還是一個**完整的命令列駕駛艙**，提供 **80+ 個命令**，以及開放的代理程式協定，讓 AI 代理程式可以**自行操作**。
-
-### ⌨️ 真正的 CLI（不只是 `start`）
-
-```bash
-omniroute               # 提供閘道與儀表板服務（連接埠 20128）
-omniroute chat          # 互動式 TUI 聊天用戶端（斜線命令：/model /combo /skill /memory）
-omniroute setup         # 引導式首次執行精靈
-omniroute doctor        # 診斷提供者、連接埠與原生相依項目
-```
-
-### 🛰️ 遠端模式 — 在此處執行 CLI，OmniRoute 則位於 VPS
-
-OmniRoute 在伺服器上？使用**相同的 CLI**，從筆電操作它。使用具有限定範圍的存取權杖登入一次；之後每個命令都會針對遠端執行。
+### 真正的CLI，而不僅僅是`start`
 
 ```bash
-omniroute connect 192.168.0.15            # 密碼 → 限定範圍的權杖，儲存為內容
-omniroute models                         # ← 針對遠端伺服器執行
-omniroute configure codex                 # ← 選取遠端模型，寫入本機 Codex 設定檔
-omniroute tokens create --name ci --scope read   # 為其他機器建立範圍更窄的權杖
-omniroute contexts use default            # ← 切換回本機伺服器
+omniroute                 # start the gateway and dashboard (port 20128)
+omniroute setup           # guided first-run wizard
+omniroute repl            # interactive chat in the terminal (/model /combo /skill /memory)
+omniroute chat "hello"    # one-shot prompt; also reads --file or --stdin
+omniroute doctor          # check config, database, ports, Node runtime and native deps
 ```
 
-權杖的範圍分為 `read` / `write` / `admin`；產生程序的路由僅限回送介面。
-<sub>📖 [遠端模式](docs/guides/REMOTE-MODE.md)</sub>
+全域`--output table|json|jsonl|csv`標誌使腳本和CI可以使用相同的命令。
+
+### 遠端模式： CLI在您的筆記型電腦上， OmniRoute在伺服器上
+
+登入遠端伺服器一次。 CLI將其保存為**情境**，稍後的命令會針對該伺服器運行，直到您切換回來。
+
+```bash
+omniroute connect omniroute.example.com          # asks for the password, saves a scoped token as a context
+omniroute models                                 # runs against the remote server
+omniroute configure codex                        # picks a remote model, writes a local Codex profile
+omniroute tokens create --name ci --scope read   # mint a narrower token for another machine
+omniroute contexts use default                   # switch back to the local server
+```
+
+| 代幣範圍 | <img width="2000" height="0" alt="">它允許什麼 |
+| -------- | ---------------------------------------------- |
+| `read`   | 列出並檢查：模型、狀態、日誌、使用情況         |
+| `write`  | `read` plus 設定與應用：客戶端設定、金鑰、配置 |
+| `admin`  | `write` plus 管理：代幣、提供者、服務、策略    |
+
+裸主機取得`http://`和連接埠 20128；當伺服器位於TLS後面時，傳遞完整的`https://` URL 。無論令牌是什麼，可以產生進程的路由都保持僅環回。
+<sub>[遠端模式指南](docs/guides/REMOTE-MODE.md)</sub>
 
 <div align="left">
 
-<img src="./docs/diagrams/cli-terminal.svg" width="50%" alt="展示 OmniRoute CLI 的動畫終端機示範 — omniroute providers list、omniroute combo list 與 omniroute health，在 89 個頂層命令介面之間循環：providers · oauth · keys · combo · nodes · models · cache · compression · cost · usage · quota · health · resilience · telemetry · logs · audit · mcp · a2a · cloud · memory · skills · eval · tunnel · backup · sync · webhooks · policy · pricing · translator · simulate …"/>
+<img src="./docs/diagrams/cli-terminal.svg" width="50%" alt="Animated terminal demo of the OmniRoute CLI running omniroute providers list, omniroute combo list and omniroute health with sample data, over a ticker of the 91 top-level commands and groups: providers, oauth, keys, combo, nodes, models, cache, compression, cost, usage, quota, health, resilience, telemetry, logs, audit, mcp, a2a, cloud, memory, skills, eval, doctor, repl, tunnel, backup, sync, webhooks, policy, pricing, translator, simulate and more."/>
 
 </div>
 
-### 🤝 連接代理程式 — 讓它直接控制 OmniRoute
+### 連線代理
 
-透過 **MCP**、**A2A**、**REST API**、**webhooks** 或**遠端 CLI**公開 OmniRoute — 任何有能力的代理程式（或你自己的程式碼）都能取得整個閘道的操作權：路由、提供者、組合、快取、壓縮、記憶 — 全部可自主操作。以下 HTTP 端點均由 `http://localhost:20128` 提供服務。
+代理或您自己的程式碼可以透過任何這些介面驅動路由、提供者、組合、快取、壓縮和記憶體。 HTTP路徑由網關提供服務，預設為`http://localhost:20128`。
 
-<table>
-  <tr><th align="left">介面</th><th align="left">端點 / 命令</th><th align="left">用途</th></tr>
-  <tr><td align="left" nowrap>🧰 <b>MCP（stdio）</b></td><td align="left" nowrap><code>omniroute --mcp</code></td><td align="left">連接至 Claude Desktop、Cursor 及任何 MCP 用戶端</td></tr>
-  <tr><td align="left" nowrap>🌊 <b>MCP（HTTP）</b></td><td align="left" nowrap><code>/api/mcp/stream</code></td><td align="left">遠端 MCP — <b>110 個工具</b>、33 個範圍（可選擇啟用強制執行）、完整稽核記錄</td></tr>
-  <tr><td align="left" nowrap>📡 <b>MCP（SSE）</b></td><td align="left" nowrap><code>/api/mcp/sse</code></td><td align="left">串流 MCP 傳輸</td></tr>
-  <tr><td align="left" nowrap>🤝 <b>A2A</b></td><td align="left" nowrap><code>/.well-known/agent.json</code></td><td align="left">代理程式對代理程式、<b>JSON-RPC 2.0</b> + SSE、6 項技能</td></tr>
-  <tr><td align="left" nowrap>🌐 <b>REST API</b></td><td align="left" nowrap><code>/v1/*</code></td><td align="left">相容於 OpenAI — 聊天、嵌入、影像、音訊、OCR</td></tr>
-  <tr><td align="left" nowrap>🔔 <b>Webhooks</b></td><td align="left" nowrap><code>/api/webhooks</code></td><td align="left">將請求／配額事件推送至 Slack、Discord、Telegram 或任何 URL</td></tr>
-  <tr><td align="left" nowrap>🛰️ <b>遠端 CLI</b></td><td align="left" nowrap><code>omniroute connect <host></code></td><td align="left">使用具有限定範圍的存取權杖操作遠端執行個體</td></tr>
-</table>
+| 介面                    | 端點或命令                 | 用它來                                                         |
+| ----------------------- | -------------------------- | -------------------------------------------------------------- |
+| MCP透過 stdio           | `omniroute --mcp`          | Claude Desktop、 Cursor和其他本機MCP客戶端                     |
+| MCP優於 Streamable HTTP | `/api/mcp/stream`          | 遠端MCP客戶端：110 個工具，33 個範圍，每次呼叫都會寫入審核日誌 |
+| MCP優於SSE              | `/api/mcp/sse`             | 仍然使用SSE傳輸的客戶端                                        |
+| A2A發現                 | `/.well-known/agent.json`  | 代理卡：告訴其他代理OmniRoute可以做什麼                        |
+| A2A執行                 | `POST /a2a`                | JSON-RPC 2.0 任務，透過SSE同步或串流，涵蓋 6 種技能            |
+| REST API                | `/v1/*`                    | 相容於 OpenAI 的聊天、回應、嵌入、圖像、音訊和OCR              |
+| 網路鉤子                | `/api/webhooks`            | 發送至Slack、 Discord、 Telegram或任何具有HMAC簽章的URL的事件  |
+| 遠程CLI                 | `omniroute connect <host>` | 使用範圍存取令牌驅動遠端實例                                   |
+
+A2A六種技能是`smart-routing`、 `quota-management`、 `provider-discovery`、 `cost-analysis`、 `health-report`和`list-capabilities`。
+
+**連接之前：**
+
+- **MCP over HTTP開始停用。**使用`omniroute mcp enable --transport streamable-http`或從儀表板的端點頁面將其開啟。一次有一個HTTP傳輸處於活動狀態： `streamable-http`服務`/api/mcp/stream`， `sse`服務`/api/mcp/sse`。
+- **A2A啟動時已停用。**在儀表板的端點頁面上啟用它。然後`POST /a2a`遵循與`/v1`相同的 API 金鑰規則。
+- **遠端MCP需要合適的密鑰。** `/api/mcp/*`預設只應答環回。從另一台主機，使用`manage`或`admin` （所有工具）或使用`mcp:connect`加上您需要的工具範圍來傳送金鑰。對於沒有`manage`/`admin`的鍵，總是強制執行工具範圍。
 
 ```bash
-# 透過 MCP 為 Claude Code 提供完整的 OmniRoute 工具集：
+# Give Claude Code the OmniRoute toolset over MCP:
 omniroute mcp enable --transport streamable-http
 claude mcp add --transport http omniroute http://localhost:20128/api/mcp/stream \
   --header "Authorization: Bearer <api-key-with-manage-scope>"
 ```
 
-<sub>📖 [MCP 伺服器](docs/frameworks/MCP-SERVER.md) · [A2A 伺服器](docs/frameworks/A2A-SERVER.md) · [代理程式協定](docs/frameworks/AGENT_PROTOCOLS_GUIDE.md)</sub>
+<sub>[MCP伺服器](docs/frameworks/MCP-SERVER.md)· [A2A伺服器](docs/frameworks/A2A-SERVER.md)·[代理協定](docs/frameworks/AGENT_PROTOCOLS_GUIDE.md)· [Webhooks](docs/frameworks/WEBHOOKS.md) ·[路由保護層](docs/security/ROUTE_GUARD_TIERS.md)</sub>
 
 <br/>
 
-<div align="center">
+## 自動省 15–95% 代幣—
 
-## 🗜️ 自動節省 15–95% Token
+### 它是如何運作的—管道、架構和儲蓄數學
 
-</div>
+<img src="./docs/diagrams/compression-pipeline.svg" width="100%" alt="OmniRoute compression pipeline: an illustrative 10,000-token client request passes through 12 composable engines — Session-Dedup, CCR, Lite, RTK, Responses Tool Output, Headroom, Relevance, Caveman, Aggressive, LLMLingua-2, Ultra and OmniGlyph — and can reach the provider at about 1,080 tokens in the documented stacked example. Structured content is protected by preservation guards and per-step fidelity gates; explicit lossy or experimental modes may transform eligible content."/>
 
-### 📖 運作方式 — 管線、架構與節省計算
-
-<img src="./docs/diagrams/compression-pipeline.svg" width="100%" alt="OmniRoute 壓縮管線：一個包含 10,000 個 token 的用戶端請求，依序通過 12 個可組合引擎 — Session-Dedup、CCR、Lite、RTK、Responses Tool Output、Headroom、Relevance、Caveman、Aggressive、LLMLingua-2、Ultra 與 OmniGlyph — 在文件所示的堆疊範例中，最終可用約 1,080 個 token 到達提供者。結構化內容受到保留防護與逐步保真度閘門的保護；明確的有損或實驗模式可能會轉換符合條件的內容。"/>
-
-預設的堆疊組合會執行 `RTK → Caveman`。當兩者作用於相同的工具／內容負載時，節省效果會複合：
+預設堆疊組合運行`RTK → Caveman`。當兩者作用於相同的tool/context有效負載時，節省的成本會增加：
 
 ```txt
 combined = 1 − (1 − RTK) × (1 − Caveman_input)
@@ -951,135 +983,165 @@ average  = 1 − (1 − 0.80) × (1 − 0.46) = 89.2%
 range    = 78.4 – 94.6%
 ```
 
-程式碼區塊、URL、JSON 與結構化資料均由保留引擎**一律保護**。
+程式碼區塊、 URLs、 JSON和結構化資料是**始終受到保護**由保存引擎。
 
-> **既然少量 token 就能完成工作，何必使用大量 token？** 每個請求都會**透明地**通過 OmniRoute 的壓縮管線 — 無需修改用戶端。現在它是一組依序執行的 **12 個可組合引擎**，可依不同路由組合進行混搭 — 建立在 [RTK](https://github.com/rtk-ai/rtk)、[Caveman](https://github.com/JuliusBrussee/caveman)（⭐ 90K+）、[LLMLingua-2](https://github.com/microsoft/LLMLingua) 與 [Troglodita](https://github.com/leninejunior/troglodita)（PT-BR）的概念之上。
+> **當很少的令牌就可以達到目的時，為什麼要使用很多令牌呢？**每個請求都會經過OmniRoute的壓縮管道**透明地**—沒有客戶端變化。現在是一個**12 個可組合引擎的堆疊**按順序運行，並根據路由組合—進行混合和匹配，該組合基於[RTK](https://github.com/rtk-ai/rtk) 、 [Caveman](https://github.com/JuliusBrussee/caveman) (⭐ 90K +)、 [LLMLingua-2](https://github.com/microsoft/LLMLingua)和[Troglodita](https://github.com/leninejunior/troglodita) (PT-BR) 的想法。
 
-### 🧱 12 個引擎堆疊
+### 12 引擎堆疊
 
-引擎會依管線順序執行；每個引擎都可針對各組合獨立切換與設定：
-
-<table>
-  <tr><th align="center">#</th><th align="left">引擎</th><th align="left">功能</th></tr>
-  <tr><td align="center" nowrap>1</td><td align="left" nowrap><b>Session-Dedup</b></td><td align="left">移除跨回合重複的內容（以內容定址、跨回合）</td></tr>
-  <tr><td align="center" nowrap>2</td><td align="left" nowrap><b>CCR</b></td><td align="left">將大型區塊存檔於擷取標記後方，按需取得</td></tr>
-  <tr><td align="center" nowrap>3</td><td align="left" nowrap><b>Lite</b></td><td align="left">空白字元 + 圖片 URL 修剪（低延遲基線）</td></tr>
-  <tr><td align="center" nowrap>4</td><td align="left" nowrap><b>RTK</b></td><td align="left">智慧型工具結果篩選、去重與截斷（理解命令）</td></tr>
-  <tr><td align="center" nowrap>5</td><td align="left" nowrap><b>Responses Tool Output</b></td><td align="left">針對 shell／修補程式／搜尋／建置輸出的無損優先 JSON + 有界診斷壓縮（Responses API）</td></tr>
-  <tr><td align="center" nowrap>6</td><td align="left" nowrap><b>Headroom</b></td><td align="left">透過隨附的 <b>GCF</b> 編解碼器，對 JSON 陣列進行無損表格壓縮（約 30%）</td></tr>
-  <tr><td align="center" nowrap>7</td><td align="left" nowrap><b>Relevance</b></td><td align="left">根據最後一個使用者查詢進行擷取式句子評分</td></tr>
-  <tr><td align="center" nowrap>8</td><td align="left" nowrap><b>Caveman</b></td><td align="left">以規則為基礎的散文壓縮（輸出約 65–75%）</td></tr>
-  <tr><td align="center" nowrap>9</td><td align="left" nowrap><b>Aggressive</b></td><td align="left">摘要與舊回合的漸進式老化</td></tr>
-  <tr><td align="center" nowrap>10</td><td align="left" nowrap><b>LLMLingua-2</b></td><td align="left">透過 MobileBERT ONNX 進行 ML 語意修剪 — 程式碼安全、非同步</td></tr>
-  <tr><td align="center" nowrap>11</td><td align="left" nowrap><b>Ultra</b></td><td align="left">啟發式 token 修剪，具備可選的小型模型（SLM）層級</td></tr>
-  <tr><td align="center" nowrap>12</td><td align="left" nowrap><b>OmniGlyph</b></td><td align="left">實驗性的內容轉影像編碼，用於直接 Anthropic wire 上經測量的 Claude Fable 5；GPT 5.6 transformers 仍會在提供者回執完成前安全關閉。四種壓縮設定檔（預設為 aggressive、balanced、coding-safe、passthrough）（最積極；選擇性啟用）</td></tr>
-</table>
-
-程式碼區塊、URL 與結構化資料均會以**逐位元組精確**的方式**一律保留**。**一鍵預設組合**會結合這些引擎：
+引擎按管道順序運作；每個組合都可以獨立切換和配置：
 
 <table>
-  <tr><th align="left">模式</th><th align="left">節省</th><th align="left">最適合</th></tr>
-  <tr><td align="left" nowrap>🪶 <b>Lite</b></td><td align="left" nowrap>~15%</td><td align="left">一律啟用的安全預設值</td></tr>
-  <tr><td align="left" nowrap>🪨 <b>Standard (Caveman)</b></td><td align="left" nowrap>~30%</td><td align="left">日常程式設計</td></tr>
-  <tr><td align="left" nowrap>⚡ <b>Aggressive</b></td><td align="left" nowrap>~50%</td><td align="left">長時間且大量使用工具的工作階段</td></tr>
-  <tr><td align="left" nowrap>🔥 <b>Ultra</b></td><td align="left" nowrap>~75%</td><td align="left">最大節省量</td></tr>
-  <tr><td align="left" nowrap>🧰 <b>RTK</b></td><td align="left" nowrap>60–90%</td><td align="left>Shell／測試／建置／git 輸出</td></tr>
-  <tr><td align="left" nowrap>🔗 <b>Stacked (RTK → Caveman)</b></td><td align="left" nowrap><b>78–95%</b></td><td align="left">混合提示與工具記錄</td></tr>
+  <tr><th align="center">#</th><th align="left">引擎</th><th align="left">它的作用</th></tr>
+  <tr><td align="center" nowrap>1</td><td align="left" nowrap><b>會話重複資料刪除</b></td><td align="left">丟棄跨回合重複的內容（內容尋址、跨回合）</td></tr>
+  <tr><td align="center" nowrap>2</td><td align="left" nowrap><b>CCR</b></td><td align="left">將大塊歸檔在檢索標記後面，按需獲取</td></tr>
+  <tr><td align="center" nowrap>3</td><td align="left" nowrap><b>精簡版</b></td><td align="left">空白+圖像 URL 修剪（延遲光基線）</td></tr>
+  <tr><td align="center" nowrap>4</td><td align="left" nowrap><b>RTK</b></td><td align="left">智慧工具結果過濾、重複資料刪除和截斷（命令感知）</td></tr>
+  <tr><td align="center" nowrap>5</td><td align="left" nowrap><b>回應工具輸出</b></td><td align="left">shell/patch/search/build輸出的無損優先JSON +有界診斷壓縮（回應API）</td></tr>
+  <tr><td align="center" nowrap>6</td><td align="left" nowrap><b>淨空</b></td><td align="left">透過提供者對JSON數組（~ 30%）進行無損表格壓縮 <b>GCF</b> 編解碼器</td></tr>
+  <tr><td align="center" nowrap>7</td><td align="left" nowrap><b>關聯</b></td><td align="left">針對上次使用者查詢的擷取句子評分</td></tr>
+  <tr><td align="center" nowrap>8</td><td align="left" nowrap><b>穴居人</b></td><td align="left">基於規則的散文壓縮（輸出~ 65–75%）</td></tr>
+  <tr><td align="center" nowrap>9</td><td align="left" nowrap><b>挑釁的</b></td><td align="left">總結+漸進老化老轉</td></tr>
+  <tr><td align="center" nowrap>10</td><td align="left" nowrap><b>LLMLingua-2</b></td><td align="left">透過MobileBERT ONNX —程式碼安全、非同步ML語意修剪</td></tr>
+  <tr><td align="center" nowrap>11</td><td align="left" nowrap><b>極端主義者</b></td><td align="left">使用可選的小模型 (SLM) 層進行啟發式令牌修剪</td></tr>
+  <tr><td align="center" nowrap>12</td><td align="left" nowrap><b>OmniGlyph</b></td><td align="left">在直接Anthropic線路上對測量的Claude Fable 5 進行實驗性上下文即影像編碼； GPT 5.6 變壓器仍處於故障關閉狀態，等待提供者收據。四種壓縮設定檔（激進的預設、平衡、編碼安全、直通）（最激進；選擇加入）</td></tr>
 </table>
 
-**實際範例 — Standard 模式：**
+程式碼區塊、 URLs和結構化數據**始終保存**位元組完美。**一鍵預設**組合引擎：
 
-> **之前（69 個 token）：** _"你的 React 元件會重新渲染，很可能是因為你在每個渲染週期都建立了新的物件參照。當你將行內物件作為 prop 傳入時，React 的淺層比較會將它視為每次都不同的物件，因而觸發重新渲染。我建議使用 useMemo 來記憶該物件。"_
->
-> **之後（19 個 token）：** _"每次渲染都產生新的物件參照。行內物件 prop = 新參照 = 重新渲染。用 useMemo 包裝。"_
->
-> **相同答案。少了 72% 的 token。準確度完全不受影響。** ✅
+<table>
+  <tr><th align="left">模式</th><th align="left">儲蓄</th><th align="left"><img width="2000" height="0" alt=""> 最適合</th></tr>
+  <tr><td align="left" nowrap>🪶 <b>精簡版</b></td><td align="left" nowrap>~15%</td><td align="left">始終開啟安全性預設設定</td></tr>
+  <tr><td align="left" nowrap>🪨 <b>標準（穴居人）</b></td><td align="left" nowrap>~30%</td><td align="left">日常編碼</td></tr>
+  <tr><td align="left" nowrap>⚡ <b>挑釁的</b></td><td align="left" nowrap>~50%</td><td align="left">長時間使用工具的會話</td></tr>
+  <tr><td align="left" nowrap>🔥 <b>極端主義者</b></td><td align="left" nowrap>~75%</td><td align="left">最大節省</td></tr>
+  <tr><td align="left" nowrap>🧰 <b>RTK</b></td><td align="left" nowrap>60–90%</td><td align="left">Shell/test/build/git輸出</td></tr>
+  <tr><td align="left" nowrap>🔗 <b>堆疊（RTK →穴居人）</b></td><td align="left" nowrap><b>78–95%</b></td><td align="left">+工具日誌混合提示</td></tr>
+</table>
 
-**PT-BR 範例 — [Troglodita](https://github.com/leninejunior/troglodita) 模式：**
+**實例—標準模式：**
 
-> **之前（42 個 token）：** _「問題在於元件正在重新渲染，因為每個渲染週期都會建立新的物件參照。我會建議使用 useMemo。」_
+> **之前（69 個代幣）：** _“您的React組件重新渲染的原因可能是因為您在每個渲染週期創建一個新的對象引用。當您將內聯對像作為道具傳遞時， React的淺比較每次都會將其視為不同的對象，從而觸發重新渲染。我建議使用useMemo來記憶該對象。”_
 >
-> **之後（12 個 token）：** _「重新渲染：每個週期都有新的參照（內嵌物件重新建立）。使用 `useMemo`。」_
+> **之後（19 個令牌）：** _“每次渲染新物件引用。內聯物件 prop =新引用=重新渲染。包裹在useMemo中。”_
 >
-> **相同的回應。少了約 70% 的 token。技術精確度完整保留。** ✅
+> **同樣的答案。代幣減少 72%。零精度損失。** ✅
+
+**PT-BR 例— [Troglodita](https://github.com/leninejunior/troglodita)模式：**
+
+> **底註（42 個代幣）：** _“O Problema é que o componente está re-renderizando porque uma nova Referência de object está sendo criada em cada ciclo de renderização.Eur recomendaria usar useMemo.”_
+>
+> **Depois（12 個代幣）：** _“重新渲染：ref nova cada ciclo（objeto inline recriado）。Usar `useMemo`。”_
+>
+> **梅斯瑪回覆。 ~ 70% menos 代幣。完整的技術概要。** ✅
 
 <br/>
 
-### 🎚️ 超越引擎 — 輸出樣式、適應式撥盤與每個請求的控制
+### 除了引擎—輸出樣式之外，自適應撥號和按請求控制
 
-上述 12 個引擎縮減了**輸入**內容。另外三個層次則塑造**如何**、**何時**以及輸出內容：
+塑造回复，定位模型的上下文窗口，或根據請求選擇壓縮計劃。
 
-- **🪄 輸出樣式** _(輸出軸導引)_ — 注入具決定性且快取安全的回應塑形指示；可組合使用，每個樣式都有 `lite` / `full` / `ultra` 三種強度。新增樣式只需一行註冊項目：
-  - **簡潔文句** — 移除填充詞／冠詞／模稜兩可的表述；完整保留技術實質。
-  - **較少程式碼** — 「懶惰資深開發者」YAGNI：最小可行變更，不加入未要求的腳手架。
-  - **馬尾（懶惰資深開發者）** — 沿著 YAGNI 階梯向上，修正根本原因，採用最小可行差異。
-  - **我有 ADHD（行動優先）** — 先提出下一個行動，步驟編號化，提供一個具體的下一步，不加前言。
-  - **簡潔 CJK（文言）** — 古典中文的極簡風格（僅限 `zh` 地區設定）。
-- **🎯 適應式內容預算** _(撥盤)_ — 不再使用單一的開／關 token 閾值，而是僅在需要**符合模型內容視窗**時，逐步啟用成本最低、資訊損失最小的引擎。策略：`reserve-output`（預設，感知模型）· `percentage` · `absolute`。模式：`floor`（保證符合）· `replace-autotrigger`（以你的明確選擇為優先）· `off`（舊版閾值）。
-- **🎛️ 壓縮決策位置** _(優先順序，由高至低)_ — 每個請求的 `x-omniroute-compression` 標頭 › routing-combo 覆寫 › 啟用中的具名設定檔 › 適應式／自動觸發 › 面板預設值 › 關閉。套用的計畫會在 `X-OmniRoute-Compression: <mode>; source=<source>` 回應標頭中回傳。
+#### 輸出樣式
 
-你可以依 token 閾值自動觸發、切換適應式撥盤、固定具名設定檔、為單一請求設定一次性選項，或為每個 routing combo 指派管線 — 選擇最符合工作負載的方式即可。可選用的離線 **評估工具**（`npm run eval:compression`）會在你發布變更前，針對固定語料庫評分保真度與節省量。
+| 風格                         | <img width="2000" height="0" alt="">是做什麼的       |
+| ---------------------------- | ---------------------------------------------------- |
+| 簡潔的散文                   | 減少填料和對沖，同時保留技術細節。                   |
+| 更少的程式碼                 | 要求最小的工作更改並重複使用現有程式碼。             |
+| 馬尾辮（懶惰的高級開發人員） | 檢查哪些內容可以重複使用或刪除，並要求修復根本原因。 |
+| 我有ADHD （行動第一）        | 以行動為主導，對步驟進行編號，並以具體的下一步結束。 |
+| 簡潔的CJK （文言）           | 使用簡潔的文言文。可用於`zh`。                       |
 
-📖 [`COMPRESSION_GUIDE.md`](docs/compression/COMPRESSION_GUIDE.md) · [`RTK_COMPRESSION.md`](docs/compression/RTK_COMPRESSION.md) · [`COMPRESSION_ENGINES.md`](docs/compression/COMPRESSION_ENGINES.md)
+每種風格都有`lite`、 `full`和`ultra`強度。新增帶有輸出樣式註冊表中條目的樣式。
+
+#### 自適應情境預算
+
+| 環境 | 選項                                                                                                                  |
+| ---- | --------------------------------------------------------------------------------------------------------------------- |
+| 政策 | `reserve-output` （預設）為回復留出空間和安全裕度。 `percentage`使用上下文視窗的共用。 `absolute`設定固定的代幣目標。 |
+| 模式 | `floor`可以升級所選計劃以適應上下文視窗。 `replace-autotrigger`使用預算進行自動升級。 `off`保持令牌閾值自動觸發。     |
+
+#### 決定壓縮的地方
+
+| 命令 | <img width="2000" height="0" alt="">來源 |
+| ---- | ---------------------------------------- |
+| 1    | 辨識的`x-omniroute-compression`請求頭    |
+| 2    | 路由組合覆蓋                             |
+| 3    | 活動命名設定檔                           |
+| 4    | 自適應上下文預算或令牌閾值自動觸發       |
+| 5    | 壓縮面板預設                             |
+| 6    | 沒有計劃適用時關閉                       |
+
+全域壓縮開關優先於該表。 `X-OmniRoute-Compression`回應標頭報告`<mode>; source=<source>`。
+
+[壓縮指南](docs/compression/COMPRESSION_GUIDE.md)· [RTK壓縮](docs/compression/RTK_COMPRESSION.md)·[壓縮引擎](docs/compression/COMPRESSION_ENGINES.md)
+
+選擇加入評估工具 (`npm run eval:compression`) 比較固定語料庫上的回應保真度和令牌節省。
 
 <br/>
 
-<div align="center">
+<a id="quick-start"></a>
 
-# ⚡ 快速開始
+# 快速入門
 
-</div>
+<img src="./docs/diagrams/quick-start-steps.svg" width="100%" alt="OmniRoute Quick Start in six steps. Check with node --version for Node.js 22.22.2 or later in 22.x, or 24.x, 25.x or 26.x. Run npm install -g omniroute, then omniroute. Open the dashboard at http://localhost:20128, set a password and connect a provider. In API Keys, create an OmniRoute key and save it when shown. Send a POST to /v1/chat/completions with model auto. GET /v1/models lists what your key can reach. Run omniroute configure codex or omniroute run claude --model auto to connect your coding tool.">
 
-**1) 安裝並執行**
+<sub>Node.js範圍從<code>engines.node</code>中 <a href="package.json">package.json</a>。如果沒有儀表板密碼，您無法在設定過程中新增提供者。手動設定工具： <a href="docs/guides/CLI-INTEGRATIONS.md">CLI集成</a>.</sub>
+
+**第一次請求**
 
 ```bash
-npm install -g omniroute
-omniroute
+curl http://localhost:20128/v1/chat/completions \
+  -H "Authorization: Bearer YOUR_OMNIROUTE_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"auto","messages":[{"role":"user","content":"Hello!"}]}'
 ```
 
-> 💡 看到 `npm warn ERESOLVE` 或 peer-dep 警告嗎？[這些警告不影響使用](docs/guides/TROUBLESHOOTING.md#npm-install-warnings-eresolve--peer--deprecated)。
-> **使用 npm 11 或更新版本？** npm 可能會封鎖套件生命週期指令碼，除非允許執行這些指令碼。OmniRoute 的 `postinstall`（`node scripts/build/postinstall.mjs`）需要用來準備原生執行階段檔案。全域安裝時，請允許 npm 警告中列出的套件。對於 OmniRoute 3.8.55 回報的套件集合：
->
-> ```bash
-> npm install -g --allow-scripts=omniroute,keytar,onnxruntime-node,@parcel/watcher,@swc/core,protobufjs,esbuild omniroute
-> ```
->
-> 若要在未來的全域安裝中重複使用此允許清單，請先設定一次，之後再正常安裝：
->
-> ```bash
-> npm config set allow-scripts=omniroute,keytar,onnxruntime-node,@parcel/watcher,@swc/core,protobufjs,esbuild --location=user
-> npm install -g omniroute
-> ```
->
-> 依賴清單可能會在不同版本間變更；如果 npm 回報不同的清單，請使用該警告中的套件名稱。允許某個套件即可讓其安裝指令碼執行。
-> **使用 Gemini Web 或其他網頁 Cookie 提供者？** npm 套件包含
-> Playwright，但不包含其 Chromium 二進位檔。首次提出網頁提供者請求前，請參閱
-> [Playwright Chromium 設定](docs/guides/TROUBLESHOOTING.md#gemini-web-and-playwright-chromium)
-> 說明。
+**檢查您的金鑰可以到達哪些型號**
 
-儀表板位於 `http://localhost:20128` · API 位於 `http://localhost:20128/v1`。
+```bash
+curl http://localhost:20128/v1/models -H "Authorization: Bearer YOUR_OMNIROUTE_KEY"
+```
 
-**2) 使用你自己的帳戶連接符合條件的提供者**
-
-儀表板 → **Providers** → 選擇目前條款與配額符合使用情境的提供者 → 新增其 API 金鑰或完成帳戶流程。免費方案可能需要註冊、核准或付款方式。請查看 [免費方案指南](docs/getting-started/FREE-TIERS-GUIDE.md)；無金鑰可用性並無保證，而標記為 `tos: avoid` 的提供者預設會從 `auto` 中排除。
-
-**3) 指定你的程式碼工具**
+**手動工具設定**
 
 ```txt
 Base URL: http://localhost:20128/v1
-API Key:  [copy from Dashboard → Endpoints]
+API Key:  [the key from Dashboard → API Keys]
 Model:    auto            (routes among eligible connections — or choose provider/model)
 ```
 
-**4) 驗證是否正常運作**
+> [!IMPORTANT]
+> **選擇提供者。**選擇當前條款和配額適合您的用例的一個。免費套餐可能需要註冊、批准或付款方式。查看[免費套餐指南](docs/getting-started/FREE-TIERS-GUIDE.md)；不保證無鑰匙可用性，預設情況下，標記為`tos: avoid`提供者將排除在`auto`之外。
 
-```bash
-curl http://localhost:20128/v1/models -H "Authorization: Bearer YOUR_KEY"
-```
+> [!TIP]
+> **安裝警告。** `npm warn ERESOLVE`和同行依賴警告[是無害的](docs/guides/TROUBLESHOOTING.md#npm-install-warnings-eresolve--peer--deprecated)。
+>
+> **安裝時生命週期掛鉤被阻止。**
+>
+> `bash npm install -g --ignore-scripts --include=optional omniroute omniroute `
+>
+> npm 用戶樹提供SQLite預先建置、特定於平台的 wreq 綁定和可選的ONNX CPU運行時。如果您已將CLI憑證儲存在系統鑰匙圈中，請執行`omniroute runtime repair --keytar`以明確準備該綁定。請參閱[npm 安裝故障排除](docs/guides/TROUBLESHOOTING.md#npm-install-scripts-blocked-warning-global-install)。
+>
+> **Gemini Web 和其他網路 cookie 提供者。** npm 套件包含Playwright ，但不包含其 Chromium 二進位。在發出第一個 Web 提供者要求之前，請參閱[Playwright Chromium 設定](docs/guides/TROUBLESHOOTING.md#gemini-web-and-playwright-chromium)說明。
 
-你應該會看到已連接的模型。🎉 就這樣 — 開始編寫程式碼吧，OmniRoute 會為你自動路由並在需要時切換備援。
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <b>其他安裝方法</b><br/>
+      Docker、來源、pnpm、Arch Linux和桌面應用程式。<br/>
+      <sub><a href="docs/guides/SETUP_GUIDE.md#install-methods">安裝指南→安裝方法</a> · <a href="docs/guides/DOCKER_GUIDE.md">Docker指南</a></sub>
+    </td>
+    <td valign="top" width="50%">
+      <b>有什麼不工作嗎？</b><br/>
+      <code>omniroute doctor</code>檢查資料庫和伺服器健康端點。<br/>
+      <sub><a href="docs/guides/TROUBLESHOOTING.md">故障排除</a></sub>
+    </td>
+  </tr>
+</table>
 
-如果你的用戶端無法傳送自訂標頭，OmniRoute 也提供帶有 token 的相容性別名：
+**無法發送自訂標頭的客戶端**
+
+OmniRoute也公開了標記化的兼容性別名稱：
 
 ```txt
 OpenAI catalog:   http://localhost:20128/vscode/YOUR_KEY/
@@ -1090,11 +1152,13 @@ Ollama chat:      http://localhost:20128/vscode/YOUR_KEY/api/chat
 Ollama tags:      http://localhost:20128/vscode/YOUR_KEY/api/tags
 ```
 
-僅對無法附加 `Authorization: Bearer ...` 的用戶端使用這些別名。標頭驗證仍是偏好的模式。
+僅將這些用於無法附加`Authorization: Bearer ...`客戶端。標頭身份驗證仍然是首選模式。
 
 <br/>
 
-## 📦 更多安裝方式 — Docker、原始碼、pnpm、Arch
+<br/>
+
+## 更多安裝方法— Docker, source, pnpm, Arch
 
 **🐳 Docker**
 
@@ -1103,13 +1167,13 @@ docker run -d --name omniroute --restart unless-stopped --stop-timeout 40 \
   -p 127.0.0.1:20128:20128 -v omniroute-data:/app/data cheaperinference/omniroute:latest
 ```
 
-`:latest` 會跟隨最高的**已發布**穩定 SemVer。它不會追蹤 git `main`。若使用 GitOps，請固定使用 `:X.Y.Z`。請參閱 [Docker 發布通道](docs/guides/DOCKER_GUIDE.md#release-channels)。此映像固定使用 **`OMNIROUTE_MEMORY_MB=1024`**。這足以支援儀表板和輕量聊天。**程式設計代理程式**（來自 Claude Code、Codex、Grok … 的 `POST /v1/responses`）需要大得多的 V8 heap，否則在兩個重疊的長上下文下，程序會在約 12 GiB 時發生 `FATAL ERROR`。請將容器大小設定為高於 heap 的容量（原生緩衝區位於 V8 之外）：
+`:latest`遵循最高**發表**穩定SemVer。它不追蹤 git `main`。將`:X.Y.Z`固定為GitOps。請參閱[Docker發布通道](docs/guides/DOCKER_GUIDE.md#release-channels)。影像引腳**`OMNIROUTE_MEMORY_MB=1024`** 。對於儀表板和簡單的聊天來說這已經足夠了。**編碼劑**（來自Claude代碼的`POST /v1/responses` 、 Codex、 Grok等）需要更大的 V8 堆或兩個重疊的長上下文下~ 12 GiB處的進程`FATAL ERROR`。調整堆上方容器的大小（本機緩衝區位於 V8 外部）：
 
-| 工作負載                     | Heap（`-e OMNIROUTE_MEMORY_MB`） | 容器（`--memory`） |
-| ---------------------------- | -------------------------------- | ------------------ |
-| 儀表板／輕量聊天             | `1024`（映像預設值）             | ≥2 g               |
-| 一個程式設計代理程式         | `8192`                           | ≥10 g              |
-| 兩個並行的長 `/v1/responses` | `10240`–`12288`                  | ≥12–16 g           |
+| <img width="2000" height="0" alt="">工作負載 | 堆（`-e OMNIROUTE_MEMORY_MB`） | 貨櫃（`--memory`） |
+| -------------------------------------------- | ------------------------------ | ------------------ |
+| 儀表板/輕聊                                  | `1024` （圖片預設）            | ≥ 2克              |
+| 編碼劑一名                                   | `8192`                         | ≥ 10 克            |
+| 兩個並髮長`/v1/responses`                    | `10240`–`12288`                | ≥ 12–16 克         |
 
 ```bash
 docker run -d --name omniroute --restart unless-stopped --stop-timeout 40 \
@@ -1117,29 +1181,25 @@ docker run -d --name omniroute --restart unless-stopped --stop-timeout 40 \
   -p 127.0.0.1:20128:20128 -v omniroute-data:/app/data cheaperinference/omniroute:latest
 ```
 
-完整表格：[Docker 指南 — 執行階段 RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents)。
+完整表格： [Docker指南—運行時RAM](docs/guides/DOCKER_GUIDE.md#runtime-ram-for-coding-agents) 。
 
-> **預發布 Docker 通道：** `diegosouzapw/omniroute:next` 和
-> `diegosouzapw/omniroute:next-web` 會跟隨目前的預設 `release/v*`
-> 分支。這些可變標籤僅供測試尚未發布的修正，
-> **不支援用於正式環境**。請參閱
-> [Docker 發布通道](docs/guides/DOCKER_GUIDE.md#release-channels)。
+> **預發布Docker頻道：** `diegosouzapw/omniroute:next`和`diegosouzapw/omniroute:next-web`遵循目前預設的`release/v*`分支。這些可變標籤僅用於測試未發布的修復程序，且**不支援生產**。請參閱[Docker發布通道](docs/guides/DOCKER_GUIDE.md#release-channels)。
 
 **🥟 Bun**
 
-標準的 `bun install` 和全域安裝（`bun install -g omniroute`）會透過 Bun 執行階段偵測受到支援：
+透過Bun運行時檢測支援標準`bun install`和全域安裝 (`bun install -g omniroute`)：
 
-- **內建 `bun:sqlite`**：在 Bun 下執行時，OmniRoute 使用 Bun 內建的 `bun:sqlite` 驅動程式；在 Node.js 上則退回使用 `better-sqlite3` 或 `sql.js`。
-- **在開發環境中自動選取 Webpack 打包工具**：開發環境（`bun run dev`）會自動偵測 Bun，並停用 Turbopack，改用 Webpack，以避免原生 V8 綁定不相容。正式環境建置（`bun run build`）會完全依照 Node 上的 `OMNIROUTE_USE_TURBOPACK`：預設使用 Turbopack，使用 `OMNIROUTE_USE_TURBOPACK=0` 以 Webpack 建置（`Dockerfile.bun` 將其公開為 `--build-arg`）。
-- **專用 Bun Dockerfile**：用於原生 Bun 正式環境部署的多階段 `Dockerfile.bun`（`docker build -f Dockerfile.bun -t omniroute:bun .`）。
+- **內建`bun:sqlite`** ： OmniRoute在Bun下運行時使用Bun的內建`bun:sqlite`驅動程序，在Node.js或`sql.js`上回退到`better-sqlite3` 。
+- **開發中自動選擇 Webpack 捆綁器**：開發 (`bun run dev`) 自動偵測Bun並停用Turbopack以支援 Webpack，以防止本機 V8 綁定不相容。生產建置 (`bun run build`) 完全按照 Node 上的`OMNIROUTE_USE_TURBOPACK`進行：預設為Turbopack ， `OMNIROUTE_USE_TURBOPACK=0`使用 Webpack 建置（`Dockerfile.bun`將其公開為`--build-arg`）。
+- **專用Bun Dockerfile** ：用於本機Bun生產部署的多階段`Dockerfile.bun` (`docker build -f Dockerfile.bun -t omniroute:bun .`)。
 
 ```bash
-# 使用 Bun 安裝並執行
+# Install and run with Bun
 bun install
 bun run dev
 ```
 
-**🛠️ 從原始碼安裝**
+**🛠️來源**
 
 ```bash
 cp .env.example .env && npm install
@@ -1152,298 +1212,587 @@ PORT=20128 npm run dev
 pnpm add -g omniroute@latest --allow-build=better-sqlite3 --allow-build=@swc/core && omniroute
 ```
 
-**🐧 Arch Linux（AUR）**
+**🐧拱門Linux (AUR)**
 
 ```bash
 yay -S omniroute-bin && systemctl --user enable --now omniroute.service
 ```
 
-**🔧 Nix（Flake）**
+**🔧尼克斯 (Flake)**
 
 ```bash
-# 使用 Nix flakes
+# Using Nix flakes
 nix develop
 npm run dev
 
-# 或使用 devbox
+# Or using devbox
 devbox run npm run dev
 ```
 
-📖 [Docker 指南](docs/guides/DOCKER_GUIDE.md) — Compose 設定檔、Caddy HTTPS、Cloudflare 通道。
+📖 [Docker指南](docs/guides/DOCKER_GUIDE.md)—撰寫設定檔、Caddy HTTPS、 Cloudflare隧道。
 
-**🦭 Podman**
+**🦭波德曼**
 
 ```bash
-# 1. 準備繫結掛載的資料目錄
+# 1. Prepare the bind-mounted data directory
 mkdir -p data
 
-# 2. 僅限 Linux + 本機 rootless Podman（絕不可用於遠端 Podman Machine 用戶端）：
+# 2. Linux + local rootless Podman only (never a remote Podman Machine client):
 podman unshare chown 1000:1000 ./data
 
-# 3. 設定執行階段提示、建置本機 Compose 映像，並啟動
+# 3. Set the runtime hint, build the local Compose image, and start
 echo "CONTAINER_HOST=podman" >> .env
 podman compose --profile base up -d --build
 ```
 
-在 macOS 或 Windows 上，Podman 使用遠端 Podman Machine：請略過
-`podman unshare`，並遵循[依拓撲而異的資料目錄指南](contrib/podman/README.md#data-directory-permissions-by-topology)。
+在macOS或Windows上，Podman 使用遠端 Podman 機器：跳過`podman unshare`並遵循[特定於拓撲的資料目錄指南](contrib/podman/README.md#data-directory-permissions-by-topology)。
 
-📖 [Podman 指南](contrib/podman/README.md) — Compose 建置、Podman Machine，以及
-Linux/systemd Quadlet 設定。
+📖 [Podman 指南](contrib/podman/README.md)— Compose 建置、Podman 機器和Linux/systemd Quadlet 設定。
 
-**⚡ 更快速／精簡的安裝（略過原生建置）**
+**當地發展**
 
-原生 SQLite 引擎（`better-sqlite3`）是**選用**相依套件，因此全域安裝不會因從原始碼編譯而受阻：如果有符合您平台／Node 的預建二進位檔，便會使用該檔案；否則會透明地退回使用純 JavaScript 引擎
-（Node 22+ 使用 `node:sqlite`，否則使用隨附的 `sql.js` WASM）——不需要建置工具。
+在來源簽出中執行`npm ci` ，然後`npm run setup:dev` 。 setup 指令準備已審查的開發工具、檢查本機相依性、建立或更新`.env`並安裝 Husky hook。使用`npm run dev`啟動應用程式。
 
-若要完全略過安裝後的**原生預熱**（適用於 CI、無頭環境或速度較慢的機器）。
-注意：這只會略過原生 SQLite 預熱步驟（`scripts/postinstall.mjs`）；二進位檔複製／修復 hook（`scripts/build/postinstall.mjs`）仍會正常執行：
-
-```bash
-OMNIROUTE_SKIP_POSTINSTALL=1 npm install -g omniroute   # CI=1 也會略過
-```
-
-若要最快的安裝速度，建議使用 **pnpm**（內容定址儲存區 + 硬連結 — 請參閱上文）。
-若要使用不含儀表板的無頭執行階段，請使用 Docker 的 `base` 設定檔（如上）或
-[Termux 指南](docs/guides/TERMUX_GUIDE.md)。CLI 和 Web 儀表板由同一個程序在同一個連接埠提供服務，因此目前沒有獨立的 CLI 專用套件。
+對於無儀表板、無頭運行時，請使用Docker `base`設定檔（上方）或[Termux 指南](docs/guides/TERMUX_GUIDE.md)。 CLI和 Web 儀表板在一個連接埠上由同一進程提供服務，因此目前沒有單獨的僅 CLI 軟體包。
 
 <br/>
 
-<div align="center">
+# OmniRoute在行動
 
-# 🎬 OmniRoute 實際運作
+## 影片指南
 
-</div>
+社群創建者已經發布了數千個有關OmniRoute的影片。使用符合您需求的清單。
 
-## 📹 影片指南
+### 如果您想觀看有人設置
 
-<div align="center">
-
-<sub>面板快照日期：2026-10-18 · 原始目錄：YT 1.352 | TT 334 | IG 290 · 資料新鮮度（天）：YT 5 | TT 48 | IG 49</sub>
+最近的攻略。每個連結均於 2026 年 11 月 16 日根據YouTube的oEmbed端點進行檢查。
 
 <table>
   <tr>
-    <td align="center" width="320">
-      <a href="https://www.instagram.com/reel/Da8ZthUPK98/">
-        <img src="https://placehold.co/320x180/111827/FFFFFF?text=Instagram+Reel+%7C+nick_saraev&font=montserrat&bold=true" alt="Instagram 短片 — nick_saraev" width="300"/>
-      </a><br/>
-      <b>🎬 #1 — Instagram</b><br/>
-      <sub>nick_saraev — 3,042,474 次觀看</sub>
-    </td>
-    <td align="center" width="320">
-      <a href="https://www.instagram.com/reel/Dbp7wv_CIO0/">
-        <img src="https://placehold.co/320x180/111827/FFFFFF?text=Instagram+Reel+%7C+nnapier7&font=montserrat&bold=true" alt="Instagram 短片 — nnapier7" width="300"/>
-      </a><br/>
-      <b>🎬 #2 — Instagram</b><br/>
-      <sub>nnapier7 — 1,454,535 次觀看</sub>
-    </td>
-    <td align="center" width="320">
-      <a href="https://www.youtube.com/watch?v=NJ0TQ-pyMDY">
-        <img src="https://img.youtube.com/vi/NJ0TQ-pyMDY/maxresdefault.jpg" alt="YouTube — Amidia AI & Tech" width="300"/>
-      </a><br/>
-      <b>🎬 #3 — YouTube</b><br/>
-      <sub>Amidia AI & Tech — 794,974 次觀看</sub>
-    </td>
-    <td align="center" width="320">
-      <a href="https://www.instagram.com/reel/DaSs65mMrHk/">
-        <img src="https://placehold.co/320x180/111827/FFFFFF?text=Instagram+Reel+%7C+theopenstack&font=montserrat&bold=true" alt="Instagram 短片 — theopenstack" width="300"/>
-      </a><br/>
-      <b>🎬 #4 — Instagram</b><br/>
-      <sub>theopenstack — 692,419 次觀看</sub>
-    </td>
-    <td align="center" width="320">
-      <a href="https://www.tiktok.com/@migue.baena/video/7670919268216622358">
-        <img src="https://placehold.co/320x180/111827/FFFFFF?text=TikTok+%7C+migue.baena&font=montserrat&bold=true" alt="TikTok — migue.baena" width="300"/>
-      </a><br/>
-      <b>🎬 #5 — TikTok</b><br/>
-      <sub>migue.baena — 685,788 次觀看</sub>
-    </td>
+    <td valign="top" width="33%"><a href="https://www.youtube.com/watch?v=1GWGCjrgppI"><img src="https://i.ytimg.com/vi/1GWGCjrgppI/hqdefault.jpg" alt="YouTube — Remigiusz Zalewski" width="100%"/></a><br/><sub>雷米吉烏斯·扎勒夫斯基 · 2026-11-04</sub></td>
+    <td valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Ib-boTvKCIY"><img src="https://i.ytimg.com/vi/Ib-boTvKCIY/hqdefault.jpg" alt="YouTube — Abi" width="100%"/></a><br/><sub>阿比·2026-10-23</sub></td>
+    <td valign="top" width="33%"><a href="https://www.youtube.com/watch?v=z5VAMUixQBc"><img src="https://i.ytimg.com/vi/z5VAMUixQBc/hqdefault.jpg" alt="YouTube — Mostafa-JoOo" width="100%"/></a><br/><sub>穆斯塔法-JoOo · 2026-11-05</sub></td>
   </tr>
 </table>
 
-</div>
+| 創作者                                                               | 它涵蓋什麼                                             | 已發表     | 快照視圖 |
+| -------------------------------------------------------------------- | ------------------------------------------------------ | ---------- | -------: |
+| [雷米吉烏斯·扎萊夫斯基](https://www.youtube.com/watch?v=1GWGCjrgppI) | 使用免費的LLM APIs for Claude程式碼安裝和設定OmniRoute | 2026-11-04 |   55,951 |
+| [阿比](https://www.youtube.com/watch?v=Ib-boTvKCIY)                  | 將Claude、 GPT和Gemini連接到OmniRoute                  | 2026-10-23 |    1,873 |
+| [穆斯塔法-喬奧](https://www.youtube.com/watch?v=z5VAMUixQBc)         | 透過OmniRoute運行 Hermes Agent（阿拉伯語）             | 2026-11-05 |   12,711 |
 
-**完整排名（已依標準 URL 去除重複項目、`v > 0`，觸及人數最高）：**
+### 如果您想要觀看次數最多的影片
 
-| #1                                                                                     | #2                                                                                  | #3                                                                                      | #4                                                                                    | #5                                                                                                  |
-| -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| [nick_saraev — Instagram](https://www.instagram.com/reel/Da8ZthUPK98/) — **3,042,474** | [nnapier7 — Instagram](https://www.instagram.com/reel/Dbp7wv_CIO0/) — **1,454,535** | [Amidia AI & Tech — YouTube](https://www.youtube.com/watch?v=NJ0TQ-pyMDY) — **794,974** | [theopenstack — Instagram](https://www.instagram.com/reel/DaSs65mMrHk/) — **692,419** | [migue.baena — TikTok](https://www.tiktok.com/@migue.baena/video/7670919268216622358) — **685,788** |
+<table>
+  <tr>
+    <td align="center" width="20%"><a href="https://www.instagram.com/reel/Da8ZthUPK98/"><img src="https://placehold.co/320x180/191a16/f2f0e8?text=Instagram+Reel+%7C+nick_saraev&font=montserrat&bold=true" alt="Instagram — nick_saraev" width="160"/></a><br/><sub>#1 · 尼克_薩拉耶夫</sub></td>
+    <td align="center" width="20%"><a href="https://www.instagram.com/reel/Dbp7wv_CIO0/"><img src="https://placehold.co/320x180/191a16/f2f0e8?text=Instagram+Reel+%7C+nnapier7&font=montserrat&bold=true" alt="Instagram — nnapier7" width="160"/></a><br/><sub>#2 · nnapier7</sub></td>
+    <td align="center" width="20%"><a href="https://www.youtube.com/watch?v=NJ0TQ-pyMDY"><img src="https://i.ytimg.com/vi/NJ0TQ-pyMDY/hqdefault.jpg" alt="YouTube — Amidia AI & Tech" width="160"/></a><br/><sub>#3 · Amidia AI & 技術</sub></td>
+    <td align="center" width="20%"><a href="https://www.youtube.com/watch?v=l3WLKr56gQQ"><img src="https://i.ytimg.com/vi/l3WLKr56gQQ/hqdefault.jpg" alt="YouTube — Umair Alam Chaudhry" width="160"/></a><br/><sub>#4 · 烏邁爾·阿拉姆·喬杜里</sub></td>
+    <td align="center" width="20%"><a href="https://www.instagram.com/reel/DaSs65mMrHk/"><img src="https://placehold.co/320x180/191a16/f2f0e8?text=Instagram+Reel+%7C+theopenstack&font=montserrat&bold=true" alt="Instagram — theopenstack" width="160"/></a><br/><sub>#5 ·openstack</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><a href="https://www.tiktok.com/@migue.baena/video/7670919268216622358"><img src="https://placehold.co/320x180/191a16/f2f0e8?text=TikTok+%7C+migue.baena&font=montserrat&bold=true" alt="TikTok — migue.baena" width="160"/></a><br/><sub>#6 ·米格·巴埃納</sub></td>
+    <td align="center" width="20%"><a href="https://www.tiktok.com/@milesreevesai/video/7667980059189366019"><img src="https://placehold.co/320x180/191a16/f2f0e8?text=TikTok+%7C+milesreevesai&font=montserrat&bold=true" alt="TikTok — milesreevesai" width="160"/></a><br/><sub>#7 ·milereevesai</sub></td>
+    <td align="center" width="20%"><a href="https://www.tiktok.com/@nikothetech/video/7671890769665477918"><img src="https://placehold.co/320x180/191a16/f2f0e8?text=TikTok+%7C+nikothetech&font=montserrat&bold=true" alt="TikTok — nikothetech" width="160"/></a><br/><sub>#8 · nikothetech</sub></td>
+    <td align="center" width="20%"><a href="https://www.youtube.com/watch?v=QucgvbO5gsM"><img src="https://i.ytimg.com/vi/QucgvbO5gsM/hqdefault.jpg" alt="YouTube — Vaibhav Sisinty" width="160"/></a><br/><sub>#9 ·瓦伊巴夫·西辛迪</sub></td>
+    <td align="center" width="20%"><a href="https://www.youtube.com/shorts/fZIBK_4fKq8"><img src="https://i.ytimg.com/vi/fZIBK_4fKq8/hqdefault.jpg" alt="YouTube Shorts — Nick Automates" width="160"/></a><br/><sub>#10 · 尼克自動化</sub></td>
+  </tr>
+</table>
 
-| #6                                                                                                      | #7                                                                                                  | #8                                                                                     | #9                                                                                        | #10                                                                                 |
-| ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [milesreevesai — TikTok](https://www.tiktok.com/@milesreevesai/video/7667980059189366019) — **620,400** | [nikothetech — TikTok](https://www.tiktok.com/@nikothetech/video/7671890769665477918) — **610,803** | [Vaibhav Sisinty — YouTube](https://www.youtube.com/watch?v=QucgvbO5gsM) — **509,281** | [buildwithai.club — Instagram](https://www.instagram.com/reel/DbIt9AjK7-U/) — **347,652** | [nivedan.ai — Instagram](https://www.instagram.com/reel/DbIrCksJiqq/) — **331,973** |
+|   # | <img width="2000" height="0" alt="">創作者                                    | 平台        | 已發表     | 已知的觀點 |
+| --: | ----------------------------------------------------------------------------- | ----------- | ---------- | ---------: |
+|   1 | [尼克·薩拉耶夫](https://www.instagram.com/reel/Da8ZthUPK98/)                  | Instagram   | 2026-07-18 |  3,042,474 |
+|   2 | [納皮爾7](https://www.instagram.com/reel/Dbp7wv_CIO0/)                        | Instagram   | 2026-08-05 |  1,454,535 |
+|   3 | [阿米迪亞AI與技術](https://www.youtube.com/watch?v=NJ0TQ-pyMDY)               | YouTube     | 2026-08-21 |  1,073,166 |
+|   4 | [烏邁爾·阿拉姆·喬杜里](https://www.youtube.com/watch?v=l3WLKr56gQQ)           | YouTube     | 2026-07-26 |    785,126 |
+|   5 | [開放式堆疊](https://www.instagram.com/reel/DaSs65mMrHk/)                     | Instagram   | 2026-07-02 |    692,419 |
+|   6 | [米格·巴埃納](https://www.tiktok.com/@migue.baena/video/7670919268216622358)  | TikTok      | 2026-08-06 |    685,788 |
+|   7 | [邁爾裡韋塞](https://www.tiktok.com/@milesreevesai/video/7667980059189366019) | TikTok      | 2026-07-29 |    620,400 |
+|   8 | [尼科泰克](https://www.tiktok.com/@nikothetech/video/7671890769665477918)     | TikTok      | 2026-08-09 |    610,803 |
+|   9 | [瓦伊巴夫·西辛迪](https://www.youtube.com/watch?v=QucgvbO5gsM)                | YouTube     | 2026-07-22 |    547,609 |
+|  10 | [尼克自動化](https://www.youtube.com/shorts/fZIBK_4fKq8)                      | YouTube短褲 | 2026-07-18 |    426,596 |
 
-截至 2026-10-18 的標準化指標：**1.976 部不重複影片** · **20.220.289 次已知觀看**（`v > 0`）· **各平台共 1.210 個頻道／個人檔案**。原始面板包含 1.976 筆資料（YouTube 1.352 = 740 部長片 + 612 部 Shorts · TikTok 334 · Instagram 290）；依標準 URL 正規化後已無任何重複項目，且每部影片會保留最高的觀看次數。YouTube 資料擷取已凍結於 2026-10-13（14 至 18/10 期間 API 配額已用盡），TikTok／Instagram 則自 2026-09-02 起凍結（無資料擷取額度）；仍有 76 部影片尚無觀看次數資料。
+創作者的標題和說明是他們自己的。有些承諾比OmniRoute保證還要多；提供者配額和條款決定您實際獲得的內容。
 
-> 🎬 **製作了關於 OmniRoute 的影片嗎？** 請附上連結開啟一個 [issue](https://github.com/diegosouzapw/OmniRoute/issues/new) 或 [discussion](https://github.com/diegosouzapw/OmniRoute/discussions) — 我們會在此推薦該影片。
+### 如果你想要數字
+
+| <img width="2000" height="0" alt="">平台 |      影片 |     已知的觀點 |
+| ---------------------------------------- | --------: | -------------: |
+| YouTube                                  |     2,182 |     15,443,188 |
+| Instagram                                |       605 |     19,147,324 |
+| TikTok                                   |       670 |     11,309,098 |
+| **全部的**                               | **3,457** | **45,899,610** |
+
+2026年12月2日快照：** 3,457 個獨特視頻**（YouTube 2,182· TikTok 670·Instagram 605），** 45,899,610 已知觀看次數**,** 2,087 個頻道和配置文件**。重複項由規範URL合併，保持最高計數；尚未統計觀看次數的影片不計入。收集時間因平台而異。
+
+### 如果你製作了視頻
+
+**製作了一個關於OmniRoute的影片？**使用連結開啟[問題](https://github.com/cheaper-inference/OmniRoute/issues/new)或[討論](https://github.com/cheaper-inference/OmniRoute/discussions)，我們會將其添加到此處。
+
+<br/>
 
 <br/>
 
 <div align="center">
 
-# 📧 社群與協助
+# 社區與幫助
 
-> 所有資源都集中在一處 — 關注維護者、與社群聊天，或開啟 issue。
+> 一切都集中在一個地方—關注維護者、與社區聊天或提出問題。
 
-| 管道                                     | 位置／方式                                                                                                       |
-| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| 💼 **LinkedIn** — 追蹤維護者             | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                        |
-| 🐙 **GitHub** — 追蹤以獲取版本發布與技巧 | [@diegosouzapw](https://github.com/diegosouzapw)                                                                 |
-| 💬 **Discord**                           | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                           |
-| ✈️ **Telegram**                          | [t.me/omnirouteOficial](https://t.me/omnirouteOficial)                                                           |
-| 🟢 **WhatsApp — 🌍 全球**                | [加入群組](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                      |
-| 🟢 **WhatsApp — 🇧🇷 巴西**                | [加入群組](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                      |
-| 🌍 **網站**                              | [omniroute.online](https://omniroute.online)                                                                     |
-| 🌍 **🌍StHub OmniRoute 社群（免費）**    | [StHub 入口網站](https://portal.sthub.com.br/communities/groups/st-hub/channels/Omniroute-World-8kRjmK)          |
-| 📦 **原始碼**                            | [github.com/diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)                                   |
-| 🐛 **回報錯誤**                          | [建立問題](https://github.com/diegosouzapw/OmniRoute/issues) — 附上 `npm run system-info` 的輸出                 |
-| 🤝 **貢獻**                              | [CONTRIBUTING.md](CONTRIBUTING.md) · [分支與發布模型](docs/ops/BRANCHING_MODEL.md) · 選擇一個 `good first issue` |
-| 💚 **支持此專案**                        | [支持方式 ↑](#-support-omniroute) · [GitHub Sponsors](https://github.com/sponsors/diegosouzapw)                  |
+| 頻道                                | 地點/方式                                                                                                     |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| 💼**LinkedIn** —關注維護者          | [linkedin.com/in/diegosouzapw](https://www.linkedin.com/in/diegosouzapw/)                                     |
+| 🐙**GitHub** —關注發布和提示        | [@diegosouzapw](https://github.com/diegosouzapw)                                                              |
+| 💬 **Discord**                      | [discord.gg/U47eFqAXCn](https://discord.gg/U47eFqAXCn)                                                        |
+| ✈️ **Telegram**                     | [t.me/omnirouteOficial](https://t.me/omnirouteOficial)                                                        |
+| 🟢**WhatsApp — 🌍全球**             | [加入群組](https://chat.whatsapp.com/FvuCbrpZmQ6I85n2vW5QIC?s=cl&p=a&mlu=4)                                   |
+| 🟢**WhatsApp — 🇧🇷巴西**             | [集團內部](https://chat.whatsapp.com/KWgatljAjmbELQory59Oti?s=cl&p=a&mlu=4)                                   |
+| 🌍**網站**                          | [全方位線上](https://omniroute.online)                                                                        |
+| 🌍**🌍StHub OmniRoute社區（免費）** | [門戶存根](https://portal.sthub.com.br/communities/groups/st-hub/channels/Omniroute-World-8kRjmK)             |
+| 📦**原始碼**                        | [github.com/cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)                      |
+| 🐛**報告錯誤**                      | [開啟一個問題](https://github.com/cheaper-inference/OmniRoute/issues)—附加`npm run system-info`輸出           |
+| 🤝**貢獻**                          | [CONTRIBUTING.md](CONTRIBUTING.md) ·[分支與發布模型](docs/ops/BRANCHING_MODEL.md)· 選擇一個`good first issue` |
+| 💚**支援專案**                      | [支持↑](#-support-omniroute) · [GitHub贊助商的](https://github.com/sponsors/diegosouzapw)方式                 |
 
 </div>
 
 ---
 
 <br/>
-<div align="center">
-
-## 🛠️ 技術堆疊
-
-</div>
-
-<table>
-  <tr><th align="left">層級</th><th align="left">技術</th></tr>
-  <tr><td nowrap><b>執行環境</b></td><td>Node.js 22.x / 24.x LTS — <code>&gt;=22.22.2 &lt;23 || &gt;=24.0.0 &lt;27</code></td></tr>
-  <tr><td nowrap><b>語言</b></td><td>TypeScript 6.0 — <b>100% TypeScript</b> 涵蓋 <code>src/</code> 與 <code>open-sse/</code>（自 v2.0 起核心中零個 <code>any</code>）</td></tr>
-  <tr><td nowrap><b>框架</b></td><td>Next.js 16 + React 19 + Tailwind CSS 4</td></tr>
-  <tr><td nowrap><b>資料庫</b></td><td>better-sqlite3（SQLite、WAL 記錄）+ LowDB（JSON 舊版）— 147 個領域模組、260 次遷移</td></tr>
-  <tr><td nowrap><b>記憶體</b></td><td>SQLite FTS5 全文搜尋 + int8 量化向量嵌入、具類型衰減</td></tr>
-  <tr><td nowrap><b>結構描述</b></td><td>Zod 4 — MCP 工具 I/O 驗證 + API 契約</td></tr>
-  <tr><td nowrap><b>通訊協定</b></td><td>MCP（stdio / HTTP / SSE）+ A2A v0.3（JSON-RPC 2.0 + SSE）</td></tr>
-  <tr><td nowrap><b>串流</b></td><td>伺服器推送事件（SSE）+ WebSocket 橋接（<code>/v1/ws</code>）</td></tr>
-  <tr><td nowrap><b>壓縮</b></td><td>12 引擎管線 — RTK、Caveman、LLMLingua-2（MobileBERT ONNX）、GCF、OmniGlyph</td></tr>
-  <tr><td nowrap><b>驗證與安全性</b></td><td>OAuth 2.0（PKCE）+ JWT + API 金鑰 + MCP 限定範圍驗證 · 靜態資料使用 AES-256-GCM 加密 · DOMPurify</td></tr>
-  <tr><td nowrap><b>隱匿性</b></td><td>wreq-js — JA3 / JA4 TLS 指紋模擬、3 層代理</td></tr>
-  <tr><td nowrap><b>韌性</b></td><td>斷路器、指數退避、防止雷群效應、自動組合自我修復</td></tr>
-  <tr><td nowrap><b>記錄</b></td><td>pino — 具請求內容的結構化 JSON 記錄</td></tr>
-  <tr><td nowrap><b>測試</b></td><td>Node.js 測試執行器 + Vitest — 8,400+ 個受追蹤測試檔案中超過 <b>60,000 個靜態測試宣告</b>（單元、整合、E2E、安全性、生態系統）</td></tr>
-  <tr><td nowrap><b>平台</b></td><td>桌面版（Electron）· Android（Termux）· PWA（任何瀏覽器）</td></tr>
-  <tr><td nowrap><b>CI/CD</b></td><td>GitHub Actions — 發行時自動發佈至 npm + Docker Hub</td></tr>
-  <tr><td nowrap><b>連結</b></td><td><a href="https://omniroute.online">網站</a> · <a href="https://www.npmjs.com/package/omniroute">npm</a> · <a href="https://hub.docker.com/r/cheaperinference/omniroute">Docker Hub</a></td></tr>
-</table>
-
-<div align="center">
-
 <br/>
 
-## 📖 文件
+## 技術堆疊
 
-</div>
-
-### 📘 開始使用
+OmniRoute是用什麼建構的，如`release/v3.8.55`上的[`package.json`](package.json)所宣告的。
 
 <table>
-  <tr><th align="left">文件</th><th align="left">說明</th></tr>
-  <tr><td nowrap><b><a href="docs/guides/USER_GUIDE.md">使用者指南</a></b></td><td>Provider、組合、CLI 整合、部署</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/SETUP_GUIDE.md">設定指南</a></b></td><td>完整安裝方法、CLI 工具設定、通訊協定設定、逾時調整</td></tr>
-  <tr><td nowrap><b><a href="docs/reference/CLI-TOOLS.md">CLI 工具指南</a></b></td><td>Claude Code、Codex、Cursor、Cline、OpenClaw、Kilo、Copilot 的個別工具設定</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/REMOTE-MODE.md">遠端模式</a></b></td><td>透過範圍限定的存取權杖，從筆記型電腦上的 CLI 驅動遠端 OmniRoute（VPS）</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/CLAUDE-CODE-CONFIGURATION.md">Claude Code 設定</a></b></td><td>使用 <code>launch</code> + 個別模型設定檔，將 Claude Code 指向 OmniRoute（本機／遠端）</td></tr>
-  <tr><td nowrap><b><a href="README.md#-quick-start">快速開始</a></b></td><td>3 步驟安裝 → 連線 → 設定</td></tr>
-</table>
-
-### 🔧 維運與部署
-
-<table>
-  <tr><th align="left">文件</th><th align="left">說明</th></tr>
-  <tr><td nowrap><b><a href="docs/guides/DOCKER_GUIDE.md">Docker 指南</a></b></td><td>Docker 執行、Compose 設定檔、Caddy HTTPS、通道、映像標籤</td></tr>
-  <tr><td nowrap><b><a href="contrib/podman/README.md">Podman 指南</a></b></td><td>Quadlet systemd 整合、podman-compose、SELinux</td></tr>
-  <tr><td nowrap><b><a href="docs/ops/VM_DEPLOYMENT_GUIDE.md">VM 部署</a></b></td><td>完整指南：VM + nginx + Cloudflare 設定</td></tr>
-  <tr><td nowrap><b><a href="docs/ops/FLY_IO_DEPLOYMENT_GUIDE.md">Fly.io 部署</a></b></td><td>使用持久化儲存部署至 Fly.io</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/TERMUX_GUIDE.md">Termux 指南</a></b></td><td>透過 Termux 在 Android 上執行 OmniRoute</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/PWA_GUIDE.md">PWA 指南</a></b></td><td>Progressive Web App 安裝、快取、架構</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/UNINSTALL.md">解除安裝指南</a></b></td><td>適用於所有安裝方法的完整移除</td></tr>
-  <tr><td nowrap><b><a href="docs/reference/ENVIRONMENT.md">環境設定</a></b></td><td>完整的 <code>.env</code> 變數與參考資料</td></tr>
-</table>
-
-### 🧠 功能與架構
-
-<table>
-  <tr><th align="left">文件</th><th align="left">說明</th></tr>
-  <tr><td nowrap><b><a href="docs/architecture/ARCHITECTURE.md">架構</a></b></td><td>系統架構、資料流與內部機制</td></tr>
-  <tr><td nowrap><b><a href="docs/compression/COMPRESSION_GUIDE.md">壓縮指南</a></b></td><td>7 種選項的管線：off / lite / standard / aggressive / ultra / RTK / stacked</td></tr>
-  <tr><td nowrap><b><a href="docs/compression/RTK_COMPRESSION.md">RTK 壓縮</a></b></td><td>命令輸出壓縮、篩選器、信任、驗證、原始輸出復原</td></tr>
-  <tr><td nowrap><b><a href="docs/compression/COMPRESSION_ENGINES.md">壓縮引擎</a></b></td><td>Caveman、RTK、堆疊管線、儀表板／API／MCP 介面</td></tr>
-  <tr><td nowrap><b><a href="docs/compression/COMPRESSION_RULES_FORMAT.md">壓縮規則格式</a></b></td><td>Caveman 與 RTK 篩選器的 JSON 規則套件結構描述</td></tr>
-  <tr><td nowrap><b><a href="docs/compression/COMPRESSION_LANGUAGE_PACKS.md">壓縮語言套件</a></b></td><td>語言偵測與 Caveman 規則套件撰寫</td></tr>
-  <tr><td nowrap><b><a href="docs/architecture/RESILIENCE_GUIDE.md">復原能力指南</a></b></td><td>斷路器、冷卻時間、佇列、防止驚群效應、TLS 欺騙</td></tr>
-  <tr><td nowrap><b><a href="docs/routing/AUTO-COMBO.md">自動組合引擎</a></b></td><td>16 因子評分、模式套件、自我修復</td></tr>
-  <tr><td nowrap><b><a href="docs/ops/PROXY_GUIDE.md">Proxy 指南</a></b></td><td>3 層 Proxy 系統、1proxy 市集、登錄檔 CRUD</td></tr>
-  <tr><td nowrap><b><a href="docs/reference/FREE_TIERS.md">免費方案</a></b></td><td>整合目錄：34 個有文件記載的定期資源池／465 個已編目的免費方案項目</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/FEATURES.md">功能展示</a></b></td><td>附螢幕截圖的視覺化儀表板導覽</td></tr>
-  <tr><td nowrap><b><a href="docs/architecture/CODEBASE_DOCUMENTATION.md">程式碼庫文件</a></b></td><td>適合初學者的程式碼庫導覽</td></tr>
-</table>
-
-### 🤖 通訊協定與 API
-
-<table>
-  <tr><th align="left">文件</th><th align="left">說明</th></tr>
-  <tr><td nowrap><b><a href="docs/reference/API_REFERENCE.md">API 參考</a></b></td><td>所有端點與範例</td></tr>
-  <tr><td nowrap><b><a href="docs/openapi.yaml">OpenAPI 規格</a></b></td><td>OpenAPI 3.0 規格</td></tr>
-  <tr><td nowrap><b><a href="open-sse/mcp-server/README.md">MCP Server</a></b></td><td>110 個 MCP 工具、IDE 設定、Python／TS／Go 用戶端</td></tr>
-  <tr><td nowrap><b><a href="docs/frameworks/MCP-SERVER.md">MCP Server 指南</a></b></td><td>MCP 安裝、傳輸方式與工具參考</td></tr>
-  <tr><td nowrap><b><a href="src/lib/a2a/README.md">A2A Server</a></b></td><td>JSON-RPC 2.0 通訊協定、技能、串流、工作管理</td></tr>
-  <tr><td nowrap><b><a href="docs/frameworks/A2A-SERVER.md">A2A Server 指南</a></b></td><td>A2A 代理卡片、工作、技能與串流</td></tr>
-</table>
-
-### 📋 專案與品質
-
-<table>
-  <tr><th align="left">文件</th><th align="left">描述</th></tr>
-  <tr><td nowrap><b><a href="CONTRIBUTING.md">貢獻指南</a></b></td><td>開發環境設定與指南</td></tr>
-  <tr><td nowrap><b><a href="docs/ops/BRANCHING_MODEL.md">分支與發布模型</a></b></td><td>PR 的目標位置（<code>release/*</code>）、<code>main</code> 與標籤的含義</td></tr>
-  <tr><td nowrap><b><a href="CHANGELOG.md">變更記錄</a></b></td><td>完整的各版本發布歷史</td></tr>
-  <tr><td nowrap><b><a href="SECURITY.md">安全性政策</a></b></td><td>漏洞回報與安全性實務</td></tr>
-  <tr><td nowrap><b><a href="docs/guides/I18N.md">i18n 指南</a></b></td><td>67 種語言支援、翻譯工作流程、RTL</td></tr>
-  <tr><td nowrap><b><a href="docs/ops/RELEASE_CHECKLIST.md">發布檢查清單</a></b></td><td>發布前驗證步驟</td></tr>
-  <tr><td nowrap><b><a href="docs/ops/COVERAGE_PLAN.md">涵蓋率計畫</a></b></td><td>針對分布於 8,400 多個受追蹤測試檔案中的 60,000 多個靜態測試宣告之測試涵蓋率策略</td></tr>
+  <tr><th align="left">層</th><th align="left">科技</th></tr>
+  <tr><td nowrap><b>運行時</b></td><td>Node.js <code>&gt;=22.22.2 &lt;23 || &gt;=24.0.0 &lt;27</code> （22.x 從 22.22.2 開始，24.x 到 26.x）。 Bun 1.4.2 僅固定運行一些建置腳本和盡力而為的相容性路徑；它不是受支援的執行時間</td></tr>
+  <tr><td nowrap><b>語言</b></td><td>TypeScript 6 用於應用程式和串流引擎（<code>src/</code>和<code>open-sse/</code>）； <code>bin/</code>中的<code>omniroute</code> CLI是ES模組JavaScript</td></tr>
+  <tr><td nowrap><b>框架</b></td><td>Next.js 16 + React 19 + Tailwind CSS 4，使用供應的 Keak CI UI套件 (<code>packages/ui-kit</code>)</td></tr>
+  <tr><td nowrap><b>資料庫</b></td><td>SQLite和WAL透過better-sqlite3進行日誌記錄，帶有驅動程式後備鏈— <code>src/lib/db/</code>中有 178 個模組，260 個遷移</td></tr>
+  <tr><td nowrap><b>記憶</b></td><td>SQLite FTS5全文搜尋+ int8-quantized具有類型化衰減的向量嵌入；可選Qdrant</td></tr>
+  <tr><td nowrap><b>模式</b></td><td>Zod 4 — API合約和MCP工具input/output驗證</td></tr>
+  <tr><td nowrap><b>協定</b></td><td>MCP (stdio / SSE / Streamable HTTP, 110 工具) + A2A v0.3 (JSON-RPC 2.0 + SSE) 與A2A v1.0 客戶端相容性</td></tr>
+  <tr><td nowrap><b>串流媒體</b></td><td>伺服器發送的事件 (SSE) + WebSocket橋接器 (<code>/v1/ws</code>)</td></tr>
+  <tr><td nowrap><b>壓縮</b></td><td>15 個內建引擎，包括RTK、 Caveman 、 LLMLingua-2 （預設為ONNX、 TinyBERT ）、 headroom 和OmniGlyph</td></tr>
+  <tr><td nowrap><b>授權&amp;安全</b></td><td>OAuth 2.0 (PKCE) + JWT + API密鑰+ MCP範圍驗證 · 可選 Entra ID、 OIDC和TOTP登入 · 靜態AES-256-GCM · DOMPurify</td></tr>
+  <tr><td nowrap><b>隱身</b></td><td>wreq-js — JA3 / JA4 TLS指紋模擬，三級代理</td></tr>
+  <tr><td nowrap><b>彈性</b></td><td>提供者斷路器、連接冷卻、模型鎖定、指數退避、自適應准入</td></tr>
+  <tr><td nowrap><b>記錄</b></td><td>pino —帶有請求上下文的結構化JSON日誌</td></tr>
+  <tr><td nowrap><b>測試</b></td><td>Node.js測試運行器+ Vitest + Playwright —下的 9,500 個+測試檔案（單元、整合、 E2E、安全<code>tests/</code>生態系統）</td></tr>
+  <tr><td nowrap><b>平台</b></td><td>npm (Windows / macOS / Linux) · Docker (linux/amd64, linux/arm64) · Kubernetes (Kustomize + Helm) · 桌面 (Electron) · Android (Termux) · PWA</td></tr>
+  <tr><td nowrap><b>CI/CD</b></td><td>GitHub操作— npm 透過可信任發布 (OIDC) 發布，並在發佈時發布Docker Hub 鏡像</td></tr>
+  <tr><td nowrap><b>連結</b></td><td><a href="https://omniroute.online">網站</a> · <a href="https://www.npmjs.com/package/omniroute">新專案管理</a> · <a href="https://hub.docker.com/r/cheaperinference/omniroute">Docker中心</a></td></tr>
 </table>
 
 <br/>
 
+## 文件
+
+[`docs/`](docs/)中翻譯之外的每個 Markdown 文件都在下面連結，以及存儲庫中其他位置的文件（貢獻指南、變更日誌、包READMEs、 OpenAPI文件）。可搜尋索引是[`docs/README.md`](docs/README.md) 。 [`docs/i18n/`](docs/i18n/README.md)中有 66 種語言的翻譯。
+
+| 如果你…                       | <img width="2000" height="0" alt="">閱讀           | 然後瀏覽                      |
+| ----------------------------- | -------------------------------------------------- | ----------------------------- |
+| 是OmniRoute的新手             | [文件索引](docs/README.md)                         | [13份文件](#docs-start)       |
+| 正在部署或操作伺服器          | [Docker指南](docs/guides/DOCKER_GUIDE.md)          | [24 個文件](#docs-deploy)     |
+| 想要控制請求的路由方式        | [自動組合引擎](docs/routing/AUTO-COMBO.md)         | [20份文件](#docs-routing)     |
+| 想要追蹤支出和配額            | [成本和支出跟踪](docs/guides/COST_TRACKING.md)     | [10份文件](#docs-usage)       |
+| 正在連接特定提供者            | [提供者參考](docs/reference/PROVIDER_REFERENCE.md) | [33份文件](#docs-providers)   |
+| 想要保存令牌或新增上下文      | [壓縮指南](docs/compression/COMPRESSION_GUIDE.md)  | [11份文件](#docs-compression) |
+| 使用編碼工具或omniroute CLI   | [CLI集成](docs/guides/CLI-INTEGRATIONS.md)         | [17份文件](#docs-cli)         |
+| 正在針對API進行建設           | [API參考](docs/reference/API_REFERENCE.md)         | [17份文件](#docs-api)         |
+| 想要延長OmniRoute或觀察其流量 | [插件市場](docs/frameworks/PLUGIN_MARKETPLACE.md)  | [16 個文件](#docs-extend)     |
+| 透過代理路由上游流量          | [代理指南](docs/ops/PROXY_GUIDE.md)                | [6份文件](#docs-network)      |
+| 正在審查安全性                | [安全政策](SECURITY.md)                            | [17份文件](#docs-security)    |
+| 想理解程式碼                  | [建築學](docs/architecture/ARCHITECTURE.md)        | [10份文件](#docs-internals)   |
+| 想要做出貢獻                  | [貢獻](CONTRIBUTING.md)                            | [25份文件](#docs-project)     |
+| 正在尋找資產票據              | [標誌圖示](docs/assets/flags/README.md)            | [1 個文件](#docs-records)     |
+
+<a id="docs-start"></a>
+
+### 如果您是OmniRoute新手
+
+安裝、連接第一個提供者並學習儀表板。主題：**入門**。
+
+| 文件                                                           | <img width="2000" height="0" alt="">答案是什麼     | 文件                                       |
+| -------------------------------------------------------------- | -------------------------------------------------- | ------------------------------------------ |
+| [文件索引](docs/README.md)                                     | 整個文件集的可導航索引，按意圖分組                 | `docs/README.md`                           |
+| [快速入門指南](docs/getting-started/QUICK-START.md)            | 安裝、連接合格的提供者並將您的IDE指向OmniRoute     | `docs/getting-started/QUICK-START.md`      |
+| [提供者指南](docs/getting-started/PROVIDERS-GUIDE.md)          | 什麼是提供者以及如何將AI模型連接到OmniRoute        | `docs/getting-started/PROVIDERS-GUIDE.md`  |
+| [免費套餐指南](docs/getting-started/FREE-TIERS-GUIDE.md)       | 提供者免費訪問如何運作以及如何負責任地將其結合起來 | `docs/getting-started/FREE-TIERS-GUIDE.md` |
+| [自動組合指南](docs/getting-started/AUTO-COMBO-GUIDE.md)       | 初學者介紹讓OmniRoute根據請求選擇模型              | `docs/getting-started/AUTO-COMBO-GUIDE.md` |
+| [網路 Cookie 提供者](docs/getting-started/WEB-COOKIE-GUIDE.md) | 透過現有瀏覽器會話使用AI服務而不是API密鑰          | `docs/getting-started/WEB-COOKIE-GUIDE.md` |
+| [自託管指南](docs/getting-started/SELF_HOST_GUIDE.md)          | 使用Docker Compose 進行五分鐘自託管部署            | `docs/getting-started/SELF_HOST_GUIDE.md`  |
+| [使用者指南](docs/guides/USER_GUIDE.md)                        | 提供者、組合、 CLI整合和部署                       | `docs/guides/USER_GUIDE.md`                |
+| [設定指南](docs/guides/SETUP_GUIDE.md)                         | 每種安裝方法、 CLI工具配置、 MCP/A2A設定和超時調整 | `docs/guides/SETUP_GUIDE.md`               |
+| [特色畫廊](docs/guides/FEATURES.md)                            | 每個儀表板部分的視覺遊覽                           | `docs/guides/FEATURES.md`                  |
+| [層級](docs/guides/TIERS.md)                                   | 如何將提供者分為三個路由經濟層                     | `docs/guides/TIERS.md`                     |
+| [故障排除](docs/guides/TROUBLESHOOTING.md)                     | 常見問題及其修復，包括安裝警告                     | `docs/guides/TROUBLESHOOTING.md`           |
+| [解除安裝指南](docs/guides/UNINSTALL.md)                       | 每種安裝方法的乾淨刪除                             | `docs/guides/UNINSTALL.md`                 |
+
+<a id="docs-deploy"></a>
+
+### 如果您正在部署或操作伺服器
+
+在筆記型電腦、 VPS、容器平台或手機上執行OmniRoute並進行設定。主題：**安裝、部署和配置**。
+
+| <img width="2000" height="0" alt="">文件                   | 它回答什麼                                           | 文件                                      |
+| ---------------------------------------------------------- | ---------------------------------------------------- | ----------------------------------------- |
+| [Docker指南](docs/guides/DOCKER_GUIDE.md)                  | Docker run、撰寫設定檔、Caddy HTTPS、隧道和圖像標籤  | `docs/guides/DOCKER_GUIDE.md`             |
+| [Podman 指南](contrib/podman/README.md)                    | Podman compose 和 Quadlet systemd 集成， SELinux筆記 | `contrib/podman/README.md`                |
+| [無頭Linux VPS捆綁包](contrib/vps/README.md)               | 在沒有桌面的Linux VPS上執行已發佈的伺服器映像        | `contrib/vps/README.md`                   |
+| [Windows助手](contrib/windows/README.md)                   | 雙擊腳本以從Windows來源簽出運行OmniRoute             | `contrib/windows/README.md`               |
+| [VM部署](docs/ops/VM_DEPLOYMENT_GUIDE.md)                  | VM + nginx + Cloudflare部署，端對端                  | `docs/ops/VM_DEPLOYMENT_GUIDE.md`         |
+| [Fly.io部署](docs/ops/FLY_IO_DEPLOYMENT_GUIDE.md)          | 使用持久性儲存部署到 Fly.io                          | `docs/ops/FLY_IO_DEPLOYMENT_GUIDE.md`     |
+| [Kubernetes 部署](docs/ops/KUBERNETES_DEPLOYMENT_GUIDE.md) | 為 k3s 和 k8s 客製化疊加層，以及 Helm 圖表           | `docs/ops/KUBERNETES_DEPLOYMENT_GUIDE.md` |
+| [無頭模式](docs/guides/HEADLESS.md)                        | 僅運行`/v1/*`代理程式而不運行儀表板                  | `docs/guides/HEADLESS.md`                 |
+| [Electron桌面指南](docs/guides/ELECTRON_GUIDE.md)          | Windows、 macOS和Linux的桌面應用程式                 | `docs/guides/ELECTRON_GUIDE.md`           |
+| [Electron應用程式來源](electron/README.md)                 | 桌麵包裝器是如何建構和打包的                         | `electron/README.md`                      |
+| [Termux 指南](docs/guides/TERMUX_GUIDE.md)                 | 在 Android 上將OmniRoute作為無頭伺服器運行           | `docs/guides/TERMUX_GUIDE.md`             |
+| [PWA指南](docs/guides/PWA_GUIDE.md)                        | 將儀表板安裝為漸進式 Web 應用程式                    | `docs/guides/PWA_GUIDE.md`                |
+| [本地Ollama + Docker](docs/guides/LOCAL_OLLAMA_DOCKER.md)  | OmniRoute位於Docker中， Ollama在主機上運行           | `docs/guides/LOCAL_OLLAMA_DOCKER.md`      |
+| [Docker模特兒亞軍](docs/guides/DOCKER_MODEL_RUNNER.md)     | 使用Docker Model Runner 作為本地提供者               | `docs/guides/DOCKER_MODEL_RUNNER.md`      |
+| [瀏覽器登入容器](docker/vnc-browser/README.md)             | 適用於需要互動式 Web 登入的提供者的獨立瀏覽器        | `docker/vnc-browser/README.md`            |
+| [遠端模式](docs/guides/REMOTE-MODE.md)                     | 使用範圍令牌從筆記型電腦CLI驅動遠端OmniRoute         | `docs/guides/REMOTE-MODE.md`              |
+| [隧道指南](docs/ops/TUNNELS_GUIDE.md)                      | 透過隧道公開本地伺服器                               | `docs/ops/TUNNELS_GUIDE.md`               |
+| [Redis生產配置](docs/ops/REDIS_PRODUCTION_CONFIG.md)       | 用於快取、關聯性和多實例設定的可選Redis              | `docs/ops/REDIS_PRODUCTION_CONFIG.md`     |
+| [資料庫指南](docs/ops/DATABASE_GUIDE.md)                   | 架構、遷移和資料庫操作                               | `docs/ops/DATABASE_GUIDE.md`              |
+| [SQLite運行時](docs/ops/SQLITE_RUNTIME.md)                 | SQLite驅動啟動時如何解析                             | `docs/ops/SQLITE_RUNTIME.md`              |
+| [環境變數](docs/reference/ENVIRONMENT.md)                  | 每個`.env`變數及其預設值                             | `docs/reference/ENVIRONMENT.md`           |
+| [功能標誌](docs/reference/FEATURE_FLAGS.md)                | 運行時切換以及如何更改它們                           | `docs/reference/FEATURE_FLAGS.md`         |
+| [管理認證](docs/guides/MANAGEMENT-AUTH.md)                 | 可以授權管理路由的四個憑證系列                       | `docs/guides/MANAGEMENT-AUTH.md`          |
+| [國際化指南](docs/guides/I18N.md)                          | 67 種語言支援、翻譯工作流程和RTL                     | `docs/guides/I18N.md`                     |
+
+<a id="docs-routing"></a>
+
+### 如果您想控制請求的路由方式
+
+組合、策略、後備和三種彈性機制。主題：**路由、組合和彈性**。
+
+| <img width="2000" height="0" alt="">文件                            | 它回答什麼                                               | 文件                                            |
+| ------------------------------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------- |
+| [自動組合引擎](docs/routing/AUTO-COMBO.md)                          | 評分因素、策略、模式包和自我修復                         | `docs/routing/AUTO-COMBO.md`                    |
+| [訂閱優先路由](docs/routing/SUBSCRIPTION_LADDER.md)                 | 優先選擇包含計劃的連接，而不是付費連接                   | `docs/routing/SUBSCRIPTION_LADDER.md`           |
+| [STRICT_ZERO_COST](docs/routing/STRICT_ZERO_COST.md)                | 拒絕任何不可驗證的免費目標                               | `docs/routing/STRICT_ZERO_COST.md`              |
+| [配額共享引擎](docs/routing/QUOTA_SHARE.md)                         | 跨密鑰拆分共享帳戶的基於時間的配額                       | `docs/routing/QUOTA_SHARE.md`                   |
+| [API 金鑰連接首選項](docs/routing/API_KEY_CONNECTION_PREFERENCE.md) | 將每個項目路由到其自己的主帳戶並進行回退                 | `docs/routing/API_KEY_CONNECTION_PREFERENCE.md` |
+| [模特兒曝光allow/deny名單](docs/routing/MODEL_EXPOSURE_LIST.md)     | 策劃`/v1/models`為哪些型號做廣告                         | `docs/routing/MODEL_EXPOSURE_LIST.md`           |
+| [模型智能](docs/routing/MODEL_INTELLIGENCE.md)                      | 路由使用的眾包ELO品質訊號                                | `docs/routing/MODEL_INTELLIGENCE.md`            |
+| [推理路由](docs/routing/REASONING_ROUTING.md)                       | 根據推理需求進行路由的規則                               | `docs/routing/REASONING_ROUTING.md`             |
+| [推理重播](docs/routing/REASONING_REPLAY.md)                        | 向後續需要的提供者重播推理內容                           | `docs/routing/REASONING_REPLAY.md`              |
+| [確定性路由](docs/routing/DETERMINISTIC_ROUTING.md)                 | 自託管條目的確定性策略                                   | `docs/routing/DETERMINISTIC_ROUTING.md`         |
+| [自託管OpenAI條目](docs/routing/SELF_HOSTED_OPENAI_ENTRY.md)        | 將`/v1/chat/completions`路由到您自己的 OpenAI 相容伺服器 | `docs/routing/SELF_HOSTED_OPENAI_ENTRY.md`      |
+| [有效空轉](docs/routing/EMPTY_TURNS.md)                             | 如何保留助理在沒有可見文字的情況下轉彎                   | `docs/routing/EMPTY_TURNS.md`                   |
+| [混沌模式](docs/guides/CHAOS-MODE.md)                               | 一次將一項任務發送給多個提供者                           | `docs/guides/CHAOS-MODE.md`                     |
+| [思考預算](docs/guides/THINKING_BUDGET.md)                          | 在通往提供者的道路上重寫客戶的思維和推理參數             | `docs/guides/THINKING_BUDGET.md`                |
+| [復原力指南](docs/architecture/RESILIENCE_GUIDE.md)                 | 斷路器、連接冷卻和模型鎖定                               | `docs/architecture/RESILIENCE_GUIDE.md`         |
+| [自適應路由](docs/architecture/ADAPTIVE_ROUTING.md)                 | 路由事件、品質回饋和可解釋性                             | `docs/architecture/ADAPTIVE_ROUTING.md`         |
+| [入場通道](docs/architecture/admission-lanes.md)                    | 兩個車道系統，每個門的門以及它們報告的位置               | `docs/architecture/admission-lanes.md`          |
+| [路由策略](docs/OMNIROUTE_ROUTING_POLICY.md)                        | 分配、運行狀況、配額和延遲規則的應用順序                 | `docs/OMNIROUTE_ROUTING_POLICY.md`              |
+| [提供者故障轉移](docs/OMNIROUTE_PROVIDER_FAILOVER.md)               | 在重試決策之前如何對失敗進行分類                         | `docs/OMNIROUTE_PROVIDER_FAILOVER.md`           |
+| [分配切換](docs/OMNIROUTE_ALLOCATION_HANDOFF.md)                    | 分配與提供者配額                                         | `docs/OMNIROUTE_ALLOCATION_HANDOFF.md`          |
+
+<a id="docs-usage"></a>
+
+### 如果您想追蹤支出和配額
+
+成本估算、配額追蹤、團隊預算和免費數據。主題：**使用量、配額和費用**。
+
+| <img width="2000" height="0" alt="">文件                   | 它回答什麼                                     | 文件                                       |
+| ---------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------ |
+| [成本和支出跟踪](docs/guides/COST_TRACKING.md)             | 如何估計、記錄和報告請求成本                   | `docs/guides/COST_TRACKING.md`             |
+| [使用量、配額和支出](docs/guides/USAGE_QUOTA_GUIDE.md)     | 使用情況分析、配額卡和每鍵限制                 | `docs/guides/USAGE_QUOTA_GUIDE.md`         |
+| [團隊成本中心](docs/guides/TEAM_COST_CENTERS.md)           | 將金鑰分組到一個計費所有者下並共享預算         | `docs/guides/TEAM_COST_CENTERS.md`         |
+| [關鍵模板](docs/guides/KEY-TEMPLATES.md)                   | API金鑰設定的可重複使用、無秘密的快照          | `docs/guides/KEY-TEMPLATES.md`             |
+| [快取輸入報告](docs/ops/CACHED_INPUT_REPORTING.md)         | 快取讀取令牌如何在分析中顯示                   | `docs/ops/CACHED_INPUT_REPORTING.md`       |
+| [配額遙測](docs/OMNIROUTE_QUOTA_TELEMETRY.md)              | 提供者配額遙測與會計                           | `docs/OMNIROUTE_QUOTA_TELEMETRY.md`        |
+| [免費套餐和免費代幣預算](docs/reference/FREE_TIERS.md)     | 19 個已發布配額的池和 252 個可免費存取的目錄行 | `docs/reference/FREE_TIERS.md`             |
+| [免費提供者排名](docs/guides/FREE_PROVIDER_RANKINGS.md)    | 免費提供者的 Arena ELO排名和真實流量可靠性     | `docs/guides/FREE_PROVIDER_RANKINGS.md`    |
+| [監控和可觀察性](docs/ops/MONITORING_GUIDE.md)             | 健康端點、指標和日誌                           | `docs/ops/MONITORING_GUIDE.md`             |
+| [監控和成本導航](docs/architecture/MONITORING_SECTIONS.md) | 監控和成本頁面的結構                           | `docs/architecture/MONITORING_SECTIONS.md` |
+
+<a id="docs-providers"></a>
+
+### 如果您要連接特定提供者
+
+提供者目錄以及具有特殊設定的提供者的指南。主題：**提供者**。
+
+| <img width="2000" height="0" alt="">文件                                 | 它回答什麼                                                   | 文件                                               |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------- |
+| [提供者參考](docs/reference/PROVIDER_REFERENCE.md)                       | 產生每個註冊提供者的目錄                                     | `docs/reference/PROVIDER_REFERENCE.md`             |
+| [已刪除的提供者](docs/reference/REMOVED_PROVIDERS.md)                    | 應運營商要求刪除提供者                                       | `docs/reference/REMOVED_PROVIDERS.md`              |
+| [提供者插件清單](docs/reference/PROVIDER_PLUGIN_MANIFEST.md)             | JSON 安全的提供者能力清單                                    | `docs/reference/PROVIDER_PLUGIN_MANIFEST.md`       |
+| [Claude代碼 (OAuth)](docs/providers/CLAUDE_CODE.md)                      | 透過Claude代碼帳戶為Claude模型提供服務                       | `docs/providers/CLAUDE_CODE.md`                    |
+| [Claude代碼設定令牌](docs/providers/CLAUDE_CODE_SETUP_TOKEN.md)          | 使用`claude setup-token`幣連接                               | `docs/providers/CLAUDE_CODE_SETUP_TOKEN.md`        |
+| [Claude網](docs/providers/CLAUDE_WEB.md)                                 | 透過經過驗證的 claude.ai 會話發出 OpenAI 格式請求            | `docs/providers/CLAUDE_WEB.md`                     |
+| [ChatGPT網 (Codex)](docs/providers/CHATGPT_WEB.md)                       | 透過ChatGPT Web 橋接Codex回應                                | `docs/providers/CHATGPT_WEB.md`                    |
+| [ChatGPT Web 持久性CDP設定檔](docs/guides/CHATGPT-WEB-PERSISTENT-CDP.md) | 重複使用持久性 Chrome DevTools設定文件                       | `docs/guides/CHATGPT-WEB-PERSISTENT-CDP.md`        |
+| [Codex應用程式伺服器提供者](docs/guides/CODEX-APP-SERVER-PROVIDER.md)    | 透過OmniRoute使用OpenAI Codex兩種方式                        | `docs/guides/CODEX-APP-SERVER-PROVIDER.md`         |
+| [GitHub Copilot](docs/providers/GITHUB-COPILOT.md)                       | 實驗性Copilot提供者及其政策注意事項                          | `docs/providers/GITHUB-COPILOT.md`                 |
+| [Microsoft 365 Copilot](docs/providers/COPILOT-M365.md)                  | 透過Microsoft 365 Copilot發出 OpenAI 格式請求                | `docs/providers/COPILOT-M365.md`                   |
+| [Cursor API鑰和CLI](docs/providers/CURSOR-API-KEY-AND-CLI.md)            | 將Cursor置於OmniRoute後面，無需IDE會話                       | `docs/providers/CURSOR-API-KEY-AND-CLI.md`         |
+| [Docker中的Cursor](docs/providers/CURSOR-DOCKER.md)                      | OmniRoute在容器中運行時的Cursor提供者設置                    | `docs/providers/CURSOR-DOCKER.md`                  |
+| [Cursor影像生成](docs/providers/CURSOR_IMAGE.md)                         | `/v1/images/generations`上的Cursor計劃圖像                   | `docs/providers/CURSOR_IMAGE.md`                   |
+| [Docker中的Zed](docs/providers/ZED-DOCKER.md)                            | OmniRoute在容器中執行時Zed帳戶匯入                           | `docs/providers/ZED-DOCKER.md`                     |
+| [Antigravity入職](docs/guides/ANTIGRAVITY-ONBOARDING.md)                 | 連接Google 1 個AI (Antigravity) 帳戶                         | `docs/guides/ANTIGRAVITY-ONBOARDING.md`            |
+| [Kiro設定](docs/guides/KIRO_SETUP.md)                                    | 新增Kiro （AWS 託管的編碼助理）帳戶                          | `docs/guides/KIRO_SETUP.md`                        |
+| [AgentRouter](docs/providers/AGENTROUTER.md)                             | 設定AgentRouter Anthropic 相容中繼                           | `docs/providers/AGENTROUTER.md`                    |
+| [Alibaba和Qwen家族](docs/providers/ALIBABA-QWEN-PROVIDER-FAMILIES.md)    | Alibaba和Qwen提供者係列如何劃分                              | `docs/providers/ALIBABA-QWEN-PROVIDER-FAMILIES.md` |
+| [ChatPlayground](docs/providers/CHATPLAYGROUND.md)                       | 透過ChatPlayground的 Azure、 LMSYS和 Perplexity 端點進行路由 | `docs/providers/CHATPLAYGROUND.md`                 |
+| [惡魔之路](docs/providers/DEMON_ROUTE.md)                                | 外部託管的 OpenAI 相容網關                                   | `docs/providers/DEMON_ROUTE.md`                    |
+| [MiniMax代碼](docs/providers/MINIMAX_CODE.md)                            | 透過託管MiniMax訂閱網關路由聊天                              | `docs/providers/MINIMAX_CODE.md`                   |
+| [複製和大腦](docs/providers/REPLICATE-CEREBRIUM.md)                      | 從 Free-LLM 目錄新增的聊天提供者                             | `docs/providers/REPLICATE-CEREBRIUM.md`            |
+| [Grok建構OAuth媒體](docs/providers/grok-cli-media.md)                    | 透過Grok建立連結的圖像、視訊和語音                           | `docs/providers/grok-cli-media.md`                 |
+| [Grok影像生成](docs/guides/GROK_IMAGES.md)                               | `/v1/images/generations`上的Grok影像                         | `docs/guides/GROK_IMAGES.md`                       |
+| [ZCode影像輸入](docs/ops/ZCODE_IMAGES.md)                                | ZCode執行器的本機映像區塊                                    | `docs/ops/ZCODE_IMAGES.md`                         |
+| [Devin Claude橋](docs/DEVIN_CLAUDE_BRIDGE.md)                            | 透過OmniRoute的Anthropic端點運行真正的Claude程式碼運行時     | `docs/DEVIN_CLAUDE_BRIDGE.md`                      |
+| [fal 本地APIs](docs/integrations/FAL_NATIVE.md)                          | 選擇加入 fal 多式聯運模型APIs                                | `docs/integrations/FAL_NATIVE.md`                  |
+| [自訂JSON API節點](docs/guides/CUSTOM_JSON_API.md)                       | 連線不支援OpenAI格式的JSON端點                               | `docs/guides/CUSTOM_JSON_API.md`                   |
+| [從CSV或JSON導入提供程序](docs/providers/CSV-IMPORT.md)                  | 從一個檔案建立多個 API 金鑰連接                              | `docs/providers/CSV-IMPORT.md`                     |
+| [瀏覽器會話同步擴充](docs/guides/SESSION-SYNC-EXTENSION.md)              | 保持網路提供者會話同步                                       | `docs/guides/SESSION-SYNC-EXTENSION.md`            |
+| [會話同步擴充來源](contrib/session-sync/README.md)                       | Chrome 擴充功能和環回橋同步會話 cookie                       | `contrib/session-sync/README.md`                   |
+| [驗證自訂模型](docs/guides/MODEL-VALIDATION.md)                          | 加入模型之前的`omniroute models test-add`                    | `docs/guides/MODEL-VALIDATION.md`                  |
+
+<a id="docs-compression"></a>
+
+### 如果您想保存令牌或新增上下文
+
+提示壓縮引擎、上下文來源和持久記憶體。主題：**壓縮、情境和記憶**。
+
+| <img width="2000" height="0" alt="">文件                     | 它回答什麼                                | 文件                                             |
+| ------------------------------------------------------------ | ----------------------------------------- | ------------------------------------------------ |
+| [壓縮指南](docs/compression/COMPRESSION_GUIDE.md)            | 模式、觸發器和主動壓縮管道                | `docs/compression/COMPRESSION_GUIDE.md`          |
+| [壓縮發動機](docs/compression/COMPRESSION_ENGINES.md)        | 引擎收縮、堆疊管道和dashboard/API/MCP表面 | `docs/compression/COMPRESSION_ENGINES.md`        |
+| [RTK壓縮](docs/compression/RTK_COMPRESSION.md)               | 命令輸出壓縮、過濾器和原始輸出恢復        | `docs/compression/RTK_COMPRESSION.md`            |
+| [壓縮規則格式](docs/compression/COMPRESSION_RULES_FORMAT.md) | Caveman 和RTK的JSON規則套件模式           | `docs/compression/COMPRESSION_RULES_FORMAT.md`   |
+| [壓縮語言包](docs/compression/COMPRESSION_LANGUAGE_PACKS.md) | 語言偵測與穴居人規則包創作                | `docs/compression/COMPRESSION_LANGUAGE_PACKS.md` |
+| [擴展壓縮](docs/compression/EXTENDING_COMPRESSION.md)        | 將您自己的引擎或步驟添加到管道中          | `docs/compression/EXTENDING_COMPRESSION.md`      |
+| [委託上下文編輯](docs/compression/CONTEXT_EDITING.md)        | 僅 Claude 的上下文管理委託給Anthropic     | `docs/compression/CONTEXT_EDITING.md`            |
+| [記憶](docs/frameworks/MEMORY.md)                            | 使用FTS5和向量實現持久會話記憶            | `docs/frameworks/MEMORY.md`                      |
+| [本地語料庫上下文](docs/frameworks/LOCAL_CORPUS_CONTEXT.md)  | 將一個已批准的文本文件目錄公開為上下文    | `docs/frameworks/LOCAL_CORPUS_CONTEXT.md`        |
+| [Notion上下文](docs/frameworks/NOTION_CONTEXT.md)            | 使用Notion工作區作為上下文來源            | `docs/frameworks/NOTION_CONTEXT.md`              |
+| [Obsidian上下文](docs/frameworks/OBSIDIAN_CONTEXT.md)        | 使用Obsidian作為上下文來源                | `docs/frameworks/OBSIDIAN_CONTEXT.md`            |
+
+<a id="docs-cli"></a>
+
+### 如果您使用編碼工具或omniroute CLI
+
+配置編碼CLIs和編輯器，並使用`omniroute`指令。主題：**CLI工具和編碼代理**。
+
+| <img width="2000" height="0" alt="">文件                         | 它回答什麼                                       | 文件                                          |
+| ---------------------------------------------------------------- | ------------------------------------------------ | --------------------------------------------- |
+| [CLI集成](docs/guides/CLI-INTEGRATIONS.md)                       | 每個支援的工具的`setup-*`、 `configure`和`run`   | `docs/guides/CLI-INTEGRATIONS.md`             |
+| [CLI工具參考](docs/reference/CLI-TOOLS.md)                       | 用於CLIs和編輯器編碼的每個工具設定說明           | `docs/reference/CLI-TOOLS.md`                 |
+| [Claude代碼配置](docs/guides/CLAUDE-CODE-CONFIGURATION.md)       | 將Claude程式碼指向本地或遠端OmniRoute            | `docs/guides/CLAUDE-CODE-CONFIGURATION.md`    |
+| [Codex CLI配置](docs/guides/CODEX-CLI-CONFIGURATION.md)          | 使用Codex CLI和OmniRoute作為其後端               | `docs/guides/CODEX-CLI-CONFIGURATION.md`      |
+| [OpenCode集成](docs/frameworks/OPENCODE.md)                      | OpenCode如何讀取OmniRoute的目錄                  | `docs/frameworks/OPENCODE.md`                 |
+| [OpenCode v2 插件](docs/guides/OPENCODE-V2-PLUGIN.md)            | 安裝和設定`@omniroute/opencode-plugin-v2`        | `docs/guides/OPENCODE-V2-PLUGIN.md`           |
+| [opencode-plugin-v2包](@omniroute/opencode-plugin-v2/README.md)  | OpenCode v2 插件的包README                       | `@omniroute/opencode-plugin-v2/README.md`     |
+| [opencode-插件包](@omniroute/opencode-plugin/README.md)          | OpenCode v1 插件的包README                       | `@omniroute/opencode-plugin/README.md`        |
+| [opencode-provider 套件](@omniroute/opencode-provider/README.md) | OpenCode的舊版配置產生器                         | `@omniroute/opencode-provider/README.md`      |
+| [OpenCode會話身份](docs/reference/OPENCODE-SESSION-IDENTITY.md)  | OpenCode對話 ID 如何跨回合保存                   | `docs/reference/OPENCODE-SESSION-IDENTITY.md` |
+| [VS代碼Copilot聊天 (OmniCopilot)](docs/guides/VSCODE-COPILOT.md) | VS Code 的本機Copilot聊天選擇器中的OmniRoute模型 | `docs/guides/VSCODE-COPILOT.md`               |
+| [CLI伴侶](docs/guides/CLI-COMPANION.md)                          | CLI的僅複製儀表板伴侶                            | `docs/guides/CLI-COMPANION.md`                |
+| [CLI型號目錄](docs/guides/CLI-MANUAL-MODELS.md)                  | 從CLI讀取目錄並管理手動模型元數據                | `docs/guides/CLI-MANUAL-MODELS.md`            |
+| [CLI啟動合約](docs/guides/CLI-LAUNCH-CONTRACTS.md)               | CLI id、啟動和設定的共享清單                     | `docs/guides/CLI-LAUNCH-CONTRACTS.md`         |
+| [CLI冒煙測試](docs/guides/CLI-SMOKE-TESTS.md)                    | 用於安裝編碼CLIs隔離線束                         | `docs/guides/CLI-SMOKE-TESTS.md`              |
+| [CLI配置預覽](docs/security/CLI-CONFIGURATION.md)                | 如何授權配置預覽和寫入                           | `docs/security/CLI-CONFIGURATION.md`          |
+| [CLI機器 ID 令牌](docs/security/CLI_TOKEN.md)                    | CLI指令如何對本機管理API進行身份驗證             | `docs/security/CLI_TOKEN.md`                  |
+
+<a id="docs-api"></a>
+
+### 如果您正在針對API進行構建
+
+HTTP API、 OpenAPI、 MCP、 A2A、 ACP和雲代理。主題：**APIs和代理協議**。
+
+| <img width="2000" height="0" alt="">文件                  | 它回答什麼                                     | 文件                                       |
+| --------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------ |
+| [API參考](docs/reference/API_REFERENCE.md)                | 公共`/v1`表面和最常用的管理端點                | `docs/reference/API_REFERENCE.md`          |
+| [OpenAPI規範](docs/openapi.yaml)                          | 機器可讀的OpenAPI 3.1 規範                     | `docs/openapi.yaml`                        |
+| [OpenAI相容性](docs/reference/OPENAI_COMPATIBILITY.md)    | `/v1` OpenAI 型客戶端API                       | `docs/reference/OPENAI_COMPATIBILITY.md`   |
+| [嵌入操作手冊](docs/reference/EMBEDDINGS.md)              | `POST /v1/embeddings`操作員注意事項            | `docs/reference/EMBEDDINGS.md`             |
+| [快速入門程式碼範例](examples/quickstart/README.md)       | 複製貼上 Python、 Node.js、 PHP和cURL腳本      | `examples/quickstart/README.md`            |
+| [中繼後端策略](docs/reference/RELAY_BACKEND_STRATEGY.md)  | `/api/v1/relay/chat/completions`的三種中繼模式 | `docs/reference/RELAY_BACKEND_STRATEGY.md` |
+| [繼電器故障排除](docs/reference/RELAY_TROUBLESHOOTING.md) | Vercel、 Deno 和Cloudflare中繼問題             | `docs/reference/RELAY_TROUBLESHOOTING.md`  |
+| [MCP伺服器指南](docs/frameworks/MCP-SERVER.md)            | 安裝、運輸和 110 種工具參考                    | `docs/frameworks/MCP-SERVER.md`            |
+| [MCP伺服器README](open-sse/mcp-server/README.md)          | 110 個MCP工具、 IDE設定、 Python/TS/Go客戶端   | `open-sse/mcp-server/README.md`            |
+| [MarkItDown MCP](docs/integrations/MARKITDOWN_MCP.md)     | 文件到 Markdown MCP伺服器集成                  | `docs/integrations/MARKITDOWN_MCP.md`      |
+| [整合指數](docs/integrations/README.md)                   | 與OmniRoute整合的外部服務和工具                | `docs/integrations/README.md`              |
+| [A2A伺服器指南](docs/frameworks/A2A-SERVER.md)            | 特務卡、任務、技能和直播                       | `docs/frameworks/A2A-SERVER.md`            |
+| [A2A伺服器README](src/lib/a2a/README.md)                  | JSON-RPC 2.0協定、技巧與任務管理               | `src/lib/a2a/README.md`                    |
+| [代理協議指南](docs/frameworks/AGENT_PROTOCOLS_GUIDE.md)  | 何時使用A2A、 ACP或雲端代理                    | `docs/frameworks/AGENT_PROTOCOLS_GUIDE.md` |
+| [ACP](docs/frameworks/ACP.md)                             | 代理客戶端協定註冊表和CLI啟動器                | `docs/frameworks/ACP.md`                   |
+| [雲端代理](docs/frameworks/CLOUD_AGENT.md)                | 編排Codex Cloud、 Cursor、 Devin和Jules        | `docs/frameworks/CLOUD_AGENT.md`           |
+| [AgentBridge](docs/frameworks/AGENTBRIDGE.md)             | 透過OmniRoute重新路由IDE代理HTTPS流量          | `docs/frameworks/AGENTBRIDGE.md`           |
+
+<a id="docs-extend"></a>
+
+### 如果你想擴展OmniRoute或觀察它的流量
+
+插件、技能、嵌入式服務、網路鉤子、導出和工作室。主題：**延伸並觀察**。
+
+| <img width="2000" height="0" alt="">文件                     | 它回答什麼                                   | 文件                                     |
+| ------------------------------------------------------------ | -------------------------------------------- | ---------------------------------------- |
+| [插件市場](docs/frameworks/PLUGIN_MARKETPLACE.md)            | 獨立的伺服器插件以及如何安裝它們             | `docs/frameworks/PLUGIN_MARKETPLACE.md`  |
+| [CLI插件系統](docs/frameworks/PLUGINS.md)                    | 使用`omniroute-cmd-*`插件擴充`omniroute` CLI | `docs/frameworks/PLUGINS.md`             |
+| [插件SDK](docs/frameworks/PLUGIN_SDK.md)                     | 插件API參考                                  | `docs/frameworks/PLUGIN_SDK.md`          |
+| [Langfuse 外掛程式範例](examples/plugins/langfuse/README.md) | 為每個路由完成發出 Langfuse 追蹤             | `examples/plugins/langfuse/README.md`    |
+| [技能框架](docs/frameworks/SKILLS.md)                        | 模型和操作員的可重複使用功能                 | `docs/frameworks/SKILLS.md`              |
+| [代理商技能目錄](docs/frameworks/AGENT-SKILLS.md)            | 教代理使用OmniRouteSKILL.md文件              | `docs/frameworks/AGENT-SKILLS.md`        |
+| [嵌入式服務](docs/frameworks/EMBEDDED-SERVICES.md)           | OmniRoute安裝和監管的Sidecar工具             | `docs/frameworks/EMBEDDED-SERVICES.md`   |
+| [路由器後端](docs/architecture/ROUTER_BACKENDS.md)           | 原生、Bifrost、 CLIProxy和其他後端的合約     | `docs/architecture/ROUTER_BACKENDS.md`   |
+| [網路鉤子](docs/frameworks/WEBHOOKS.md)                      | 平台事件上的HTTP webhooks                    | `docs/frameworks/WEBHOOKS.md`            |
+| [日誌匯出](docs/frameworks/LOG-EXPORT.md)                    | 持續將通話記錄匯出至分析存儲                 | `docs/frameworks/LOG-EXPORT.md`          |
+| [埃瓦爾斯](docs/frameworks/EVALS.md)                         | 基準路由和模型質量                           | `docs/frameworks/EVALS.md`               |
+| [交通督察](docs/frameworks/TRAFFIC_INSPECTOR.md)             | LLM 感知HTTPS流量調試器                      | `docs/frameworks/TRAFFIC_INSPECTOR.md`   |
+| [遊樂場工作室](docs/frameworks/PLAYGROUND_STUDIO.md)         | 儀表板遊樂場                                 | `docs/frameworks/PLAYGROUND_STUDIO.md`   |
+| [搜尋工具工作室](docs/frameworks/SEARCH_TOOLS_STUDIO.md)     | 一個工作室中的網路搜尋和獲取提供者           | `docs/frameworks/SEARCH_TOOLS_STUDIO.md` |
+| [雷達](docs/frameworks/RADAR.md)                             | 選擇加入簽名的免費模型目錄覆蓋               | `docs/frameworks/RADAR.md`               |
+| [遊戲化](docs/frameworks/GAMIFICATION.md)                    | 本地XP、連勝與排行榜                         | `docs/frameworks/GAMIFICATION.md`        |
+
+<a id="docs-network"></a>
+
+### 如果您透過代理路由上游流量
+
+出站代理、代理池和出口控制。主題：**代理商和網路**。
+
+| <img width="2000" height="0" alt="">文件              | 它回答什麼                         | 文件                                 |
+| ----------------------------------------------------- | ---------------------------------- | ------------------------------------ |
+| [代理指南](docs/ops/PROXY_GUIDE.md)                   | 上游流量的HTTP、 HTTPS和SOCKS5代理 | `docs/ops/PROXY_GUIDE.md`            |
+| [命名批次代理匯入](docs/ops/PROXY_BULK_IMPORT.md)     | 一次貼上多個命名代理               | `docs/ops/PROXY_BULK_IMPORT.md`      |
+| [代理負載流量](docs/ops/PROXY_PAYLOAD_TRAFFIC.md)     | 每個代理上傳和下載負載計數器       | `docs/ops/PROXY_PAYLOAD_TRAFFIC.md`  |
+| [本地代理核心配置](docs/routing/PROXY_CORE_CONFIG.md) | 從訂閱生成本地核心配置             | `docs/routing/PROXY_CORE_CONFIG.md`  |
+| [免費代理API](docs/reference/FREE_PROXIES_API.md)     | 精心策劃的免費代理池及其API        | `docs/reference/FREE_PROXIES_API.md` |
+| [出口IP家庭政策](docs/security/EGRESS_POLICY.md)      | 強制每個代理使用IPv4或IPv6         | `docs/security/EGRESS_POLICY.md`     |
+
+<a id="docs-security"></a>
+
+### 如果您正在審查安全性
+
+身份驗證、護欄、強化和供應鏈。主題：**安全性和合規性**。
+
+| <img width="2000" height="0" alt="">文件                      | 它回答什麼                             | 文件                                      |
+| ------------------------------------------------------------- | -------------------------------------- | ----------------------------------------- |
+| [安全政策](SECURITY.md)                                       | 漏洞報告和支援的版本                   | `SECURITY.md`                             |
+| [護欄](docs/security/GUARDRAILS.md)                           | PII,即時注入與模式護欄                 | `docs/security/GUARDRAILS.md`             |
+| [推理驗證姿勢](docs/security/INFERENCE_AUTH_POSTURE.md)       | `/v1/models`和推理端點如何門控         | `docs/security/INFERENCE_AUTH_POSTURE.md` |
+| [授權指南](docs/architecture/AUTHZ_GUIDE.md)                  | 路由感知、故障關閉授權管道             | `docs/architecture/AUTHZ_GUIDE.md`        |
+| [路線守衛層](docs/security/ROUTE_GUARD_TIERS.md)              | 管理路由的三級保護                     | `docs/security/ROUTE_GUARD_TIERS.md`      |
+| [恩特拉· ID SSO](docs/security/ENTRA_SSO.md)                  | Microsoft客戶端API的 Entra ID令牌      | `docs/security/ENTRA_SSO.md`              |
+| [CORS](docs/security/CORS.md)                                 | 哪些瀏覽器來源可以讀取回應             | `docs/security/CORS.md`                   |
+| [合規與審計](docs/security/COMPLIANCE.md)                     | 行政和提供者行為的審計記錄             | `docs/security/COMPLIANCE.md`             |
+| [隱身指南](docs/security/STEALTH_GUIDE.md)                    | TLS和標頭指紋處理                      | `docs/security/STEALTH_GUIDE.md`          |
+| [MITM TPROXY解密](docs/security/MITM-TPROXY-DECRYPT.md)       | 忽略代理設定的CLIs透明捕獲             | `docs/security/MITM-TPROXY-DECRYPT.md`    |
+| [禁止檢測](docs/security/BAN_DETECTION.md)                    | 偵測上游錯誤所導致的帳號禁令           | `docs/security/BAN_DETECTION.md`          |
+| [AgentRouter WAF](docs/security/AGENTROUTER_WAF.md)           | Agentrouter 上游基於關鍵字的內容過濾器 | `docs/security/AGENTROUTER_WAF.md`        |
+| [錯誤清理](docs/security/ERROR_SANITIZATION.md)               | 使堆疊追蹤遠離回應                     | `docs/security/ERROR_SANITIZATION.md`     |
+| [公共憑證](docs/security/PUBLIC_CREDS.md)                     | 如何嵌入公共上游OAuth值                | `docs/security/PUBLIC_CREDS.md`           |
+| [供應鏈](docs/security/SUPPLY_CHAIN.md)                       | npm 和Docker的來源和完整性門           | `docs/security/SUPPLY_CHAIN.md`           |
+| [Socket.dev 的調查結果](docs/security/SOCKET_DEV_FINDINGS.md) | 供應鏈調查結果的維修者證明             | `docs/security/SOCKET_DEV_FINDINGS.md`    |
+| [LTS安全基線](docs/security/LTS_SECURITY_BASELINE.md)         | v3.9.x LTS系列的安全準備               | `docs/security/LTS_SECURITY_BASELINE.md`  |
+
+<a id="docs-internals"></a>
+
+### 如果你想看懂程式碼
+
+系統是如何組合在一起的以及如何對其進行更改。主題：**架構和內部結構**。
+
+| <img width="2000" height="0" alt="">文件                            | 它回答什麼                      | 文件                                                |
+| ------------------------------------------------------------------- | ------------------------------- | --------------------------------------------------- |
+| [建築學](docs/architecture/ARCHITECTURE.md)                         | 系統架構、資料流和內部結構      | `docs/architecture/ARCHITECTURE.md`                 |
+| [程式碼庫文件](docs/architecture/CODEBASE_DOCUMENTATION.md)         | 演練儲存庫中存在的內容          | `docs/architecture/CODEBASE_DOCUMENTATION.md`       |
+| [儲存庫地圖](docs/architecture/REPOSITORY_MAP.md)                   | 程式碼每個部分所在的位置        | `docs/architecture/REPOSITORY_MAP.md`               |
+| [開放式SE架構](docs/frameworks/OPEN_SSE_ARCHITECTURE.md)            | 串流引擎工作區                  | `docs/frameworks/OPEN_SSE_ARCHITECTURE.md`          |
+| [改裝場景](docs/architecture/MODIFICATION_SCENARIOS.md)             | 常見變更的逐步秘訣              | `docs/architecture/MODIFICATION_SCENARIOS.md`       |
+| [設計系統](docs/architecture/DESIGN_SYSTEM.md)                      | 視覺識別和供應的UI套件          | `docs/architecture/DESIGN_SYSTEM.md`                |
+| [持久性邊界ADR](docs/architecture/persistence-backend-boundary.md)  | `src/lib/db/`背後的可插入持久性 | `docs/architecture/persistence-backend-boundary.md` |
+| [集群決策](docs/architecture/cluster-decisions.md)                  | 關於可選 sidecar 設定檔的提案   | `docs/architecture/cluster-decisions.md`            |
+| [OmniRoute與替代方案](docs/comparison/OMNIROUTE_VS_ALTERNATIVES.md) | 與其他開源路由器的功能比較      | `docs/comparison/OMNIROUTE_VS_ALTERNATIVES.md`      |
+| [圖表](docs/diagrams/README.md)                                     | 美人魚來源和導出SVGs            | `docs/diagrams/README.md`                           |
+
+<a id="docs-project"></a>
+
+### 如果你想貢獻
+
+工作如何進入專案以及如何削減版本。主題：**貢獻、品質和發布**。
+
+| <img width="2000" height="0" alt="">文件                       | 它回答什麼                            | 文件                                             |
+| -------------------------------------------------------------- | ------------------------------------- | ------------------------------------------------ |
+| [貢獻](CONTRIBUTING.md)                                        | 開發設定和指南                        | `CONTRIBUTING.md`                                |
+| [行為守則](CODE_OF_CONDUCT.md)                                 | 貢獻者契約                            | `CODE_OF_CONDUCT.md`                             |
+| [變更日誌](CHANGELOG.md)                                       | 每個版本的發布歷史記錄                | `CHANGELOG.md`                                   |
+| [路線圖](ROADMAP.md)                                           | 計劃達到 v3.9.0 LTS及更高版本的里程碑 | `ROADMAP.md`                                     |
+| [開發者環境](docs/DEVELOPER-ENVIRONMENT.md)                    | 開發過程中本地`.env`行為與秘密        | `docs/DEVELOPER-ENVIRONMENT.md`                  |
+| [貢獻黃金之路](docs/ops/CONTRIBUTION_GOLDEN_PATH.md)           | PR的最小可靠開發循環                  | `docs/ops/CONTRIBUTION_GOLDEN_PATH.md`           |
+| [分支和發布模型](docs/ops/BRANCHING_MODEL.md)                  | PRs目標在哪裡以及`main`和標籤的含義   | `docs/ops/BRANCHING_MODEL.md`                    |
+| [工作樹隔離](docs/ops/WORKTREE_ISOLATION.md)                   | 每個任務一個工作樹和一個分支          | `docs/ops/WORKTREE_ISOLATION.md`                 |
+| [硬性規定](docs/ops/HARD_RULES_DETAIL.md)                      | 項目硬性規則的全文和理由              | `docs/ops/HARD_RULES_DETAIL.md`                  |
+| [主幹支路保護](docs/ops/BRANCH_PROTECTION_MAIN.md)             | 所需的保護設置                        | `docs/ops/BRANCH_PROTECTION_MAIN.md`             |
+| [全方位隊列](docs/ops/OMNI_QUEUE.md)                           | 項目自己的合併隊列                    | `docs/ops/OMNI_QUEUE.md`                         |
+| [合併列車運行手冊](docs/ops/MERGE_TRAIN.md)                    | 合併隊列和手動合併訓練程序            | `docs/ops/MERGE_TRAIN.md`                        |
+| [中繼整合隊列](docs/ops/RELAY_INTEGRATION_QUEUE.md)            | 預組合整合的選擇加入隊列規則          | `docs/ops/RELAY_INTEGRATION_QUEUE.md`            |
+| [質量門](docs/architecture/QUALITY_GATES.md)                   | 每個CI質量門                          | `docs/architecture/QUALITY_GATES.md`             |
+| [質量門手冊](docs/ops/QUALITY_GATE_PLAYBOOK.md)                | 門禁系統評估與複製指南                | `docs/ops/QUALITY_GATE_PLAYBOOK.md`              |
+| [品質證據合約](docs/architecture/QUALITY_EVIDENCE_CONTRACT.md) | 發布驗收報告的版本格式                | `docs/architecture/QUALITY_EVIDENCE_CONTRACT.md` |
+| [覆蓋計劃](docs/ops/COVERAGE_PLAN.md)                          | 測試覆蓋策略                          | `docs/ops/COVERAGE_PLAN.md`                      |
+| [建構警告](docs/ops/BUILD_WARNINGS.md)                         | 預期的建置警告和Bun故障排除           | `docs/ops/BUILD_WARNINGS.md`                     |
+| [發布清單](docs/ops/RELEASE_CHECKLIST.md)                      | 預發布驗證步驟                        | `docs/ops/RELEASE_CHECKLIST.md`                  |
+| [發布-綠色](docs/ops/RELEASE_GREEN.md)                         | 保持隊列並釋放分支綠色                | `docs/ops/RELEASE_GREEN.md`                      |
+| [發布策略](docs/ops/RELEASE_STRATEGY.md)                       | LTS導軌、通道和標籤                   | `docs/ops/RELEASE_STRATEGY.md`                   |
+| [3.9.0 LTS GO/NO-GO](docs/ops/LTS_GO_NO_GO.md)                 | v3.8.59 末尾維護者的決策清單          | `docs/ops/LTS_GO_NO_GO.md`                       |
+| [績效基線](docs/ops/PERF_BASELINE.md)                          | LTS導軌的可重複效能基線               | `docs/ops/PERF_BASELINE.md`                      |
+| [認證套件](docs/ops/HOMOLOGATION.md)                           | 真實環境E2E驗證                       | `docs/ops/HOMOLOGATION.md`                       |
+| [流道箱操作](docs/ops/RUNNER_BOX.md)                           | 自託管CI運行器操作                    | `docs/ops/RUNNER_BOX.md`                         |
+
+<a id="docs-records"></a>
+
+### 如果您正在尋找資產票據
+
+關於`docs/`中保存的圖像資產的註釋。主題：**工作記錄**。
+
+| 文件                                    | <img width="2000" height="0" alt="">答案是什麼 | 文件                          |
+| --------------------------------------- | ---------------------------------------------- | ----------------------------- |
+| [標誌圖示](docs/assets/flags/README.md) | 語言選擇器使用的國家標誌                       | `docs/assets/flags/README.md` |
+
+<br/>
+
+<br/>
+
 <div align="center">
 
-# ⭐ 頂尖貢獻者
+# 傑出貢獻者
 
-> OmniRoute 由充滿熱情的開源社群共同塑造。這些人士做出了卓越的貢獻，直接影響了專案的品質、穩定性與觸及範圍。**謝謝你們。**
+> OmniRoute由充滿熱情的開源社群塑造。這些人做出了傑出的貢獻，直接影響了專案的品質、穩定性和影響範圍。**謝謝。**
 
-### 依已合併提取要求排序的外部貢獻者
+### 透過合併拉取請求的外部貢獻者
 
 <table>
-  <tr><th align="center">排名</th><th align="left">貢獻者</th><th align="center">已合併 PR</th><th align="right">~變更行數</th></tr>
-  <tr><td align="center">1</td><td align="left"><a href="https://github.com/maxmad64bis"><b>maxmad64bis</b></a></td><td align="center">418</td><td align="right">25,367,739</td></tr>
-  <tr><td align="center">2</td><td align="left"><a href="https://github.com/HouMinXi"><b>HouMinXi</b></a></td><td align="center">295</td><td align="right">13,557,796</td></tr>
-  <tr><td align="center">3</td><td align="left"><a href="https://github.com/pacocartones"><b>pacocartones</b></a></td><td align="center">222</td><td align="right">81,551</td></tr>
-  <tr><td align="center">4</td><td align="left"><a href="https://github.com/backryun"><b>backryun</b></a></td><td align="center">210</td><td align="right">270,562</td></tr>
-  <tr><td align="center">5</td><td align="left"><a href="https://github.com/JxnLexn"><b>JxnLexn</b></a></td><td align="center">198</td><td align="right">3,570,623</td></tr>
-  <tr><td align="center">6</td><td align="left"><a href="https://github.com/oyi77"><b>oyi77</b></a></td><td align="center">190</td><td align="right">411,243</td></tr>
+  <tr><th align="center">秩</th><th align="left">貢獻者</th><th align="center">合併PRs</th><th align="right">~更改線路</th></tr>
+  <tr><td align="center">1</td><td align="left"><a href="https://github.com/maxmad64bis"><b>最大瑪德64bis</b></a></td><td align="center">429</td><td align="right">25,379,104</td></tr>
+  <tr><td align="center">2</td><td align="left"><a href="https://github.com/HouMinXi"><b>HouMinXi</b></a></td><td align="center">345</td><td align="right">13,590,900</td></tr>
+  <tr><td align="center">3</td><td align="left"><a href="https://github.com/pacocartones"><b>帕科卡托內斯</b></a></td><td align="center">222</td><td align="right">81,551</td></tr>
+  <tr><td align="center">4</td><td align="left"><a href="https://github.com/backryun"><b>巴克瑞恩</b></a></td><td align="center">210</td><td align="right">270,562</td></tr>
+  <tr><td align="center">5</td><td align="left"><a href="https://github.com/JxnLexn"><b>JxnLexn</b></a></td><td align="center">201</td><td align="right">3,583,349</td></tr>
+  <tr><td align="center">6</td><td align="left"><a href="https://github.com/oyi77"><b>奧伊77</b></a></td><td align="center">191</td><td align="right">412,053</td></tr>
   <tr><td align="center">7</td><td align="left"><a href="https://github.com/KooshaPari"><b>KooshaPari</b></a></td><td align="center">151</td><td align="right">5,972,314</td></tr>
-  <tr><td align="center">8</td><td align="left"><a href="https://github.com/rdself"><b>rdself</b></a></td><td align="center">145</td><td align="right">80,663</td></tr>
-  <tr><td align="center">9</td><td align="left"><a href="https://github.com/RaviTharuma"><b>RaviTharuma</b></a></td><td align="center">123</td><td align="right">500,065</td></tr>
-  <tr><td align="center">10</td><td align="left"><a href="https://github.com/herjarsa"><b>herjarsa</b></a></td><td align="center">88</td><td align="right">230,872</td></tr>
-  <tr><td align="center">11</td><td align="left"><a href="https://github.com/hartmark"><b>hartmark</b></a></td><td align="center">85</td><td align="right">2,849,623</td></tr>
-  <tr><td align="center">12</td><td align="left"><a href="https://github.com/jonlwheat2-gif"><b>jonlwheat2-gif</b></a></td><td align="center">68</td><td align="right">69,097</td></tr>
-  <tr><td align="center">13</td><td align="left"><a href="https://github.com/artickc"><b>artickc</b></a></td><td align="center">62</td><td align="right">43,502</td></tr>
-  <tr><td align="center">14</td><td align="left"><a href="https://github.com/xiaoyaner0201"><b>xiaoyaner0201</b></a></td><td align="center">59</td><td align="right">126,220</td></tr>
-  <tr><td align="center">15</td><td align="left"><a href="https://github.com/chirag127"><b>chirag127</b></a></td><td align="center">52</td><td align="right">6,661</td></tr>
-  <tr><td align="center">16</td><td align="left"><a href="https://github.com/xz-dev"><b>xz-dev</b></a></td><td align="center">50</td><td align="right">245,976</td></tr>
-  <tr><td align="center">17</td><td align="left"><a href="https://github.com/woodsonl"><b>woodsonl</b></a></td><td align="center">48</td><td align="right">811,771</td></tr>
-  <tr><td align="center">18</td><td align="left"><a href="https://github.com/rqzbeh"><b>rqzbeh</b></a></td><td align="center">46</td><td align="right">151,229</td></tr>
-  <tr><td align="center">19</td><td align="left"><a href="https://github.com/MumuTW"><b>MumuTW</b></a></td><td align="center">43</td><td align="right">28,166</td></tr>
-  <tr><td align="center">19</td><td align="left"><a href="https://github.com/QuangBlue"><b>QuangBlue</b></a></td><td align="center">43</td><td align="right">13,112</td></tr>
+  <tr><td align="center">8</td><td align="left"><a href="https://github.com/rdself"><b>自己</b></a></td><td align="center">145</td><td align="right">80,663</td></tr>
+  <tr><td align="center">9</td><td align="left"><a href="https://github.com/RaviTharuma"><b>RaviTharuma</b></a></td><td align="center">125</td><td align="right">500,381</td></tr>
+  <tr><td align="center">10</td><td align="left"><a href="https://github.com/herjarsa"><b>海爾賈薩</b></a></td><td align="center">89</td><td align="right">231,099</td></tr>
+  <tr><td align="center">11</td><td align="left"><a href="https://github.com/hartmark"><b>哈特馬克</b></a></td><td align="center">87</td><td align="right">2,850,688</td></tr>
+  <tr><td align="center">12</td><td align="left"><a href="https://github.com/xiaoyaner0201"><b>小燕兒0201</b></a></td><td align="center">75</td><td align="right">153,717</td></tr>
+  <tr><td align="center">13</td><td align="left"><a href="https://github.com/serenity-X"><b>寧靜-X</b></a></td><td align="center">69</td><td align="right">27,510</td></tr>
+  <tr><td align="center">14</td><td align="left"><a href="https://github.com/jonlwheat2-gif"><b>jonlwheat2-gif</b></a></td><td align="center">68</td><td align="right">69,097</td></tr>
+  <tr><td align="center">15</td><td align="left"><a href="https://github.com/artickc"><b>文章c</b></a></td><td align="center">62</td><td align="right">43,502</td></tr>
+  <tr><td align="center">16</td><td align="left"><a href="https://github.com/chirag127"><b>奇拉格127</b></a></td><td align="center">52</td><td align="right">6,661</td></tr>
+  <tr><td align="center">17</td><td align="left"><a href="https://github.com/xz-dev"><b>xz-dev</b></a></td><td align="center">50</td><td align="right">245,976</td></tr>
+  <tr><td align="center">18</td><td align="left"><a href="https://github.com/Bl0ck154"><b>154號區塊</b></a></td><td align="center">49</td><td align="right">11,872</td></tr>
+  <tr><td align="center">18</td><td align="left"><a href="https://github.com/woodsonl"><b>伍德森爾</b></a></td><td align="center">49</td><td align="right">812,132</td></tr>
+  <tr><td align="center">20</td><td align="left"><a href="https://github.com/rqzbeh"><b>魯克茲貝赫</b></a></td><td align="center">47</td><td align="right">152,462</td></tr>
 </table>
 
-<sub>普查時間為 2026-11-03 03:01:19 UTC，使用即時的 <code>release/v3.8.53</code> 頂端提交 <code>05bc048d6c</code>。分頁式 GitHub GraphQL 普查包含 9,947 個已合併 PR：其中 4,130 個由儲存庫擁有者提交、240 個由 Dependabot 提交、6 個由其他機器人／應用程式提交，以及<b>來自 883 位不同貢獻者的 5,571 個外部 PR</b>。「變更行數」是 GitHub 的新增行數 + 刪除行數，並包含產生的檔案、鎖定檔、目錄、翻譯與文件；它代表的是變動量，而非作者撰寫的程式碼行數。53 個 PR 回報的 GitHub 差異超過 500,000 行（例如 #13399，單一提供者新增項目便列出 2,347 個變更檔案），使上方數個總數膨脹。並列者共同排名。</sub>
+<sub>人口普查於 2026-11-16 15:55:12 UTC在<code>release/v3.8.54</code>上進行，並於 2026-11-17 00:12 UTC重新檢查後續合併。分頁的GitHub GraphQL人口普查包含 10,685 個合併的PRs：存儲庫所有者 4,399 個， Dependabot 249 個，其他bots/apps 6 個，以及 <b>來自 922 個不同貢獻者的 6,031 個外部PRs</b>。 「更改行」是GitHub新增+刪除，於 2026 年 11 月 17 日閱讀此表中計數的每個PR ，並包括產生的檔案、鎖定檔案、目錄、翻譯和文件；這是流失，而不是LOC創作。此表中的 2,716 個PRs中有 46 個報告GitHub差異超過 500,000 行（例如#13399，單一提供者添加，列出了 2,347 個更改的檔案），這誇大了上面的幾個總數。平局是一起排列的。</sub>
 
 ### GitHub 歸屬的提交
 
@@ -1452,95 +1801,139 @@ OMNIROUTE_SKIP_POSTINSTALL=1 npm install -g omniroute   # CI=1 也會略過
     <td align="center" width="160">
       <a href="https://github.com/maxmad64bis">
         <img src="https://github.com/maxmad64bis.png" width="40" style="border-radius:50%" alt="Dizzle"/><br/>
-        <b>Dizzle</b>
+        <b>眩暈</b>
       </a><br/>
-      <sub>🥇 418 個 GitHub 歸屬的提交</sub>
+      <sub>🥇 429 GitHub 歸屬提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/HouMinXi">
-        <img src="https://github.com/HouMinXi.png" width="40" style="border-radius:50%" alt="Bob.Hou"/><br/>
-        <b>Bob.Hou</b>
+        <img src="https://github.com/HouMinXi.png" width="40" style="border-radius:50%" alt="Minxi Hou"/><br/>
+        <b>侯敏熙</b>
       </a><br/>
-      <sub>🥈 294 個 GitHub 歸屬的提交</sub>
+      <sub>🥈 345 GitHub 歸因提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/oyi77">
         <img src="https://github.com/oyi77.png" width="40" style="border-radius:50%" alt="Paijo"/><br/>
-        <b>Paijo</b>
+        <b>派約</b>
       </a><br/>
-      <sub>🥉 229 個 GitHub 歸屬的提交</sub>
+      <sub>🥉 230 GitHub 歸屬提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/pacocartones">
         <img src="https://github.com/pacocartones.png" width="40" style="border-radius:50%" alt="Paco Cartones"/><br/>
-        <b>Paco Cartones</b>
+        <b>帕科·卡托內斯</b>
       </a><br/>
-      <sub>🏅 222 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 222 GitHub 歸屬提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/backryun">
         <img src="https://github.com/backryun.png" width="40" style="border-radius:50%" alt="backryun"/><br/>
-        <b>backryun</b>
+        <b>巴克瑞恩</b>
       </a><br/>
-      <sub>🏅 202 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 202 GitHub 歸屬提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/JxnLexn">
         <img src="https://github.com/JxnLexn.png" width="40" style="border-radius:50%" alt="Jan Leon"/><br/>
-        <b>Jan Leon</b>
+        <b>珍·萊昂</b>
       </a><br/>
-      <sub>🏅 134 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 137 GitHub 歸屬提交</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="160">
       <a href="https://github.com/RaviTharuma">
         <img src="https://github.com/RaviTharuma.png" width="40" style="border-radius:50%" alt="Ravi Tharuma"/><br/>
-        <b>Ravi Tharuma</b>
+        <b>拉維·塔魯馬</b>
       </a><br/>
-      <sub>🏅 126 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 128 GitHub 歸屬提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/hartmark">
         <img src="https://github.com/hartmark.png" width="40" style="border-radius:50%" alt="Markus Hartung"/><br/>
-        <b>Markus Hartung</b>
+        <b>馬庫斯·哈同</b>
       </a><br/>
-      <sub>🏅 115 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 117 GitHub 歸屬提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/rdself">
         <img src="https://github.com/rdself.png" width="40" style="border-radius:50%" alt="Randi"/><br/>
-        <b>Randi</b>
+        <b>蘭迪</b>
       </a><br/>
-      <sub>🏅 108 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 108 GitHub 歸屬提交</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/xiaoyaner0201">
+        <img src="https://github.com/xiaoyaner0201.png" width="40" style="border-radius:50%" alt="小妍儿"/><br/>
+        <b>小妍兒</b>
+      </a><br/>
+      <sub>🏅 75 GitHub 歸因提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/christopher-s">
         <img src="https://github.com/christopher-s.png" width="40" style="border-radius:50%" alt="Chris"/><br/>
-        <b>Chris</b>
+        <b>克里斯</b>
       </a><br/>
-      <sub>🏅 70 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 70 GitHub 歸因提交</sub>
     </td>
+    <td align="center" width="160">
+      <a href="https://github.com/serenity-X">
+        <img src="https://github.com/serenity-X.png" width="40" style="border-radius:50%" alt="serenity"/><br/>
+        <b>寧靜</b>
+      </a><br/>
+      <sub>🏅 69 GitHub 歸因提交</sub>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="160">
       <a href="https://github.com/jonlwheat2-gif">
         <img src="https://github.com/jonlwheat2-gif.png" width="40" style="border-radius:50%" alt="WebPerson"/><br/>
         <b>WebPerson</b>
       </a><br/>
-      <sub>🏅 68 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 68 GitHub 歸因提交</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/KooshaPari">
         <img src="https://github.com/KooshaPari.png" width="40" style="border-radius:50%" alt="Koosha Paridehpour"/><br/>
-        <b>Koosha Paridehpour</b>
+        <b>庫沙·帕里德普爾</b>
       </a><br/>
-      <sub>🏅 68 個 GitHub 歸屬的提交</sub>
+      <sub>🏅 68 GitHub 歸因提交</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/zen0bit">
+        <img src="https://github.com/zen0bit.png" width="40" style="border-radius:50%" alt="zenobit"/><br/>
+        <b>澤諾比特</b>
+      </a><br/>
+      <sub>🏅 62 GitHub 歸屬提交</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/xz-dev">
+        <img src="https://github.com/xz-dev.png" width="40" style="border-radius:50%" alt="Xiangzhe"/><br/>
+        <b>和平者</b>
+      </a><br/>
+      <sub>🏅 51 GitHub 歸因提交</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/woodsonl">
+        <img src="https://github.com/woodsonl.png" width="40" style="border-radius:50%" alt="Lance Woodson"/><br/>
+        <b>蘭斯·伍德森</b>
+      </a><br/>
+      <sub>🏅 49 GitHub 歸因提交</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/Bl0ck154">
+        <img src="https://github.com/Bl0ck154.png" width="40" style="border-radius:50%" alt="Bl0ck"/><br/>
+        <b>區塊</b>
+      </a><br/>
+      <sub>🏅 49 GitHub 歸因提交</sub>
     </td>
   </tr>
 </table>
 
-<sub>於 2026-11-03 02:09:16 UTC 重新核對：GitHub 歸屬的提交由儲存庫 Contributors API 針對 <code>release/v3.8.53</code> 預設分支所回報。API 回傳了 903 個身分（429 位使用者、2 個機器人、472 個匿名身分）；此表格排除了維護者、機器人和匿名身分，並保留並列名次。此排名不同於上方的已合併 PR 排名及下方的 Git 中繼資料普查。</sub>
+<sub>於 2026-11-17 00:12:50 UTC重新檢查： <code>release/v3.8.54</code>預設分支的儲存庫貢獻者API報告的 GitHub 屬性提交。 API返回 944 個身份（430 個使用者、2 個機器人、512 個匿名身份）；表格不包括維護者、機器人和匿名身份，並保留競爭關係。它與上面的合併 PR 排名和下面的 Git 元數據普查不同。</sub>
 
-> 🙏 這些貢獻者所提供的功能、錯誤修正及基礎架構改進，是讓 OmniRoute 可靠且功能豐富的**核心要素**。每個提取要求、每個測試案例，以及每個 i18n 翻譯檔案都很重要。開放原始碼是由像他們這樣的人共同建立的。
+> 🙏這些貢獻者的功能、錯誤修復和基礎設施改進是**核心部分**是什麼讓OmniRoute可靠且功能豐富。每個 Pull 請求、每個測試案例和每個 i18n 翻譯檔案都很重要。開源是由像他們這樣的人建構的。
 
 </div>
 
@@ -1548,101 +1941,120 @@ OMNIROUTE_SKIP_POSTINSTALL=1 npm install -g omniroute   # CI=1 也會略過
 
 <br/>
 
-## 💖 贊助者
+## 贊助商
 
 <div align="center">
 
-衷心感謝自掏腰包資助 OmniRoute 的每一位贊助者——每一筆貢獻都讓本專案得以維持免費、獨立並持續發展。
+衷心感謝自掏腰包資助OmniRoute的人們—每一份貢獻都使該項目保持自由、獨立和發展。
 
 <table>
   <tr>
     <td align="center" width="160">
-      <a href="https://github.com/drewbitt">
-        <img src="https://github.com/drewbitt.png?size=140" width="72" style="border-radius:50%" alt="Andrew"/><br/>
-        <b>Andrew</b>
-      </a><br/>
-      <sub>💛 目前的每月贊助者</sub>
-    </td>
-    <td align="center" width="160">
       <a href="https://github.com/psylligent">
         <img src="https://github.com/psylligent.png?size=140" width="72" style="border-radius:50%" alt="Vlad I"/><br/>
-        <b>Vlad I</b>
+        <b>弗拉德一世</b>
       </a><br/>
-      <sub>💛 目前的每月贊助者</sub>
+      <sub>💛每月活躍贊助商</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/xiaoyaner0201">
         <img src="https://github.com/xiaoyaner0201.png?size=140" width="72" style="border-radius:50%" alt="小妍儿"/><br/>
-        <b>小妍儿</b>
+        <b>小妍兒</b>
       </a><br/>
-      <sub>💛 目前的每月贊助者</sub>
+      <sub>💛每月活躍贊助商</sub>
     </td>
     <td align="center" width="160">
-      <a href="https://github.com/Guilsc">
-        <img src="https://github.com/Guilsc.png?size=140" width="72" style="border-radius:50%" alt="Guilherme Costa"/><br/>
-        <b>Guilherme Costa</b>
+      <a href="https://github.com/lak-is-law">
+        <img src="https://github.com/lak-is-law.png?size=140" width="72" style="border-radius:50%" alt="Lakshya Agarwal"/><br/>
+        <b>拉克夏·阿加瓦爾</b>
       </a><br/>
-      <sub>💛 目前的一次性贊助者</sub>
+      <sub>💛活躍的一次性贊助商</sub>
     </td>
     <td align="center" width="160">
-      <a href="https://github.com/TheVingance">
-        <img src="https://github.com/TheVingance.png?size=140" width="72" style="border-radius:50%" alt="Henrique Triches Iurkiv"/><br/>
-        <b>Henrique Iurkiv</b>
+      <a href="https://github.com/rafacpti23">
+        <img src="https://github.com/rafacpti23.png?size=140" width="72" style="border-radius:50%" alt="Rafa Martins"/><br/>
+        <b>拉法·馬丁斯</b>
       </a><br/>
-      <sub>💛 目前的一次性贊助者</sub>
+      <sub>💛活躍的一次性贊助商</sub>
     </td>
     <td align="center" width="160">
-      <a href="https://github.com/somesh-ghaturle">
-        <img src="https://github.com/somesh-ghaturle.png?size=140" width="72" style="border-radius:50%" alt="Somesh Ghaturle"/><br/>
-        <b>Somesh Ghaturle</b>
+      <a href="https://github.com/drewbitt">
+        <img src="https://github.com/drewbitt.png?size=140" width="72" style="border-radius:50%" alt="Andrew"/><br/>
+        <b>安德魯</b>
       </a><br/>
-      <sub>💛 目前的一次性贊助者</sub>
+      <sub>💛過去的每月支持者</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="160">
+      <a href="https://github.com/Guilsc">
+        <img src="https://github.com/Guilsc.png?size=140" width="72" style="border-radius:50%" alt="Guilherme Costa"/><br/>
+        <b>吉列爾梅·科斯塔</b>
+      </a><br/>
+      <sub>💛過去的一次性支持者</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/TheVingance">
+        <img src="https://github.com/TheVingance.png?size=140" width="72" style="border-radius:50%" alt="Henrique Triches Iurkiv"/><br/>
+        <b>恩里克·尤爾基夫</b>
+      </a><br/>
+      <sub>💛過去的一次性支持者</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/somesh-ghaturle">
+        <img src="https://github.com/somesh-ghaturle.png?size=140" width="72" style="border-radius:50%" alt="Somesh Ghaturle"/><br/>
+        <b>薩梅什·加圖勒</b>
+      </a><br/>
+      <sub>💛過去的一次性支持者</sub>
+    </td>
+    <td align="center" width="160">
       <a href="https://github.com/Kolonie-AI">
         <img src="https://github.com/Kolonie-AI.png?size=140" width="72" style="border-radius:50%" alt="Kolonie AI"/><br/>
-        <b>Kolonie AI</b>
+        <b>AI</b>
       </a><br/>
-      <sub>💛 過去的一次性支持者</sub>
+      <sub>💛過去的一次性支持者</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/igormorais123">
         <img src="https://github.com/igormorais123.png?size=140" width="72" style="border-radius:50%" alt="Professor Igor Morais Vasconcelos"/><br/>
-        <b>Prof. Igor Morais</b>
+        <b>伊戈爾·莫賴斯教授</b>
       </a><br/>
-      <sub>💛 過去的一次性支持者</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://github.com/PixmaNts">
-        <img src="https://github.com/PixmaNts.png?size=140" width="72" style="border-radius:50%" alt="Pixma"/><br/>
-        <b>Pixma</b>
-      </a><br/>
-      <sub>💛 過去的一次性支持者</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://github.com/pacocartones">
-        <img src="https://github.com/pacocartones.png?size=140" width="72" style="border-radius:50%" alt="Paco Cartones"/><br/>
-        <b>Paco Cartones</b>
-      </a><br/>
-      <sub>💛 過去的一次性支持者</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://github.com/longtao77">
-        <img src="https://github.com/longtao77.png?size=140" width="72" style="border-radius:50%" alt="longtao"/><br/>
-        <b>longtao</b>
-      </a><br/>
-      <sub>💛 過去的一次性支持者</sub>
+      <sub>💛過去的一次性支持者</sub>
     </td>
   </tr>
 </table>
 
-<sub>……以及其他希望保持匿名的支持者 💛</sub>
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/PixmaNts">
+        <img src="https://github.com/PixmaNts.png?size=140" width="72" style="border-radius:50%" alt="Pixma"/><br/>
+        <b>像素馬</b>
+      </a><br/>
+      <sub>💛過去的一次性支持者</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/pacocartones">
+        <img src="https://github.com/pacocartones.png?size=140" width="72" style="border-radius:50%" alt="Paco Cartones"/><br/>
+        <b>帕科·卡托內斯</b>
+      </a><br/>
+      <sub>💛過去的一次性支持者</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/longtao77">
+        <img src="https://github.com/longtao77.png?size=140" width="72" style="border-radius:50%" alt="longtao"/><br/>
+        <b>龍濤</b>
+      </a><br/>
+      <sub>💛過去的一次性支持者</sub>
+    </td>
+  </tr>
+</table>
 
-<sub>公開的 GitHub Sponsors 資料已於 2026-10-18 透過 GitHub Sponsors GraphQL API 重新驗證：總計 14 筆贊助中有 11 筆為公開贊助（6 筆目前有效、5 筆為過去贊助）。上方的有效狀態標籤由 GitHub 的 <code>isActive</code> 狀態決定；過去公開的一次性支持者仍會列名致謝，而私人贊助者則維持匿名。Ko-fi、Buy Me a Coffee、Liberapay、PIX 與加密貨幣捐款因沒有公開的贊助者紀錄，故未列於此處。</sub>
+<sub>……以及其他喜歡保持私密的人💛</sub>
 
-<b><a href="https://github.com/sponsors/diegosouzapw">💖 成為贊助者 →</a></b> — 每一美元都能幫助 OmniRoute 維持免費與獨立。
+<sub>公共GitHub贊助商於 2026 年 11 月 17 日透過GitHub贊助商GraphQL API重新驗證：總共 17 項中的 13 項公共贊助（4 項有效，9 項過去）。 GitHub的<code>isActive</code>狀態決定了上面的活動標籤；過去的公共一次性支持者仍然受到感謝，而私人贊助商則保持匿名。 Ko-fi、Buy Me a Coffee、Liberapay、 PIX和加密貨幣捐贈未列出，因為它們沒有公共贊助商記錄。</sub>
+
+<b><a href="https://github.com/sponsors/diegosouzapw">💖成為贊助商→</a></b> —每一塊錢都讓OmniRoute保持自由獨立。
 
 </div>
 
@@ -1650,29 +2062,29 @@ OMNIROUTE_SKIP_POSTINSTALL=1 npm install -g omniroute   # CI=1 也會略過
 
 <div align="center">
 
-## 👥 1,000+ 位貢獻者
+## 1,200 名+貢獻者
 
 </div>
 
-[![Contributors](https://contrib.rocks/image?repo=diegosouzapw/OmniRoute&max=1074&columns=20&anon=1)](https://github.com/diegosouzapw/OmniRoute/graphs/contributors)
+[![貢獻者](https://contrib.rocks/image?repo=cheaper-inference/OmniRoute&max=1317&columns=20&anon=1)](https://github.com/cheaper-inference/OmniRoute/graphs/contributors)
 
-<sub>於 2026-11-02 在 live <code>release/v3.8.53</code> 提交端 <code>1c7135e0fb</code>（7,972 次提交）完成稽核：<b>1,074 個正規化的人類 Git 身分</b> — 759 個以提交作者身分出現（包括維護者），315 個僅出現在明確的 <code>Co-authored-by</code> 尾註中。此統計套用 <code>.mailmap</code>，不區分大小寫地比對電子郵件地址，僅在數字形式與一般 GitHub noreply 地址編碼相同帳號時將其合併，排除 29 個機器人／代理程式／服務／佔位身分，且不會僅因一般電子郵件地址的顯示名稱相同而將其合併。2026-08-24 的稽核公布了 639 個；以該稽核基準的 <code>ac02c5b42f</code> 重新執行此方法得到 619 個，因此增幅來自新貢獻者，而非較寬鬆的方法。</sub>
+<sub>於 2026 年 11 月 17 日在<code>release/v3.8.54</code> commit <code>a9539085bd</code>進行審核（13,520 次提交，完整歷史記錄）： <b>1,317 個規範化的人類 Git 身份</b> — 943 作為提交作者（包括維護者）出現，而 374 僅在明確的<code>Co-authored-by</code>預告片中出現。普查應用<code>.mailmap</code>，不區分大小寫地比較電子郵件地址，僅當數字和普通GitHub noreply 地址編碼相同的句柄時才將它們連接起來，排除不是電子郵件地址的 138 個bot/agent/service/placeholder身份和尾部值，並且不會僅僅因為普通電子郵件地址的顯示名稱匹配而合併普通電子郵件地址。先前的數字（ <code>1c7135e0fb</code>的 1,074）是根據歷史記錄測量的，該歷史記錄僅包含該提交的 12,041 次提交中的 7,972 次；此方法在<code>1c7135e0fb</code>的完整歷史記錄上重新運行得到 1,235，因此此後的增加來自新的貢獻者，而不是來自更寬鬆的方法。上圖取自GitHub貢獻者API （944 個身分），顯示的臉孔比 Git 普查的要少。</sub>
 
 ### 如何貢獻
 
-1. 複製儲存庫
-2. 從**目前作用中的** `release/vX.Y.Z` 提交端建立分支（不是 `main`）— 請參閱[分支與發布模型](docs/ops/BRANCHING_MODEL.md)
+1. 分叉儲存庫
+2. 分支來自**積極的**`release/vX.Y.Z`提示（不是`main`） —請參閱[分支和發布模型](docs/ops/BRANCHING_MODEL.md)
 3. 建立您的功能分支（`git checkout -b feat/amazing-feature`）
-4. 提交您的變更（`git commit -m 'feat: add amazing feature'`）
-5. 將分支推送到遠端（`git push origin feat/amazing-feature`）
-6. 開啟 Pull Request，並將**基底 = 該 `release/vX.Y.Z` 分支**
+4. 提交您的更改 (`git commit -m 'feat: add amazing feature'`)
+5. 推送到分支（`git push origin feat/amazing-feature`）
+6. 打開拉取請求**基礎=即`release/vX.Y.Z`分支**
 
-詳細指南請參閱 [CONTRIBUTING.md](CONTRIBUTING.md)。
+請參閱[CONTRIBUTING.md](CONTRIBUTING.md)以了解詳細指南。
 
 ### 發布新版本
 
 ```bash
-# 建立發布版本 — npm publish 會自動執行
+# Create a release — npm publish happens automatically
 VERSION=x.y.z
 gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 ```
@@ -1681,21 +2093,23 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <div align="center">
 
-## 📊 Stars
+## 星星
 
-<a href="https://www.star-history.com/?repos=diegosouzapw%2FOmniRoute&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=cheaper-inference%2FOmniRoute&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=diegosouzapw/OmniRoute&type=date&theme=dark&legend=top-left&sealed_token=XP_ycEjv7s31p1edvhsMOXry51OWYsUjDRWjflSG7jQKRpO9hPGg7i_EHvwhI6QtrARTMH-YGjJhi8sumRYflEJD0DPlH_MMHjizhBYCX8fbHFrHEiNvVA" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=diegosouzapw/OmniRoute&type=date&legend=top-left&sealed_token=XP_ycEjv7s31p1edvhsMOXry51OWYsUjDRWjflSG7jQKRpO9hPGg7i_EHvwhI6QtrARTMH-YGjJhi8sumRYflEJD0DPlH_MMHjizhBYCX8fbHFrHEiNvVA" />
-   <img alt="Star 歷史圖表" src="https://api.star-history.com/chart?repos=diegosouzapw/OmniRoute&type=date&legend=top-left&sealed_token=XP_ycEjv7s31p1edvhsMOXry51OWYsUjDRWjflSG7jQKRpO9hPGg7i_EHvwhI6QtrARTMH-YGjJhi8sumRYflEJD0DPlH_MMHjizhBYCX8fbHFrHEiNvVA" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/OmniRoute&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cheaper-inference/OmniRoute&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cheaper-inference/OmniRoute&type=date&legend=top-left" />
  </picture>
 </a>
+
+</div>
 
 <br/>
 
 <div align="center">
 
-## 🌍 StarMapper
+## StarMapper
 
 <a href="https://starmapper.bruniaux.com/diegosouzapw/omniroute">
   <picture>
@@ -1708,128 +2122,124 @@ gh release create "v${VERSION}" --title "v${VERSION}" --generate-notes
 
 <br/>
 
-<div align="center">
+## 致謝
 
-## 🙏 致謝
+OmniRoute站在巨人的肩膀上。它開始於一個叉子**[9路由器](https://github.com/decolua/9router)**以及 Go 專案的TypeScript端口**[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** — ，從那裡開始，下面的每個子系統都受到了第一個開源專案的啟發。每一個都塑造了一塊具體的OmniRoute。這是我們對他們所有人的感謝。 🙏
 
-</div>
+> ⭐星星計數已於 2026 年 11 月 16 日從GitHub的REST API驗證， —給予這些項目一顆星星。計數是精確的日期快照，並且自然會發生變化。 GrokBridge在該日期回傳HTTP 404；其歸屬被保留。
 
-OmniRoute 踩在巨人的肩膀上。它最初是 **[9router](https://github.com/decolua/9router)** 的分支，以及 Go 專案 **[CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)** 的 TypeScript 移植版——從那之後，下面的每個子系統都受到某個更早完成這項工作的開源專案啟發。每個專案都形塑了 OmniRoute 的一個具體部分。這是我們對所有這些專案的致謝。🙏
-
-> ⭐ 星星數已於 2026 年 11 月 3 日透過 GitHub 的 REST API 驗證——請前往為這些專案加星。數量是指定日期的精確快照，之後自然會變動。
-
-### 🧬 血統與閘道
+### 血統與網關
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9router</a></b></td><td align="center">31,861</td><td>此分支所基於的原始專案——在此基礎上擴充了多模態 API，並完整改寫為 TypeScript。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/router-for-me/CLIProxyAPI">CLIProxyAPI</a></b></td><td align="center">57,329</td><td>啟發此 JavaScript / TypeScript 移植版的 Go 實作。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b></td><td align="center">62,580</td><td>其公開定價資料集為我們的成本追蹤同步功能提供資料，而其提供者正規化模型則為我們的路由提供參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/miuuyy/codex-chatgpt-web">codex-chatgpt-web</a></b></td><td align="center">15,435</td><td>MIT 原始碼經改編後納入隨附的 ChatGPT Web → Codex Responses 橋接器，包括瀏覽器工作階段、回應框架、用量與網頁搜尋介面卡。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/Alishahryar1/free-claude-code">free-claude-code</a></b></td><td align="center">65,966</td><td>其模式被移植至串流復原、無思考別名、備援網頁搜尋、滑動視窗限制、日誌遮罩及強化的啟動器流程。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/standardagents/composer-api">composer-api</a></b></td><td align="center">347</td><td>Cursor Composer 的工具選擇、輸出限制與工具提交模式，經改編後納入原生 Cursor 執行器。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/ndycode/codex-multi-auth">codex-multi-auth</a></b></td><td align="center">561</td><td>新登入與重新整理權杖輪替模式被移植至 Codex OAuth 重新驗證。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/ex-machina-co/opencode-anthropic-auth">opencode-anthropic-auth</a></b></td><td align="center">562</td><td>Claude Code 相容的轉換預設值與計費標頭行為，被泛化至 OmniRoute 以設定檔驅動的橋接器。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/520mmxx/grok2api-merged">grok2api-merged</a></b></td><td align="center">2</td><td>其 Grok 模型對應、虛假的 TypeError Statsig 產生器、請求與裝置預設值，以及 NDJSON 回應處理器，都經實質改編後納入 OmniRoute 的 Grok Web 執行器。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/TQZHR/grok2api">TQZHR/grok2api</a></b></td><td align="center">707</td><td>grok2api-merged 背後的主要傳遞程式碼來源；其模型、標頭、承載、Statsig 與處理器實作，都保留在 Grok Web 的血統中。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/chenyme/grok2api">chenyme/grok2api</a></b></td><td align="center">7,874</td><td>Grok 承載與裝置預設值、Statsig 產生器，以及經由 TQZHR 與 grok2api-merged 延續下來的 <code>result.response</code> 處理器，其底層 MIT 原始碼來源。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/miuzhaii/grok2api-pro">grok2api-pro</a></b></td><td align="center">27</td><td>grok2api-merged 所致謝的傳遞來源之一，提供其代理集區層；OmniRoute 保留該血統聲明，但不主張在其受限的 Grok Web 執行器中移植代理集區。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/CNFlyCat/GrokProxy">GrokProxy</a></b></td><td align="center">52</td><td>其以 Cookie 驗證的 Grok 代理，以及 <code>result.response.token</code> 串流模式，為 OmniRoute 的 Grok Web 傳輸提供參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/lianying1716/GrokBridge">GrokBridge</a></b></td><td align="center">5</td><td>其 HTTP／瀏覽器上游設計曾供原始 Grok Web 實作參考；其直接 HTTP 路徑源自 GrokProxy，因此不主張有獨立的程式碼移植。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/decolua/9router">9路由器</a></b></td><td align="center">32,509</td><td>這個分叉的原始項目是基於—構建的，此處擴展了多模式APIs和完整的TypeScript重寫。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/router-for-me/CLIProxyAPI">CLIProxyAPI</a></b></td><td align="center">58,717</td><td>Go 實作啟發了這個JavaScript / TypeScript移植。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/BerriAI/litellm">LiteLLM</a></b></td><td align="center">63,346</td><td>AI網關的公共定價資料集為我們的成本追蹤同步提供信息，其提供者標準化模型為我們的路由提供資訊。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/miuuyy/codex-chatgpt-web">Codex-chatgpt-web</a></b></td><td align="center">15,747</td><td>MIT原始碼已適應提供者的ChatGPT Web → Codex回應橋，包括瀏覽器會話、回應框架、使用和 Web 搜尋適配器。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/Alishahryar1/free-claude-code">免費克勞德代碼</a></b></td><td align="center">70,769</td><td>模式移植到串流恢復、無需思考的別名、後備網路搜尋、滑動視窗限制、日誌編輯和強化的啟動器流程中。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/standardagents/composer-api">作曲家 API</a></b></td><td align="center">350</td><td>Cursor Composer 工具選擇、輸出限制和工具提交模式適應本機Cursor執行器。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/ndycode/codex-multi-auth">法典多重認證</a></b></td><td align="center">565</td><td>新鮮登入和刷新令牌輪換模式已移植到Codex OAuth重新驗證中。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/ex-machina-co/opencode-anthropic-auth">開放代碼人類身份驗證</a></b></td><td align="center">563</td><td>Claude代碼相容的轉換預設值和計費標頭行為概括為OmniRoute的配置驅動橋。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/520mmxx/grok2api-merged">grok2api-merged</a></b></td><td align="center">2</td><td>它的Grok模型映射、fake-TypeError Statsig 生成器、請求和設備預設值以及NDJSON回應處理器已在很大程度上適應OmniRoute的Grok Web 執行器。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/TQZHR/grok2api">TQZHR/grok2api</a></b></td><td align="center">703</td><td>grok2api-merged背後的主要傳遞程式碼來源；它的模型、標頭、有效負載、Statsig 和處理器實作都保留在Grok Web 譜系中。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/chenyme/grok2api">chenyme/grok2api</a></b></td><td align="center">7,902</td><td>Grok有效負載和裝置預設值的底層MIT來源、Statsig 產生器以及透過TQZHR和grok2api-merged承載的<code>result.response</code>處理器。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/miuzhaii/grok2api-pro">grok2api-pro</a></b></td><td align="center">27</td><td>grok2api-merged為其代理池層歸功於可傳遞來源； OmniRoute保留該沿襲通知，但不在其有界Grok Web 執行器中聲明代理池連接埠。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/CNFlyCat/GrokProxy">GrokProxy</a></b></td><td align="center">53</td><td>其經過 cookie 驗證的Grok代理程式和<code>result.response.token</code>流模式通知OmniRoute的Grok Web 傳輸。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/lianying1716/GrokBridge">GrokBridge</a></b></td><td align="center">—</td><td>最初的Grok Web 實作參考了其HTTP/browser上游設計；它的直接HTTP路徑源自GrokProxy，因此沒有聲明獨立的程式碼連接埠。</td></tr>
 </table>
 
-### 🗜️ 上下文與權杖壓縮——引擎
+### 上下文和令牌壓縮—引擎
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/JuliusBrussee/caveman">Caveman</a></b></td><td align="center">116,957</td><td>病毒式流傳的「為什麼要用很多 token，少量 token 就能完成工作」專案——其穴居人式的語言哲學驅動了我們的標準壓縮模式，以及 30 多項填充詞／濃縮規則。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/rtk-ai/rtk">RTK – Rust Token Killer</a></b></td><td align="center">85,350</td><td>高效能命令輸出壓縮——啟發了我們的 RTK 引擎、JSON 篩選器 DSL、原始輸出復原，以及堆疊式的 RTK → Caveman 管線。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/headroomlabs-ai/headroom">headroom</a></b></td><td align="center">78,672</td><td>可逆的上下文壓縮（SmartCrusher）——啟發了我們的 <code>headroom</code> 引擎，以及 <code>ccr</code> 擷取標記模式。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/microsoft/LLMLingua">LLMLingua</a></b></td><td align="center">6,797</td><td>提示壓縮研究（LLMLingua / LLMLingua-2）——啟發了我們非同步、程式碼安全且失敗開放的 <code>llmlingua</code> 引擎。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/atjsh/llmlingua-2-js">llmlingua-2-js</a></b></td><td align="center">33</td><td>JS/ONNX 移植版本（MobileBERT / XLM-RoBERTa），用作我們 LLMLingua 引擎的工作執行緒後端。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/leninejunior/troglodita">Troglodita</a></b></td><td align="center">50</td><td>PT-BR token 壓縮——驅動我們的 pt-BR 語言套件：針對巴西葡萄牙文文法調校的贅詞縮減與填充詞移除。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/DietrichGebert/ponytail">ponytail</a></b></td><td align="center">182,929</td><td>病毒式流傳的「懶惰資深開發者」YAGNI 程式設計技能——啟發了我們的 <b>less-code</b> 輸出樣式：以最小可運作變更為導向，減少_產生的_程式碼（這是相對於 Caveman 簡潔文字的輸出軸對應概念）。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/ayghri/i-have-adhd">i-have-adhd</a></b></td><td align="center">59,838</td><td>其以行動優先、適合 ADHD 的回應樣式，被改編為 OmniRoute 跨五種語言的精簡輸出樣式。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/JuliusBrussee/caveman">穴居人</a></b></td><td align="center">120,680</td><td>病毒式傳播的「為什麼要使用很多代幣，而很少的代幣可以欺騙」項目—其穴居人所說的哲學為我們的標準壓縮模式和 30 個+ filler/condensation規則提供支持。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/rtk-ai/rtk">RTK – Rust 令牌殺手</a></b></td><td align="center">86,744</td><td>高效能命令輸出壓縮—啟動了我們的RTK引擎、 JSON過濾器DSL、原始輸出恢復和堆疊RTK → Caveman 管道。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/headroomlabs-ai/headroom">淨空</a></b></td><td align="center">79,813</td><td>可逆情境壓縮 (SmartCrusher) —啟發了我們的<code>headroom</code>引擎和<code>ccr</code>檢索標記模式。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/microsoft/LLMLingua">LLMLingua</a></b></td><td align="center">6,823</td><td>即時壓縮研究 (LLMLingua / LLMLingua-2) —啟發了我們的非同步、程式碼安全、故障開放<code>llmlingua</code>引擎。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/atjsh/llmlingua-2-js">llmlingua-2-js</a></b></td><td align="center">33</td><td>JS/ONNX連接埠 (MobileBERT / XLM-RoBERTa) 用作LLMLingua引擎的工作執行緒後端。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/leninejunior/troglodita">穴居人</a></b></td><td align="center">51</td><td>PT-BR 令牌壓縮—為我們的 pt-BR 語言套件提供支援：針對巴西葡萄牙語語法進行調整的冗長減少和填充刪除。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/DietrichGebert/ponytail">馬尾辮</a></b></td><td align="center">191,931</td><td>病毒式傳播的「懶惰的高級開發人員」YAGNI 編碼器技能—啟動了我們 <b>少程式碼</b> 輸出風格：最小工作變化指導，削減_生成_代碼（輸出軸與穴居人的簡潔散文是同級的）。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/ayghri/i-have-adhd">我有過動症</a></b></td><td align="center">61,370</td><td>其行動第一、ADHD 友善的回應風格被改編成OmniRoute跨五種語言的簡潔輸出風格。</td></tr>
 </table>
 
-### 🧩 精簡格式、token 研究與程式碼感知工具
+### 緊湊的格式、令牌研究和程式碼感知工具
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/toon-format/toon">TOON</a></b></td><td align="center">25,602</td><td>以 token 為導向的物件表示法——其欄式、標頭加資料列模型形塑了我們的表格式壓縮階段。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/blackwell-systems/gcf">GCF – Graph Compact Format</a></b></td><td align="center">61</td><td>其精簡圖形格式與通用設定檔設計，為 OmniRoute 的表格式壓縮與 Headroom 編解碼器格式提供了參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/blackwell-systems/gcf-typescript">gcf-typescript</a></b></td><td align="center">4</td><td>直接以 MIT 授權的 TypeScript 實作移植並擴充，作為 Headroom 通用設定檔編解碼器。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/ooples/token-optimizer-mcp">token-optimizer-mcp</a></b></td><td align="center">566</td><td>Brotli/SQLite 快取加上每個工作階段的上下文差異——啟發了我們的 <code>session-dedup</code> 引擎。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/Mibayy/token-savior">token-savior</a></b></td><td align="center">1,203</td><td>Bash 輸出壓縮加上 MCP 設定檔——啟發了我們的壓縮放棄紀律，以及 MCP 工具資訊清單縮減。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/ppgranger/token-saver">token-saver</a></b></td><td align="center">162</td><td>具內容感知、依檔案類型進行的輸出壓縮，並採用失敗感知的放棄機制——驗證了我們的依類型分派與最低收益跳過策略。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/alexgreensh/token-optimizer">token-optimizer</a></b></td><td align="center">2,853</td><td>「找出幽靈 token」——其卸載加上可復原控制代碼的模式，為我們的 CCR 卸載構想提供了參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/Shweta-Mishra-ai/tokenmizer">TokenMizer</a></b></td><td align="center">34</td><td>工作階段圖形加上跨回合行去重的藍圖，為我們的 session-dedup 設計提供了參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/jessefreitas/OmniCompress">OmniCompress</a></b></td><td align="center">3</td><td>Rust 欄式 JSON 加上內容定址擷取與跨訊息去重——驗證了我們的 <code>headroom</code>/<code>ccr</code>/<code>session-dedup</code> 引擎設計，以及快取穩定的「壓縮形式與位置無關」不變量。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/atlassian-labs/mcp-compressor">mcp-compressor</a></b></td><td align="center">140</td><td>MCP 工具結構描述／說明壓縮——為我們的 MCP 工具資訊清單基數縮減提供了參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/pdavis68/RepoMapper">RepoMapper</a></b></td><td align="center">218</td><td>Aider 風格的儲存庫對映排名——為我們的儲存庫對映／擷取排名探索提供了參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/mrsimpson/quiet-shell-mcp">quiet-shell-mcp</a></b></td><td align="center">4</td><td>透過 MCP 以宣告式方式縮減 shell 輸出——驗證了我們的宣告式 bash 輸出壓縮。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/dsherret/ts-morph">ts-morph</a></b></td><td align="center">6,222</td><td>TypeScript 編譯器 API 工具組——啟發了我們以剖析器為基礎的註解移除功能，同時保留字串、樣板與正規表示式常值。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/toon-format/toon">TOON</a></b></td><td align="center">25,634</td><td>以標記為導向的物件表示法—的柱狀、標題加行模型塑造了我們的表格壓縮階段。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/blackwell-systems/gcf">GCF – 圖形緊湊格式</a></b></td><td align="center">62</td><td>其緊湊的圖形格式和通用配置文件設計為OmniRoute的表格壓縮和 Headroom 編解碼器格式提供了資訊。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/blackwell-systems/gcf-typescript">gcf 打字稿</a></b></td><td align="center">5</td><td>MIT TypeScript實作直接作為 Headroom 通用設定檔編解碼器進行銷售和擴充。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/ooples/token-optimizer-mcp">令牌優化器-mcp</a></b></td><td align="center">585</td><td>Brotli/SQLite快取+每會話上下文增量—啟發了我們的<code>session-dedup</code>引擎。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/Mibayy/token-savior">象徵救世主</a></b></td><td align="center">1,222</td><td>Bash 輸出壓縮+ MCP設定檔—啟發了我們的壓縮救援規則和MCP工具清單減少。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/ppgranger/token-saver">令牌節省者</a></b></td><td align="center">166</td><td>內容感知、按檔案類型輸出壓縮以及故障感知救援—驗證了我們的按類型調度和最小增益跳過。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/alexgreensh/token-optimizer">令牌優化器</a></b></td><td align="center">2,998</td><td>「找到幽靈令牌」 —的卸載+可恢復句柄模式告訴我們CCR卸載思維。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/Shweta-Mishra-ai/tokenmizer">TokenMizer</a></b></td><td align="center">35</td><td>會話圖+交叉轉彎線路重複資料刪除藍圖為我們的會話重複資料刪除設計提供了資訊。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/jessefreitas/OmniCompress">OmniCompress</a></b></td><td align="center">3</td><td>Rust 柱狀 JSON +內容尋址檢索+跨訊息重複資料刪除—驗證了我們的<code>headroom</code>/<code>ccr</code>/<code>session-dedup</code>引擎設計和快取穩定的「壓縮形式與位置無關」不變式。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/atlassian-labs/mcp-compressor">mcp-壓縮機</a></b></td><td align="center">143</td><td>MCP tool-schema/description壓縮—通知了我們的MCP工具清單基數減少。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/pdavis68/RepoMapper">RepoMapper</a></b></td><td align="center">219</td><td>Aider 風格的回購地圖排名—為我們的回購地圖/檢索排名探索提供了資訊。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/mrsimpson/quiet-shell-mcp">安靜外殼MCP</a></b></td><td align="center">4</td><td>MCP —上的宣告式 shell 輸出減少驗證了我們的宣告式 bash 輸出壓縮。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/dsherret/ts-morph">ts-變形</a></b></td><td align="center">6,229</td><td>TypeScript編譯器API工具包—啟發了我們基於解析器的註解刪除，它保留了字串、模板和正規表示式文字。</td></tr>
 </table>
 
-### 🧠 記憶體與 RAG
+### 記憶與RAG
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/mem0ai/mem0">Mem0</a></b></td><td align="center">68,294</td><td>通用記憶體層——其以代理作為寫入／讀取邊界的模型形塑了我們的記憶體架構。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/letta-ai/letta">Letta (MemGPT)</a></b></td><td align="center">25,321</td><td>具備分層記憶體的有狀態代理——啟發了我們的 Context Control & Recovery (CCR) 分層模型。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/onestardao/WFGY">WFGY</a></b></td><td align="center">1,804</td><td>ProblemMap 對 16 種反覆出現的 RAG/LLM 失敗模式所建立的分類法——也是我們疑難排解指南中的共用詞彙。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/mem0ai/mem0">記憶體0</a></b></td><td align="center">69,065</td><td>通用記憶體層—和proxy-as-write/read-boundary模型塑造了我們的記憶體架構。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/letta-ai/letta">萊塔 (MemGPT)</a></b></td><td align="center">25,463</td><td>具有分層記憶體的有狀態代理—啟動了我們的上下文控制和恢復 (CCR) 分層模型。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/onestardao/WFGY">WFGY</a></b></td><td align="center">1,805</td><td>16 種重複出現的RAG/LLM故障模式的ProblemMap分類—我們故障排除指南中的共享詞彙。</td></tr>
 </table>
 
-### 🛰️ 流量檢查、MITM 與透明代理
+### 流量檢查、 MITM & 透明代理
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/chouzz/llm-interceptor">llm-interceptor</a></b></td><td align="center">81</td><td>對程式設計助理 ↔ LLM 流量進行 MITM 攔截／分析的方式，影響了早期 Traffic Inspector 的需求。先前衍生的四個模組——SSE 合併、對話正規化、密鑰遮罩與標頭清理——現已由根據公開協定標準所獨立實作的乾淨室版本取代。兩個主機傳遞介面（<code>passthrough.ts</code> 與 <code>_internal/bypass.cjs</code>）仍是 OmniRoute 內部實作，並獨立分類；它們並未作為該替換工作的一部分重寫。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/InterceptSuite/ProxyBridge">ProxyBridge</a></b></td><td align="center">6,978</td><td>逐程序的透明代理路由——啟發了我們的防當機 MITM 拆除機制、socket 閒置逾時、<code>/proc</code> 程序歸屬與 TPROXY 擷取。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/chouzz/llm-interceptor">llm攔截器</a></b></td><td align="center">83</td><td>MITM interception/analysis的編碼助理↔ LLM交通通報了早期交通督察的要求。先前衍生的四個模組— SSE合併、對話標準化、秘密屏蔽和標頭清理—已被基於公共協議標準的獨立潔淨室實現所取代。兩個主機直通表面（<code>passthrough.ts</code>和<code>_internal/bypass.cjs</code>）仍然是獨立分類的 OmniRoute 內部實作；它們沒有被重寫為替換的一部分。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/InterceptSuite/ProxyBridge">ProxyBridge</a></b></td><td align="center">7,138</td><td>透明的每進程代理路由—啟動了我們的崩潰安全MITM拆卸、套接字空閒超時、 <code>/proc</code>進程歸因和TPROXY捕獲。</td></tr>
 </table>
 
-### 📚 模型資料、可觀測性與 UI
+### 模型資料、可觀測性和UI
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/anomalyco/models.dev">models.dev</a></b></td><td align="center">7,486</td><td>AI 模型規格、定價與能力的開放資料庫——原生同步至我們的模型目錄。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/xyflow/xyflow">React Flow / xyflow</a></b></td><td align="center">38,874</td><td>為我們的即時 Compression Studio 與 Combo/Routing Studio 提供支援的節點式圖形函式庫。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></b></td><td align="center">44,349</td><td>LangGraph Studio 的即時工作流程圖視覺化，啟發了我們各個 Studio 的即時級聯檢視。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/langfuse/langfuse">Langfuse</a></b></td><td align="center">36,907</td><td>其 trace → span → generation 可觀測性模型形塑了我們的 Compression Studio 瀑布圖。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/kiali/kiali">Kiali</a></b></td><td align="center">3,647</td><td>Istio 服務網格可觀測性——啟發了我們在 Routing/Combo Studio 中的斷路器徽章與錯誤邊線視覺效果。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/lobehub/lobe-icons">lobe-icons</a></b></td><td align="center">2,666</td><td>用於在我們的儀表板中呈現各個提供者圖示的 AI/LLM 品牌標誌。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/lipis/flag-icons">flag-icons</a></b></td><td align="center">12,499</td><td>提供 README 語言選擇器所使用、採 MIT 授權的 SVG 國旗圖示。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/anomalyco/models.dev">模型開發</a></b></td><td align="center">7,657</td><td>AI模型規格、定價和功能的開放資料庫—本地同步到我們的模型目錄。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/xyflow/xyflow">React流/xy流</a></b></td><td align="center">39,037</td><td>基於節點的圖形庫為我們的即時 Compression Studio 和Combo/Routing Studio 提供支援。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/langchain-ai/langgraph">LangGraph</a></b></td><td align="center">45,027</td><td>LangGraph Studio 的即時工作流程圖形視覺化啟發了我們工作室的即時級聯視圖。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/langfuse/langfuse">朗福斯</a></b></td><td align="center">37,494</td><td>它的追蹤→跨→產生可觀測性模型塑造了我們的 Compression Studio 瀑布。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/kiali/kiali">基亞利</a></b></td><td align="center">3,649</td><td>Istio 服務網格可觀測性—啟動了我們在Routing/Combo Studio 中設計斷路器徽章和錯誤邊緣視覺效果。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/lobehub/lobe-icons">波瓣圖示</a></b></td><td align="center">2,705</td><td>AI/LLM品牌徽標，在我們的儀表板上呈現提供者圖示。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/lipis/flag-icons">旗幟圖示</a></b></td><td align="center">12,532</td><td>提供README語言選擇器使用的 MIT 許可的SVG標誌。</td></tr>
 </table>
 
-### 🛡️ 安全性
+### 安全
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/tldrsec/awesome-secure-defaults">awesome-secure-defaults</a></b></td><td align="center">723</td><td>精選的安全預設函式庫清單，為我們的安全性選擇提供指引（Helmet.js、DOMPurify、ssrf-req-filter、safe-regex、Google Tink）。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/tldrsec/awesome-secure-defaults">很棒的安全預設值</a></b></td><td align="center">724</td><td>預設安全庫的精選列表，指導我們的安全選擇（Helmet.js、 DOMPurify、 ssrf-req-filter 、 safe-regex 、 Google Tink ）。</td></tr>
 </table>
 
-### 🧭 互補工具
+### 補充工具
 
 <table>
-  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">對 OmniRoute 的啟發</th></tr>
-  <tr><td nowrap><b><a href="https://github.com/BlockRunAI/ClawRouter">ClawRouter</a></b></td><td align="center">6,649</td><td>啟發了請求去重、緊急零成本備援、可插拔的 Auto-Combo 策略與多語言意圖分類。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/lbjlaq/Antigravity-Manager">Antigravity-Manager</a></b></td><td align="center">32,785</td><td>其感知帳戶的模型重新映射、可執行檔路徑驗證與方案標籤行為，為 OmniRoute 的 Antigravity 執行階段提供了參考。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/jlcodes99/vscode-antigravity-cockpit">vscode-antigravity-cockpit</a></b></td><td align="center">4,852</td><td>其精簡的配額重設倒數格式，啟發了 OmniRoute 中對應的提供者限制顯示方式。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/iOfficeAI/AionUi">AionUi</a></b></td><td align="center">33,996</td><td>其 ACP 整合啟發了 OmniRoute 自動偵測已安裝 CLI 代理的功能。</td></tr>
-  <tr><td nowrap><b><a href="https://github.com/steipete/CodexBar">CodexBar</a></b></td><td align="center">22,955</td><td>識別出 Grok Build 配額介面；OmniRoute 隨後獨立驗證並修正了即時線上格式。</td></tr>
+  <tr><th align="left">專案</th><th align="center">⭐</th><th align="left">它是如何啟發OmniRoute</th></tr>
+  <tr><td nowrap><b><a href="https://github.com/BlockRunAI/ClawRouter">ClawRouter</a></b></td><td align="center">6,666</td><td>啟發式請求重複資料刪除、緊急零成本回退、可插入的自動組合策略和多語言意圖分類。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/lbjlaq/Antigravity-Manager">反重力管理器</a></b></td><td align="center">33,173</td><td>其帳戶感知模型重新映射、可執行路徑驗證和計劃標籤行為通知OmniRoute的Antigravity運行時。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/jlcodes99/vscode-antigravity-cockpit">vscode-反重力駕駛艙</a></b></td><td align="center">4,852</td><td>其緊湊的配額重置倒數格式啟發了OmniRoute中相應的提供者限制顯示。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/iOfficeAI/AionUi">AionUi</a></b></td><td align="center">34,320</td><td>它的ACP整合啟發了OmniRoute自動偵測已安裝的CLI代理程式。</td></tr>
+  <tr><td nowrap><b><a href="https://github.com/steipete/CodexBar">CodexBar</a></b></td><td align="center">23,182</td><td>確定了Grok建造配額表面； OmniRoute隨後獨立驗證並修正了帶電線路格式。</td></tr>
 </table>
 
-## 📄 授權條款
+## 執照
 
-MIT 授權條款 - 詳情請參閱 [LICENSE](LICENSE)。
+MIT許可證 - 有關詳細信息，請參閱[LICENSE](LICENSE) 。
 
 ---
 
 <div align="center">
 
-**[⬆ 返回頂端](#-omniroute)** · 為開源 AI 社群用 ❤️ 打造。
+**[⬆回到頂部](#omniroute--the-free-ai-gateway)**· 使用❤️為開源AI社群建構。
 
-<sub>由 <a href="https://github.com/diegosouzapw">Diego Souza</a> 建立 · OmniRoute v3.8.55 · Node ≥22.22.2 · MIT 授權條款 · <a href="https://omniroute.online">omniroute.online</a></sub>
+<sub>創建者： <a href="https://github.com/diegosouzapw">迭戈·蘇薩</a> · OmniRoute v3.8.55 · 節點≥ 22.22.2 · MIT許可證 · <a href="https://omniroute.online">全方位線上</a></sub>
 
 </div>
-<!-- 已啟用 GitHub 討論區，供社群問答使用 -->
+<!-- GitHub Discussions enabled for community Q&A -->

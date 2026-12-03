@@ -43,17 +43,17 @@ Pri zosúlaďovaní vydania sa otvorí problém označenia označený `release-f
 
 - Zmrazená `release/vX.Y.Z` patrí vypúšťaciemu kapitánovi pre túto loď.
 - `release/vX+1` ďalšieho cyklu sa odreže zo zamrznutého hrotu, takže prispievatelia pokračujú v pristávaní.
-- Otvorené PRs, ktoré sa stále zameriavajú na zmrazenú vetvu, by mali byť** presmerovaný** do aktívnej (najvyššej) vetvy `release/v*`.
+- Otvorené PRs, ktoré sa stále zameriavajú na zmrazenú vetvu, by mali byť** presmerované** do aktívnej (najvyššej) vetvy `release/v*`.
 
 Pred predpokladaním, že požadovaná vetva je zlúčiteľná, skontrolujte, či nedošlo k otvorenému zmrazeniu:
 
 ```bash
-gh issue list --repo diegosouzapw/OmniRoute --label release-freeze --state open
+gh issue list --repo cheaper-inference/OmniRoute --label release-freeze --state open
 ```
 
 Mechanika zlúčenia (vlastník `queue` label → Mergify) je zdokumentovaná v [MERGE_TRAIN.md](./MERGE_TRAIN.md).
 
-> **2026-11-19: Zlučovací front Mergify je vyradený** (rozhodnutie vlastníka). `.mergify.yml` už nedefinuje front a odmieta príkazy Mergify, ktoré spájajú alebo prepisujú požiadavku na stiahnutie. Vydania PRs sú zlúčené ručne pod sadou pravidiel úložiska "Vyžadovať zelené brány pri aktívnom vydaní" (`Gate / CI` + `Gate / Quality`), kým omni-queue beží v živom režime, a potom cez omni-queue ( [OMNI_QUEUE.md](./OMNI_QUEUE.md) ). Označenie `queue` už nič nezlučuje.
+> **2026-11-19: zlučovací front Mergify je vyradený** (rozhodnutie vlastníka). `.mergify.yml` už nedefinuje front a odmieta príkazy Mergify, ktoré spájajú alebo prepisujú požiadavku na stiahnutie. Vydania PRs sú zlúčené ručne pod sadou pravidiel úložiska "Vyžadovať zelené brány pri aktívnom vydaní" (`Gate / CI` + `Gate / Quality`), kým omni-queue beží v živom režime, a potom cez omni-queue ( [OMNI_QUEUE.md](./OMNI_QUEUE.md) ). Označenie `queue` už nič nezlučuje.
 
 ## Prečo vetva aj značka?
 
