@@ -1721,6 +1721,32 @@ export class OpencodeExecutor extends BaseExecutor {
     ) {
       delete (modifiedBody as Record<string, unknown>).client_metadata;
     }
+    // OpenCode chat surface rejects `reasoning_details` on assistant messages with
+    // 400: "messages[N].reasoning_details: cannot preserve this message field across
+    // protocols; stateful assistant history requires matching provider_metadata".
+    // Even an empty array triggers the rejection. The field must be dropped on the
+    // openai (Chat Completions) surface; openai-responses rebuilds into input[] via
+    // sanitizeResponsesBody and claude may carry legitimate reasoning state.
+    const rdFormat = this._requestFormat ?? resolveOpencodeTargetFormat(this.provider, model);
+    if (
+      rdFormat === "openai" &&
+      modifiedBody &&
+      typeof modifiedBody === "object" &&
+      !Array.isArray(modifiedBody) &&
+      Array.isArray((modifiedBody as Record<string, unknown>).messages)
+    ) {
+      for (const entry of (modifiedBody as Record<string, unknown>).messages as Array<
+        Record<string, unknown>
+      >) {
+        if (
+          entry &&
+          typeof entry === "object" &&
+          Object.prototype.hasOwnProperty.call(entry, "reasoning_details")
+        ) {
+          delete entry.reasoning_details;
+        }
+      }
+    }
     if (modifiedBody && typeof modifiedBody === "object" && !Array.isArray(modifiedBody)) {
       const mb = modifiedBody as Record<string, unknown>;
       mb.model = stripOpencodeModelPrefix(mb.model); // see providerModels.ts
